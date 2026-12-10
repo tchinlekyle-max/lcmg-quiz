@@ -1,1 +1,38 @@
+name: Build APK LCMG QUIZ
 
+"on":
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Cloner le dépôt
+        uses: actions/checkout@v4
+
+      - name: Installer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Installer Flet CLI
+        run: |
+          python -m pip install --upgrade pip
+          pip install "flet[cli]>=0.25.0"
+
+      - name: Générer le logo et les schémas si absents
+        run: |
+          if [ -f "creer_logo.py" ]; then python creer_logo.py; fi
+          if [ -f "generer_schemas.py" ]; then python generer_schemas.py; fi
+
+      - name: Compiler l'APK Android
+        run: flet build apk --verbose
+
+      - name: Téléverser l'APK en artefact
+        uses: actions/upload-artifact@v4
+        with:
+          name: lcmg-quiz-apk
+          path: build/apk/*.apk
