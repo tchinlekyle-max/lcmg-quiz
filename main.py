@@ -1,5 +1,4 @@
 import json
-import os
 from pathlib import Path
 import random
 import flet as ft
@@ -24,7 +23,6 @@ NIVEAUX = {
 
 def charger_questions(matiere: str, niveau: str) -> list[dict]:
     nom_fichier = f"{matiere.lower()}_{niveau.lower()}.json"
-    # Cherche d'abord à la racine du projet, puis dans assets/ si déplacé
     candidats = [
         BASE_DIR / nom_fichier,
         ASSETS_DIR / nom_fichier,
@@ -58,7 +56,7 @@ def normaliser_schema(schema_val: str | None) -> str:
 def main(page: ft.Page):
     page.title = "LCMG QUIZ - 3e Cameroun"
     page.theme_mode = ft.ThemeMode.LIGHT
-    page.padding = 20
+    page.padding = 12
     page.scroll = ft.ScrollMode.AUTO
 
     etat = {
@@ -71,15 +69,20 @@ def main(page: ft.Page):
         "repondu": False,
     }
 
+    def largeur_utile() -> float:
+        largeur_ecran = page.width or 360
+        return max(260.0, min(720.0, float(largeur_ecran) - 24.0))
+
     def conteneur_centre(controls: list[ft.Control]) -> ft.Container:
         return ft.Container(
             content=ft.Column(
                 controls,
                 horizontal_alignment=ft.CrossAxisAlignment.CENTER,
                 spacing=12,
+                tight=True,
             ),
-            width=720,
-            padding=10,
+            width=largeur_utile(),
+            padding=8,
         )
 
     def afficher_accueil():
@@ -87,9 +90,9 @@ def main(page: ft.Page):
 
         logo_existe = (ASSETS_DIR / "logo.png").exists()
         logo_control = (
-            ft.Image(src="logo.png", width=140, height=140, fit="contain")
+            ft.Image(src="logo.png", width=130, height=130, fit="contain")
             if logo_existe
-            else ft.Icon(ft.Icons.SCHOOL, size=80, color=ft.Colors.BLUE_700)
+            else ft.Icon(ft.Icons.SCHOOL, size=76, color=ft.Colors.BLUE_700)
         )
 
         selection = {
@@ -97,18 +100,20 @@ def main(page: ft.Page):
             "niveau": etat["niveau"] if etat["niveau"] in NIVEAUX else "debutant",
         }
 
+        largeur_champ = min(360.0, largeur_utile() - 16.0)
+
         dd_matiere = ft.Dropdown(
             label="Choisis une matière",
             value=selection["matiere"],
             options=[ft.dropdown.Option(key=k, text=v) for k, v in MATIERES.items()],
-            width=360,
+            width=largeur_champ,
         )
 
         dd_niveau = ft.Dropdown(
             label="Choisis un niveau",
             value=selection["niveau"],
             options=[ft.dropdown.Option(key=k, text=v) for k, v in NIVEAUX.items()],
-            width=360,
+            width=largeur_champ,
         )
 
         msg_erreur = ft.Text("", color=ft.Colors.RED_700, size=14, text_align=ft.TextAlign.CENTER)
@@ -148,41 +153,44 @@ def main(page: ft.Page):
             afficher_question()
 
         page.add(
-            ft.Row(
-                [
-                    conteneur_centre(
-                        [
-                            logo_control,
-                            ft.Text(
-                                "LCMG QUIZ",
-                                size=32,
-                                weight=ft.FontWeight.BOLD,
-                                color=ft.Colors.BLUE_900,
-                                text_align=ft.TextAlign.CENTER,
-                            ),
-                            ft.Text(
-                                "Préparation 3e — Cameroun • 5 vies par partie",
-                                size=15,
-                                color=ft.Colors.GREY_700,
-                                text_align=ft.TextAlign.CENTER,
-                            ),
-                            ft.Divider(height=20),
-                            dd_matiere,
-                            dd_niveau,
-                            msg_erreur,
-                            ft.Button(
-                                content=ft.Text("Commencer le quiz"),
-                                icon=ft.Icons.PLAY_ARROW,
-                                on_click=demarrer_quiz,
-                                bgcolor=ft.Colors.BLUE_700,
-                                color=ft.Colors.WHITE,
-                                height=48,
-                                width=240,
-                            ),
-                        ]
-                    )
-                ],
-                alignment=ft.MainAxisAlignment.CENTER,
+            ft.SafeArea(
+                content=ft.Row(
+                    [
+                        conteneur_centre(
+                            [
+                                logo_control,
+                                ft.Text(
+                                    "LCMG QUIZ",
+                                    size=30,
+                                    weight=ft.FontWeight.BOLD,
+                                    color=ft.Colors.BLUE_900,
+                                    text_align=ft.TextAlign.CENTER,
+                                ),
+                                ft.Text(
+                                    "Préparation 3e — Cameroun • 5 vies par partie",
+                                    size=14,
+                                    color=ft.Colors.GREY_700,
+                                    text_align=ft.TextAlign.CENTER,
+                                ),
+                                ft.Divider(height=16),
+                                dd_matiere,
+                                dd_niveau,
+                                msg_erreur,
+                                ft.Button(
+                                    content=ft.Text("Commencer le quiz"),
+                                    icon=ft.Icons.PLAY_ARROW,
+                                    on_click=demarrer_quiz,
+                                    bgcolor=ft.Colors.BLUE_700,
+                                    color=ft.Colors.WHITE,
+                                    height=48,
+                                    width=min(240.0, largeur_champ),
+                                ),
+                            ]
+                        )
+                    ],
+                    alignment=ft.MainAxisAlignment.CENTER,
+                ),
+                expand=True,
             )
         )
         page.update()
@@ -195,62 +203,65 @@ def main(page: ft.Page):
         niv_label = NIVEAUX.get(etat["niveau"], etat["niveau"] or "")
 
         page.add(
-            ft.Row(
-                [
-                    conteneur_centre(
-                        [
-                            ft.Icon(
-                                ft.Icons.EMOJI_EVENTS if gagne else ft.Icons.SENTIMENT_DISSATISFIED,
-                                size=72,
-                                color=ft.Colors.AMBER_700 if gagne else ft.Colors.RED_600,
-                            ),
-                            ft.Text(
-                                "Bravo, quiz terminé !" if gagne else "Plus de vies !",
-                                size=28,
-                                weight=ft.FontWeight.BOLD,
-                                text_align=ft.TextAlign.CENTER,
-                            ),
-                            ft.Text(
-                                f"{mat_label} — Niveau {niv_label}",
-                                size=16,
-                                color=ft.Colors.GREY_700,
-                                text_align=ft.TextAlign.CENTER,
-                            ),
-                            ft.Text(
-                                f"Score : {etat['score']} / {total}",
-                                size=22,
-                                weight=ft.FontWeight.W_600,
-                                color=ft.Colors.BLUE_800,
-                                text_align=ft.TextAlign.CENTER,
-                            ),
-                            ft.Text(
-                                f"Vies restantes : {max(0, etat['vies'])} / 5",
-                                size=16,
-                                text_align=ft.TextAlign.CENTER,
-                            ),
-                            ft.Row(
-                                [
-                                    ft.Button(
-                                        content=ft.Text("Rejouer ce niveau"),
-                                        icon=ft.Icons.REPLAY,
-                                        on_click=lambda e: demarrer_rapide(),
-                                        bgcolor=ft.Colors.BLUE_700,
-                                        color=ft.Colors.WHITE,
-                                    ),
-                                    ft.OutlinedButton(
-                                        content=ft.Text("Menu principal"),
-                                        icon=ft.Icons.HOME,
-                                        on_click=lambda e: afficher_accueil(),
-                                    ),
-                                ],
-                                alignment=ft.MainAxisAlignment.CENTER,
-                                wrap=True,
-                                spacing=12,
-                            ),
-                        ]
-                    )
-                ],
-                alignment=ft.MainAxisAlignment.CENTER,
+            ft.SafeArea(
+                content=ft.Row(
+                    [
+                        conteneur_centre(
+                            [
+                                ft.Icon(
+                                    ft.Icons.EMOJI_EVENTS if gagne else ft.Icons.SENTIMENT_DISSATISFIED,
+                                    size=68,
+                                    color=ft.Colors.AMBER_700 if gagne else ft.Colors.RED_600,
+                                ),
+                                ft.Text(
+                                    "Bravo, quiz terminé !" if gagne else "Plus de vies !",
+                                    size=26,
+                                    weight=ft.FontWeight.BOLD,
+                                    text_align=ft.TextAlign.CENTER,
+                                ),
+                                ft.Text(
+                                    f"{mat_label} — Niveau {niv_label}",
+                                    size=15,
+                                    color=ft.Colors.GREY_700,
+                                    text_align=ft.TextAlign.CENTER,
+                                ),
+                                ft.Text(
+                                    f"Score : {etat['score']} / {total}",
+                                    size=20,
+                                    weight=ft.FontWeight.W_600,
+                                    color=ft.Colors.BLUE_800,
+                                    text_align=ft.TextAlign.CENTER,
+                                ),
+                                ft.Text(
+                                    f"Vies restantes : {max(0, etat['vies'])} / 5",
+                                    size=15,
+                                    text_align=ft.TextAlign.CENTER,
+                                ),
+                                ft.Row(
+                                    [
+                                        ft.Button(
+                                            content=ft.Text("Rejouer ce niveau"),
+                                            icon=ft.Icons.REPLAY,
+                                            on_click=lambda e: demarrer_rapide(),
+                                            bgcolor=ft.Colors.BLUE_700,
+                                            color=ft.Colors.WHITE,
+                                        ),
+                                        ft.OutlinedButton(
+                                            content=ft.Text("Menu principal"),
+                                            icon=ft.Icons.HOME,
+                                            on_click=lambda e: afficher_accueil(),
+                                        ),
+                                    ],
+                                    alignment=ft.MainAxisAlignment.CENTER,
+                                    wrap=True,
+                                    spacing=10,
+                                ),
+                            ]
+                        )
+                    ],
+                    alignment=ft.MainAxisAlignment.CENTER,
+                ),
+                expand=True,
             )
         )
         page.update()
@@ -281,15 +292,17 @@ def main(page: ft.Page):
         bonne_reponse = str(q_data["reponse"])
         etat["repondu"] = False
 
-        feedback = ft.Text("", size=16, weight=ft.FontWeight.BOLD, text_align=ft.TextAlign.CENTER)
+        feedback = ft.Text("", size=15, weight=ft.FontWeight.BOLD, text_align=ft.TextAlign.CENTER)
         boutons_options = []
+        largeur_btn = min(420.0, largeur_utile() - 16.0)
 
         schema_rel = normaliser_schema(q_data.get("schema"))
         schema_control = None
         if schema_rel and (SCHEMAS_DIR / schema_rel).exists():
             schema_control = ft.Image(
                 src=f"schemas/{schema_rel}",
-                height=180,
+                width=min(320.0, largeur_btn),
+                height=170,
                 fit="contain",
             )
 
@@ -341,21 +354,21 @@ def main(page: ft.Page):
 
         for opt in options:
             btn = ft.Button(
-                content=ft.Text(opt, text_align=ft.TextAlign.CENTER),
-                width=420,
-                height=46,
+                content=ft.Text(opt, text_align=ft.TextAlign.CENTER, max_lines=3),
+                width=largeur_btn,
+                height=48,
             )
             btn.on_click = lambda e, txt=opt, b=btn: verifier_reponse(e, txt, b)
             boutons_options.append(btn)
 
         vies_texte = ft.Text(
             f"Vies : {'❤️' * etat['vies']}{'🤍' * (5 - etat['vies'])} ({etat['vies']}/5)",
-            size=15,
+            size=14,
             weight=ft.FontWeight.BOLD,
         )
         score_texte = ft.Text(
             f"Score : {etat['score']}",
-            size=15,
+            size=14,
             weight=ft.FontWeight.BOLD,
             color=ft.Colors.BLUE_800,
         )
@@ -375,6 +388,7 @@ def main(page: ft.Page):
                 ],
                 alignment=ft.MainAxisAlignment.SPACE_BETWEEN,
                 wrap=True,
+                spacing=6,
             ),
             ft.Text(
                 f"{mat_label} • {niv_label} • Question {etat['index'] + 1}/{len(etat['questions'])}",
@@ -382,10 +396,10 @@ def main(page: ft.Page):
                 color=ft.Colors.GREY_700,
                 text_align=ft.TextAlign.CENTER,
             ),
-            ft.Divider(),
+            ft.Divider(height=10),
             ft.Text(
                 str(q_data["question"]),
-                size=20,
+                size=19,
                 weight=ft.FontWeight.W_600,
                 text_align=ft.TextAlign.CENTER,
             ),
@@ -398,13 +412,24 @@ def main(page: ft.Page):
         contenu_question.extend([feedback, btn_suivant])
 
         page.add(
-            ft.Row(
-                [conteneur_centre(contenu_question)],
-                alignment=ft.MainAxisAlignment.CENTER,
+            ft.SafeArea(
+                content=ft.Row(
+                    [conteneur_centre(contenu_question)],
+                    alignment=ft.MainAxisAlignment.CENTER,
+                ),
+                expand=True,
             )
         )
         page.update()
 
+    def sur_redimensionnement(e):
+        if page.controls:
+            if etat["questions"] and etat["index"] < len(etat["questions"]) and etat["vies"] > 0:
+                afficher_question()
+            else:
+                afficher_accueil()
+
+    page.on_resized = sur_redimensionnement
     afficher_accueil()
 
 
