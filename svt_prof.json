@@ -1,0 +1,552 @@
+[
+  {
+    "question": "Lors d'un croisement entre deux individus hétérozygotes (Aa × Aa) pour un caractère à dominance complète (A dominant sur a), quelle proportion de descendants présente le phénotype dominant ?",
+    "schema": "",
+    "options": [
+      "3/4 (75 %)",
+      "1/4 (25 %)",
+      "1/2 (50 %)",
+      "100 %"
+    ],
+    "reponse": "3/4 (75 %)"
+  },
+  {
+    "question": "Qu'appelle-t-on un individu homozygote pour un gène donné ?",
+    "schema": "",
+    "options": [
+      "Un individu qui possède deux allèles identiques de ce gène",
+      "Un individu qui possède deux allèles différents de ce gène",
+      "Un individu qui n'a qu'un seul chromosome",
+      "Un individu porteur d'un virus"
+    ],
+    "reponse": "Un individu qui possède deux allèles identiques de ce gène"
+  },
+  {
+    "question": "Quelle est la différence entre le génotype et le phénotype d'un individu ?",
+    "schema": "",
+    "options": [
+      "Le génotype est l'ensemble des allèles/gènes ; le phénotype est l'ensemble des caractères apparents ou observables",
+      "Le génotype est visible à l'œil nu ; le phénotype est invisible",
+      "Ils désignent exactement la même chose",
+      "Le phénotype est uniquement présent dans les gamètes"
+    ],
+    "reponse": "Le génotype est l'ensemble des allèles/gènes ; le phénotype est l'ensemble des caractères apparents ou observables"
+  },
+  {
+    "question": "Pourquoi un enfant de sexe masculin atteint d'une maladie récessive liée au chromosome X l'a-t-il généralement reçue de sa mère ?",
+    "schema": "schema_svt_corps.png",
+    "options": [
+      "Parce que le père transmet son chromosome Y et non son X",
+      "Parce que la mère transmet toujours le chromosome Y",
+      "Parce que la maladie est portée par le chromosome Y",
+      "Parce que l'enfant n'a pas de chromosome X"
+    ],
+    "reponse": "Parce que le père transmet son chromosome Y et non son X"
+  },
+  {
+    "question": "Quel est le rôle du brassage chromosomique lors de la méiose et de la fécondation ?",
+    "schema": "schema_svt_corps.png",
+    "options": [
+      "Créer de la diversité génétique chez les descendants",
+      "Rendre tous les individus génétiquement identiques",
+      "Supprimer les mutations",
+      "Arrêter la division cellulaire"
+    ],
+    "reponse": "Créer de la diversité génétique chez les descendants"
+  },
+  {
+    "question": "Qu'est-ce qu'une mutation génétique ?",
+    "schema": "",
+    "options": [
+      "Une modification aléatoire et rare de la séquence d'ADN (d'un gène)",
+      "La digestion des protéines dans l'estomac",
+      "La circulation de la sève dans la tige",
+      "La contraction du muscle cardiaque"
+    ],
+    "reponse": "Une modification aléatoire et rare de la séquence d'ADN (d'un gène)"
+  },
+  {
+    "question": "Au cours du cycle menstruel de 28 jours, à quel moment se produit généralement l'ovulation ?",
+    "schema": "",
+    "options": [
+      "Vers le 14e jour (14 jours avant les règles suivantes)",
+      "Le 1er jour des règles",
+      "Le 28e jour juste avant les règles",
+      "Le 3e jour du cycle"
+    ],
+    "reponse": "Vers le 14e jour (14 jours avant les règles suivantes)"
+  },
+  {
+    "question": "Quel est le rôle principal de la progestérone sécrétée par le corps jaune après l'ovulation ?",
+    "schema": "",
+    "options": [
+      "Maintenir et épaissir la muqueuse utérine (dentelle utérine) en vue d'une éventuelle nidation",
+      "Déclencher l'expulsion du spermatozoïde",
+      "Faire baisser la température du corps à 20 °C",
+      "Détruire les ovocytes"
+    ],
+    "reponse": "Maintenir et épaissir la muqueuse utérine (dentelle utérine) en vue d'une éventuelle nidation"
+  },
+  {
+    "question": "Comment agit la pilule contraceptive combinée (œstroprogestative) ?",
+    "schema": "",
+    "options": [
+      "Elle bloque l'ovulation et modifie la glaire cervicale / muqueuse utérine",
+      "Elle détruit l'embryon après 4 mois de grossesse",
+      "Elle agit uniquement comme un antibiotique",
+      "Elle empêche la circulation sanguine dans l'utérus"
+    ],
+    "reponse": "Elle bloque l'ovulation et modifie la glaire cervicale / muqueuse utérine"
+  },
+  {
+    "question": "Quel moyen de contraception protège à la fois contre les grossesses non désirées et contre les IST / le VIH ?",
+    "schema": "schema_svt_corps.png",
+    "options": [
+      "Le préservatif (masculin ou féminin)",
+      "Le calendrier seul",
+      "Le retrait seul",
+      "Un antalgique"
+    ],
+    "reponse": "Le préservatif (masculin ou féminin)"
+  },
+  {
+    "question": "Pourquoi le système sanguin ABO est-il fondamental lors d'une transfusion sanguine ?",
+    "schema": "schema_svt_coeur.png",
+    "options": [
+      "Pour éviter l'agglutination des globules rouges du donneur par les anticorps du receveur",
+      "Pour augmenter le nombre de neurones",
+      "Pour changer le groupe sanguin du patient",
+      "Pour faire baisser la glycémie"
+    ],
+    "reponse": "Pour éviter l'agglutination des globules rouges du donneur par les anticorps du receveur"
+  },
+  {
+    "question": "Quels anticorps possède naturellement dans son plasma une personne du groupe sanguin A ?",
+    "schema": "schema_svt_coeur.png",
+    "options": [
+      "Des anticorps anti-B",
+      "Des anticorps anti-A",
+      "Des anticorps anti-A et anti-B",
+      "Aucun anticorps anti-A ni anti-B"
+    ],
+    "reponse": "Des anticorps anti-B"
+  },
+  {
+    "question": "Quels antigènes (agglutinogènes) se trouvent à la surface des globules rouges d'une personne du groupe AB ?",
+    "schema": "schema_svt_coeur.png",
+    "options": [
+      "Les antigènes A et B",
+      "Uniquement l'antigène A",
+      "Uniquement l'antigène B",
+      "Aucun antigène A ni B"
+    ],
+    "reponse": "Les antigènes A et B"
+  },
+  {
+    "question": "Pourquoi appelle-t-on parfois le groupe O négatif « donneur universel » de globules rouges (avec précautions) ?",
+    "schema": "schema_svt_coeur.png",
+    "options": [
+      "Parce que ses hématies ne portent ni antigène A, ni antigène B, ni antigène Rhésus D",
+      "Parce qu'il ne possède aucun anticorps dans son plasma",
+      "Parce qu'il peut recevoir du sang de tous les groupes sans risque",
+      "Parce qu'il est le groupe le plus rare"
+    ],
+    "reponse": "Parce que ses hématies ne portent ni antigène A, ni antigène B, ni antigène Rhésus D"
+  },
+  {
+    "question": "Quelle est la différence entre une réponse immunitaire innée (non spécifique) et une réponse adaptative (spécifique) ?",
+    "schema": "",
+    "options": [
+      "L'innée est rapide et immédiate (réaction inflammatoire, phagocytose) ; l'adaptative est plus lente mais ciblée et garde une mémoire",
+      "L'adaptative est toujours présente dès la naissance sans microbe",
+      "L'innée fabrique des anticorps spécifiques",
+      "Il n'y a aucune différence"
+    ],
+    "reponse": "L'innée est rapide et immédiate (réaction inflammatoire, phagocytose) ; l'adaptative est plus lente mais ciblée et garde une mémoire"
+  },
+  {
+    "question": "Quel est le rôle des lymphocytes T cytotoxiques (LT8 / tueurs) ?",
+    "schema": "",
+    "options": [
+      "Détruire les cellules de l'organisme infectées par un virus ou anormales",
+      "Fabriquer les anticorps circulants",
+      "Transporter le dioxygène",
+      "Digérer les lipides dans l'estomac"
+    ],
+    "reponse": "Détruire les cellules de l'organisme infectées par un virus ou anormales"
+  },
+  {
+    "question": "Qu'est-ce qu'une allergie ?",
+    "schema": "",
+    "options": [
+      "Une réaction excessive (hypersensibilité) du système immunitaire envers une substance habituellement inoffensive (allergène)",
+      "Une carence en fer dans le sang",
+      "Une fracture d'un os long",
+      "Une infection bactérienne des reins"
+    ],
+    "reponse": "Une réaction excessive (hypersensibilité) du système immunitaire envers une substance habituellement inoffensive (allergène)"
+  },
+  {
+    "question": "Pourquoi le stade SIDA correspond-il à une phase avancée de l'infection par le VIH ?",
+    "schema": "",
+    "options": [
+      "Parce que la chute importante des lymphocytes T4 entraîne un effondrement des défenses immunitaires et des maladies opportunistes",
+      "Parce que le VIH se transforme en bactérie",
+      "Parce que les globules rouges disparaissent totalement",
+      "Parce que le vaccin devient inefficace"
+    ],
+    "reponse": "Parce que la chute importante des lymphocytes T4 entraîne un effondrement des défenses immunitaires et des maladies opportunistes"
+  },
+  {
+    "question": "Quel est le rôle des cellules gliales et de la myéline autour de certains axones ?",
+    "schema": "schema_svt_corps.png",
+    "options": [
+      "Protéger, nourrir les neurones et accélérer la propagation de l'influx nerveux",
+      "Produire l'urine dans le rein",
+      "Fabriquer la chlorophylle",
+      "Assurer la coagulation sanguine"
+    ],
+    "reponse": "Protéger, nourrir les neurones et accélérer la propagation de l'influx nerveux"
+  },
+  {
+    "question": "Comment se transmet l'influx nerveux d'un neurone à un autre au niveau d'une synapse chimique ?",
+    "schema": "schema_svt_nerveux.png",
+    "options": [
+      "Par la libération de molécules appelées neurotransmetteurs dans la fente synaptique",
+      "Par contact direct des noyaux cellulaires",
+      "Par un courant électrique de 230 V",
+      "Par circulation de la lymphe"
+    ],
+    "reponse": "Par la libération de molécules appelées neurotransmetteurs dans la fente synaptique"
+  },
+  {
+    "question": "Quel est l'effet de l'alcool ou de certaines drogues sur le système nerveux ?",
+    "schema": "schema_svt_nerveux.png",
+    "options": [
+      "Perturber la transmission synaptique, ralentir les réflexes et altérer la vigilance",
+      "Améliorer durablement la mémoire et les réflexes",
+      "Augmenter le nombre de neurones",
+      "Immuniser contre les infections"
+    ],
+    "reponse": "Perturber la transmission synaptique, ralentir les réflexes et altérer la vigilance"
+  },
+  {
+    "question": "Qu'est-ce qu'un réflexe conditionnel (ou réflexe acquis) par rapport à un réflexe inné ?",
+    "schema": "schema_svt_nerveux.png",
+    "options": [
+      "Il nécessite un apprentissage et fait intervenir le cortex cérébral ; l'inné est héréditaire et automatique",
+      "Il est présent dès la naissance sans apprentissage",
+      "Il ne fait intervenir aucun nerf",
+      "Il concerne uniquement les plantes"
+    ],
+    "reponse": "Il nécessite un apprentissage et fait intervenir le cortex cérébral ; l'inné est héréditaire et automatique"
+  },
+  {
+    "question": "Où commence la digestion chimique de l'amidon chez l'Homme ?",
+    "schema": "schema_svt_corps.png",
+    "options": [
+      "Dans la bouche grâce à l'amylase salivaire",
+      "Dans l'estomac grâce à la bile",
+      "Dans le gros intestin",
+      "Dans la vessie"
+    ],
+    "reponse": "Dans la bouche grâce à l'amylase salivaire"
+  },
+  {
+    "question": "Quel est le rôle du pancréas dans la digestion et dans la glycémie ?",
+    "schema": "schema_svt_corps.png",
+    "options": [
+      "Il sécrète des sucs digestifs dans l'intestin et des hormones (insuline, glucagon) dans le sang",
+      "Il filtre l'urine",
+      "Il produit la bile",
+      "Il stocke le dioxygène"
+    ],
+    "reponse": "Il sécrète des sucs digestifs dans l'intestin et des hormones (insuline, glucagon) dans le sang"
+  },
+  {
+    "question": "Dans quel état le glucose est-il mis en réserve dans le foie et les muscles lorsque la glycémie est élevée ?",
+    "schema": "schema_svt_corps.png",
+    "options": [
+      "Sous forme de glycogène",
+      "Sous forme d'urée",
+      "Sous forme d'amidon",
+      "Sous forme d'hémoglobine"
+    ],
+    "reponse": "Sous forme de glycogène"
+  },
+  {
+    "question": "Quelle hormone pancréatique favorise la libération de glucose dans le sang lorsque la glycémie baisse ?",
+    "schema": "schema_svt_coeur.png",
+    "options": [
+      "Le glucagon",
+      "L'insuline",
+      "La testostérone",
+      "L'œstrogène"
+    ],
+    "reponse": "Le glucagon"
+  },
+  {
+    "question": "Quelle est la principale différence de composition entre le plasma sanguin et l'urine normale d'une personne saine ?",
+    "schema": "schema_svt_coeur.png",
+    "options": [
+      "L'urine normale ne contient ni glucose ni protéines (ou macromolécules) et concentre l'urée",
+      "L'urine contient plus de globules rouges que le sang",
+      "Le plasma contient de l'urée mais pas d'eau",
+      "L'urine contient beaucoup de glucose"
+    ],
+    "reponse": "L'urine normale ne contient ni glucose ni protéines (ou macromolécules) et concentre l'urée"
+  },
+  {
+    "question": "Comment la respiration cellulaire diffère-t-elle de la fermentation ?",
+    "schema": "schema_svt_poumon.png",
+    "options": [
+      "La respiration utilise le dioxygène et dégrade complètement le glucose avec un fort rendement énergétique ; la fermentation se fait sans O₂ avec un rendement moindre",
+      "La fermentation libère plus d'énergie que la respiration",
+      "La respiration se fait uniquement sans oxygène",
+      "La fermentation produit du dioxygène"
+    ],
+    "reponse": "La respiration utilise le dioxygène et dégrade complètement le glucose avec un fort rendement énergétique ; la fermentation se fait sans O₂ avec un rendement moindre"
+  },
+  {
+    "question": "Dans quel organite cellulaire se déroule principalement la respiration cellulaire ?",
+    "schema": "schema_svt_poumon.png",
+    "options": [
+      "La mitochondrie",
+      "Le chloroplaste",
+      "La paroi cellulosique",
+      "Le vacuole"
+    ],
+    "reponse": "La mitochondrie"
+  },
+  {
+    "question": "Dans quel organite des cellules végétales chlorophylliennes se déroule la photosynthèse ?",
+    "schema": "schema_svt_corps.png",
+    "options": [
+      "Le chloroplaste",
+      "La mitochondrie",
+      "Le lysosome",
+      "Le centriole"
+    ],
+    "reponse": "Le chloroplaste"
+  },
+  {
+    "question": "Pourquoi une plante verte placée à l'obscurité consomme-t-elle du dioxygène et rejette-t-elle du dioxyde de carbone ?",
+    "schema": "schema_svt_poumon.png",
+    "options": [
+      "Parce qu'elle respire en permanence, alors que la photosynthèse nécessite de la lumière",
+      "Parce qu'elle devient un animal",
+      "Parce qu'elle n'a plus de racines",
+      "Parce qu'elle arrête tout échange gazeux"
+    ],
+    "reponse": "Parce qu'elle respire en permanence, alors que la photosynthèse nécessite de la lumière"
+  },
+  {
+    "question": "Comment l'eau monte-t-elle des racines jusqu'aux feuilles d'un grand arbre ?",
+    "schema": "",
+    "options": [
+      "Grâce à la transpiration foliaire qui crée une aspiration, à la capillarité et à la poussée racinaire",
+      "Grâce au battement d'un cœur végétal",
+      "Uniquement par gravité vers le haut",
+      "Grâce aux muscles de la tige"
+    ],
+    "reponse": "Grâce à la transpiration foliaire qui crée une aspiration, à la capillarité et à la poussée racinaire"
+  },
+  {
+    "question": "Qu'est-ce qu'une espèce endémique ?",
+    "schema": "",
+    "options": [
+      "Une espèce qui ne vit naturellement que dans une région ou un pays géographiquement délimité",
+      "Une espèce qui a disparu depuis des millions d'années",
+      "Une espèce présente sur tous les continents",
+      "Une espèce uniquement cultivée en laboratoire"
+    ],
+    "reponse": "Une espèce qui ne vit naturellement que dans une région ou un pays géographiquement délimité"
+  },
+  {
+    "question": "Qu'est-ce qu'une espèce invasive (envahissante) ?",
+    "schema": "",
+    "options": [
+      "Une espèce introduite hors de son aire naturelle qui prolifère et menace la biodiversité locale",
+      "Une espèce protégée dans un parc national",
+      "Une espèce incapable de se reproduire",
+      "Un minéral du sol"
+    ],
+    "reponse": "Une espèce introduite hors de son aire naturelle qui prolifère et menace la biodiversité locale"
+  },
+  {
+    "question": "Quel est l'impact de l'utilisation excessive d'engrais chimiques et de pesticides près des cours d'eau ?",
+    "schema": "",
+    "options": [
+      "Pollution des eaux, eutrophisation (prolifération d'algues) et mortalité de la faune aquatique",
+      "Augmentation naturelle de l'oxygène dissous en profondeur",
+      "Purification automatique de l'eau potable",
+      "Disparition des sols"
+    ],
+    "reponse": "Pollution des eaux, eutrophisation (prolifération d'algues) et mortalité de la faune aquatique"
+  },
+  {
+    "question": "Quel est le rôle des légumineuses (comme le haricot, l'arachide ou le soja) en association avec certaines bactéries du sol ?",
+    "schema": "",
+    "options": [
+      "Enrichir le sol en azote assimilable grâce à la fixation de l'azote atmosphérique",
+      "Appauvrir le sol en eau",
+      "Produire du pétrole",
+      "Bloquer la photosynthèse des plantes voisines"
+    ],
+    "reponse": "Enrichir le sol en azote assimilable grâce à la fixation de l'azote atmosphérique"
+  },
+  {
+    "question": "Qu'est-ce que l'érosion des sols et comment la limiter sur une pente ?",
+    "schema": "schema_svt_corps.png",
+    "options": [
+      "L'arrachement et l'entraînement de la couche arable par l'eau ou le vent ; on la limite par le reboisement, les courbes de niveau et les plantes de couverture",
+      "La formation de pétrole ; on la limite en coupant tous les arbres",
+      "L'augmentation de l'épaisseur du sol ; on la limite en labourant dans le sens de la pente",
+      "La solidification des nuages"
+    ],
+    "reponse": "L'arrachement et l'entraînement de la couche arable par l'eau ou le vent ; on la limite par le reboisement, les courbes de niveau et les plantes de couverture"
+  },
+  {
+    "question": "Pourquoi le marasme nutritionnel diffère-t-il du kwashiorkor ?",
+    "schema": "",
+    "options": [
+      "Le marasme est dû à une malnutrition globale (manque d'énergie et de protéines, amaigrissement marqué) ; le kwashiorkor est surtout lié à un déficit protéique avec œdèmes",
+      "Le marasme est contagieux par contact",
+      "Le kwashiorkor est causé par un excès de vitamines",
+      "Ils ont exactement les mêmes causes et symptômes"
+    ],
+    "reponse": "Le marasme est dû à une malnutrition globale (manque d'énergie et de protéines, amaigrissement marqué) ; le kwashiorkor est surtout lié à un déficit protéique avec œdèmes"
+  },
+  {
+    "question": "Quel nutriment est indispensable à la prévention du goitre (lié au fonctionnement de la glande thyroïde) ?",
+    "schema": "",
+    "options": [
+      "L'iode",
+      "La vitamine D",
+      "Le sodium seul",
+      "Le glucose"
+    ],
+    "reponse": "L'iode"
+  },
+  {
+    "question": "Quel nutriment et quel facteur environnemental favorisent la fixation du calcium sur les os chez l'enfant (prévention du rachitisme) ?",
+    "schema": "schema_svt_corps.png",
+    "options": [
+      "La vitamine D (et l'exposition modérée au soleil) avec le calcium et le phosphore",
+      "La vitamine C seule",
+      "Le sel de cuisine en excès",
+      "L'alcool"
+    ],
+    "reponse": "La vitamine D (et l'exposition modérée au soleil) avec le calcium et le phosphore"
+  },
+  {
+    "question": "Quel est le rôle de la double fécondation chez les plantes à fleurs (Angiospermes) ?",
+    "schema": "schema_svt_corps.png",
+    "options": [
+      "Former à la fois la cellule-œuf (futur embryon) et l'albumen (tissu de réserve nutritif de la graine)",
+      "Transformer la fleur en racine",
+      "Empêcher la formation du fruit",
+      "Produire du dioxygène"
+    ],
+    "reponse": "Former à la fois la cellule-œuf (futur embryon) et l'albumen (tissu de réserve nutritif de la graine)"
+  },
+  {
+    "question": "Lors de la germination d'une graine, quelles sont les réserves utilisées par la plantule avant qu'elle ne puisse faire sa propre photosynthèse ?",
+    "schema": "schema_svt_corps.png",
+    "options": [
+      "Les réserves nutritives de la graine (amidon, lipides, protéines dans les cotylédons ou l'albumen)",
+      "Les réserves du sang",
+      "L'oxyde de fer",
+      "L'urine"
+    ],
+    "reponse": "Les réserves nutritives de la graine (amidon, lipides, protéines dans les cotylédons ou l'albumen)"
+  },
+  {
+    "question": "Quelles sont les conditions extérieures indispensables à la germination d'une graine viable ?",
+    "schema": "",
+    "options": [
+      "L'eau, le dioxygène et une température favorable",
+      "Uniquement la lumière vive et le sel",
+      "L'absence totale d'eau et le gel",
+      "Uniquement du dioxyde de carbone pur"
+    ],
+    "reponse": "L'eau, le dioxygène et une température favorable"
+  },
+  {
+    "question": "Pourquoi le sang qui sort des reins par la veine rénale est-il moins riche en urée que celui qui y entre par l'artère rénale ?",
+    "schema": "schema_svt_coeur.png",
+    "options": [
+      "Parce que les reins ont filtré et éliminé une grande partie de l'urée dans l'urine",
+      "Parce que le rein a fabriqué de l'urée",
+      "Parce que le sang s'est arrêté dans le rein",
+      "Parce que la veine rénale est plus étroite"
+    ],
+    "reponse": "Parce que les reins ont filtré et éliminé une grande partie de l'urée dans l'urine"
+  },
+  {
+    "question": "Quel est le rôle du dialogue hormonal entre l'hypophyse et les glandes reproductrices (ovaires / testicules) ?",
+    "schema": "schema_svt_corps.png",
+    "options": [
+      "L'hypophyse sécrète des hormones (LH et FSH) qui stimulent le fonctionnement des ovaires et des testicules",
+      "L'hypophyse filtre l'urine",
+      "Les testicules commandent la digestion gastrique",
+      "L'hypophyse produit les globules rouges"
+    ],
+    "reponse": "L'hypophyse sécrète des hormones (LH et FSH) qui stimulent le fonctionnement des ovaires et des testicules"
+  },
+  {
+    "question": "Que se produit-il au niveau de la muqueuse utérine s'il n'y a pas eu fécondation en fin de cycle ?",
+    "schema": "schema_svt_corps.png",
+    "options": [
+      "La chute des taux d'œstrogènes et de progestérone entraîne l'élimination de la couche superficielle de la muqueuse : ce sont les règles",
+      "La muqueuse s'épaissit indéfiniment sans règles",
+      "L'utérus expulse un fœtus",
+      "L'ovaire cesse définitivement de fonctionner"
+    ],
+    "reponse": "La chute des taux d'œstrogènes et de progestérone entraîne l'élimination de la couche superficielle de la muqueuse : ce sont les règles"
+  },
+  {
+    "question": "Quel est le rôle de la barrière placentaire chez la femme enceinte ?",
+    "schema": "",
+    "options": [
+      "Permettre les échanges de nutriments, gaz et déchets tout en filtrant certaines substances, mais sans mélanger les sangs maternel et fœtal",
+      "Mélanger directement le sang de la mère et celui du fœtus",
+      "Empêcher tout échange de dioxygène",
+      "Produire les ovules de la mère"
+    ],
+    "reponse": "Permettre les échanges de nutriments, gaz et déchets tout en filtrant certaines substances, mais sans mélanger les sangs maternel et fœtal"
+  },
+  {
+    "question": "Pourquoi certains virus ou médicaments peuvent-ils tout de même traverser le placenta et affecter le fœtus ?",
+    "schema": "",
+    "options": [
+      "Parce que le placenta n'est pas une barrière absolue et laisse passer certaines petites molécules, virus (comme la rubéole) ou substances toxiques",
+      "Parce que le fœtus respire par la bouche",
+      "Parce que le placenta est absent pendant toute la grossesse",
+      "Parce que le sang fœtal est identique à l'eau pure"
+    ],
+    "reponse": "Parce que le placenta n'est pas une barrière absolue et laisse passer certaines petites molécules, virus (comme la rubéole) ou substances toxiques"
+  },
+  {
+    "question": "Quel est l'intérêt de la gestion durable des déchets ménagers et plastiques en milieu urbain ?",
+    "schema": "",
+    "options": [
+      "Réduire l'obstruction des caniveaux (inondations), limiter les gîtes larvaires de moustiques et protéger l'environnement",
+      "Augmenter le volume des déchets dans les rues",
+      "Favoriser la prolifération des rats et microbes",
+      "Remplacer le recyclage par l'enfouissement sauvage"
+    ],
+    "reponse": "Réduire l'obstruction des caniveaux (inondations), limiter les gîtes larvaires de moustiques et protéger l'environnement"
+  },
+  {
+    "question": "Dans une pyramide des âges ou une chaîne trophique, que représente le niveau trophique d'un consommateur secondaire ?",
+    "schema": "",
+    "options": [
+      "Un organisme qui se nourrit principalement d'herbivores (consommateurs primaires)",
+      "Un végétal chlorophyllien producteur",
+      "Un décomposeur du sol",
+      "Un minéral"
+    ],
+    "reponse": "Un organisme qui se nourrit principalement d'herbivores (consommateurs primaires)"
+  }
+]

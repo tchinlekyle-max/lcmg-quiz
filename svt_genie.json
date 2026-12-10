@@ -1,0 +1,552 @@
+[
+  {
+    "question": "Quel est le rôle de la mitose dans la croissance d'un organisme pluricellulaire ?",
+    "schema": "schema_svt_corps.png",
+    "options": [
+      "Multiplier les cellules tout en conservant le même nombre de chromosomes",
+      "Diviser par deux le nombre de chromosomes",
+      "Transformer un ovule en spermatozoïde",
+      "Détruire les cellules âgées"
+    ],
+    "reponse": "Multiplier les cellules tout en conservant le même nombre de chromosomes"
+  },
+  {
+    "question": "Quelle est la molécule qui porte l'information génétique à l'intérieur des chromosomes ?",
+    "schema": "schema_svt_corps.png",
+    "options": [
+      "L'ADN (acide désoxyribonucléique)",
+      "L'hémoglobine",
+      "L'insuline",
+      "La cellulose"
+    ],
+    "reponse": "L'ADN (acide désoxyribonucléique)"
+  },
+  {
+    "question": "Qu'est-ce qu'un gène ?",
+    "schema": "",
+    "options": [
+      "Une portion d'ADN qui commande un caractère héréditaire",
+      "Un type de globule blanc",
+      "Une hormone sexuelle",
+      "Un organite respiratoire"
+    ],
+    "reponse": "Une portion d'ADN qui commande un caractère héréditaire"
+  },
+  {
+    "question": "Quel est le nom de la division cellulaire qui produit les gamètes (cellules sexuelles) ?",
+    "schema": "schema_svt_corps.png",
+    "options": [
+      "La méiose",
+      "La mitose",
+      "La phagocytose",
+      "La fermentation"
+    ],
+    "reponse": "La méiose"
+  },
+  {
+    "question": "Combien de chromosomes possède normalement une cellule somatique (non sexuelle) humaine ?",
+    "schema": "schema_svt_corps.png",
+    "options": [
+      "46 chromosomes (23 paires)",
+      "23 chromosomes",
+      "44 chromosomes",
+      "48 chromosomes"
+    ],
+    "reponse": "46 chromosomes (23 paires)"
+  },
+  {
+    "question": "Combien de chromosomes possède normalement un spermatozoïde ou un ovule humain ?",
+    "schema": "schema_svt_corps.png",
+    "options": [
+      "23 chromosomes",
+      "46 chromosomes",
+      "22 chromosomes",
+      "92 chromosomes"
+    ],
+    "reponse": "23 chromosomes"
+  },
+  {
+    "question": "Quels sont les chromosomes sexuels chez une femme humaine normale ?",
+    "schema": "schema_svt_corps.png",
+    "options": [
+      "XX",
+      "XY",
+      "YY",
+      "X0"
+    ],
+    "reponse": "XX"
+  },
+  {
+    "question": "Quels sont les chromosomes sexuels chez un homme humain normal ?",
+    "schema": "schema_svt_corps.png",
+    "options": [
+      "XY",
+      "XX",
+      "YY",
+      "X0"
+    ],
+    "reponse": "XY"
+  },
+  {
+    "question": "Qu'est-ce que la nidation ?",
+    "schema": "",
+    "options": [
+      "La fixation de l'embryon dans la muqueuse de l'utérus",
+      "La libération d'un ovule par l'ovaire",
+      "La rencontre du spermatozoïde et de l'ovule",
+      "L'expulsion du bébé à la naissance"
+    ],
+    "reponse": "La fixation de l'embryon dans la muqueuse de l'utérus"
+  },
+  {
+    "question": "Comment appelle-t-on l'expulsion d'un ovule mature par l'ovaire ?",
+    "schema": "schema_svt_corps.png",
+    "options": [
+      "L'ovulation",
+      "La fécondation",
+      "La menstruation",
+      "La gestation"
+    ],
+    "reponse": "L'ovulation"
+  },
+  {
+    "question": "Quelles hormones ovariennes sont principalement sécrétées par les ovaires au cours du cycle sexuel ?",
+    "schema": "schema_svt_corps.png",
+    "options": [
+      "Les œstrogènes et la progestérone",
+      "L'insuline et le glucagon",
+      "L'adrénaline et la thyroxine",
+      "La testostérone uniquement"
+    ],
+    "reponse": "Les œstrogènes et la progestérone"
+  },
+  {
+    "question": "Quelle hormone est produite principalement par les testicules et détermine les caractères sexuels masculins ?",
+    "schema": "schema_svt_corps.png",
+    "options": [
+      "La testostérone",
+      "La progestérone",
+      "L'œstradiol",
+      "La prolactine"
+    ],
+    "reponse": "La testostérone"
+  },
+  {
+    "question": "Quel est le trajet schématique de la petite circulation (circulation pulmonaire) ?",
+    "schema": "schema_svt_coeur.png",
+    "options": [
+      "Cœur droit → poumons → cœur gauche",
+      "Cœur gauche → poumons → cœur droit",
+      "Cœur gauche → organes → cœur droit",
+      "Poumons → cœur droit → reins"
+    ],
+    "reponse": "Cœur droit → poumons → cœur gauche"
+  },
+  {
+    "question": "Quel est le trajet schématique de la grande circulation (circulation générale) ?",
+    "schema": "schema_svt_coeur.png",
+    "options": [
+      "Cœur gauche → organes → cœur droit",
+      "Cœur droit → organes → cœur gauche",
+      "Cœur droit → poumons → cœur gauche",
+      "Cerveau → cœur gauche → poumons"
+    ],
+    "reponse": "Cœur gauche → organes → cœur droit"
+  },
+  {
+    "question": "Pourquoi la paroi du ventricule gauche est-elle plus épaisse que celle du ventricule droit ?",
+    "schema": "",
+    "options": [
+      "Parce qu'il propulse le sang dans tout l'organisme à plus forte pression",
+      "Parce qu'il reçoit le sang des veines caves",
+      "Parce qu'il filtre le sang",
+      "Parce qu'il ne contient pas de muscle"
+    ],
+    "reponse": "Parce qu'il propulse le sang dans tout l'organisme à plus forte pression"
+  },
+  {
+    "question": "Quel pigment contenu dans les globules rouges fixe le dioxygène ?",
+    "schema": "schema_svt_coeur.png",
+    "options": [
+      "L'hémoglobine",
+      "La chlorophylle",
+      "La mélanine",
+      "La myosine"
+    ],
+    "reponse": "L'hémoglobine"
+  },
+  {
+    "question": "Qu'est-ce que la phagocytose ?",
+    "schema": "schema_svt_corps.png",
+    "options": [
+      "L'ingestion et la digestion d'un microbe par un phagocyte (globule blanc)",
+      "La division d'une cellule en deux",
+      "La filtration du sang par le rein",
+      "La fabrication d'amidon par la plante"
+    ],
+    "reponse": "L'ingestion et la digestion d'un microbe par un phagocyte (globule blanc)"
+  },
+  {
+    "question": "Qu'est-ce qu'un antigène ?",
+    "schema": "",
+    "options": [
+      "Une substance étrangère à l'organisme capable de déclencher une réponse immunitaire",
+      "Un anticorps produit par les globules rouges",
+      "Une vitamine du lait",
+      "Un nutriment énergétique"
+    ],
+    "reponse": "Une substance étrangère à l'organisme capable de déclencher une réponse immunitaire"
+  },
+  {
+    "question": "Qu'est-ce qu'un anticorps ?",
+    "schema": "",
+    "options": [
+      "Une protéine produite par certains lymphocytes pour neutraliser un antigène spécifique",
+      "Un microbe pathogène",
+      "Une cellule du muscle cardiaque",
+      "Un déchet éliminé par l'urine"
+    ],
+    "reponse": "Une protéine produite par certains lymphocytes pour neutraliser un antigène spécifique"
+  },
+  {
+    "question": "Quelles cellules produisent les anticorps lors d'une réponse immunitaire spécifique ?",
+    "schema": "schema_svt_corps.png",
+    "options": [
+      "Les lymphocytes B (différenciés en plasmocytes)",
+      "Les hématies",
+      "Les plaquettes sanguines",
+      "Les neurones moteurs"
+    ],
+    "reponse": "Les lymphocytes B (différenciés en plasmocytes)"
+  },
+  {
+    "question": "Quelle est la différence essentielle entre la vaccination et la sérothérapie ?",
+    "schema": "",
+    "options": [
+      "Le vaccin stimule une immunité active et durable ; le sérum apporte des anticorps prêts à l'emploi",
+      "Le sérum agit plus lentement que le vaccin",
+      "Le vaccin contient des anticorps humains",
+      "Il n'y a aucune différence"
+    ],
+    "reponse": "Le vaccin stimule une immunité active et durable ; le sérum apporte des anticorps prêts à l'emploi"
+  },
+  {
+    "question": "Quel type de cellules immunitaires le VIH cible-t-il et détruit-il principalement ?",
+    "schema": "schema_svt_corps.png",
+    "options": [
+      "Les lymphocytes T4 (CD4)",
+      "Les globules rouges",
+      "Les plaquettes",
+      "Les cellules épidermiques"
+    ],
+    "reponse": "Les lymphocytes T4 (CD4)"
+  },
+  {
+    "question": "Quelles sont les trois principales voies de transmission du VIH ?",
+    "schema": "",
+    "options": [
+      "Sexuelle non protégée, sanguine (sang contaminé/objets coupants) et mère-enfant",
+      "Par l'air respiré, l'eau et les piqûres de moustiques",
+      "Par la salive, la poignée de main et les vêtements",
+      "Uniquement par l'eau du robinet"
+    ],
+    "reponse": "Sexuelle non protégée, sanguine (sang contaminé/objets coupants) et mère-enfant"
+  },
+  {
+    "question": "Comment se transmet le message nerveux le long d'un neurone ?",
+    "schema": "schema_svt_nerveux.png",
+    "options": [
+      "Sous forme d'influx nerveux (signal bioélectrique)",
+      "Par le sang",
+      "Par diffusion de lumière",
+      "Par des ondes sonores"
+    ],
+    "reponse": "Sous forme d'influx nerveux (signal bioélectrique)"
+  },
+  {
+    "question": "Comment appelle-t-on la zone de communication entre deux neurones ?",
+    "schema": "schema_svt_nerveux.png",
+    "options": [
+      "Une synapse",
+      "Un axone",
+      "Un alvéole",
+      "Un néphron"
+    ],
+    "reponse": "Une synapse"
+  },
+  {
+    "question": "Qu'est-ce qu'un réflexe médullaire (ou réflexe inné) ?",
+    "schema": "schema_svt_nerveux.png",
+    "options": [
+      "Une réponse rapide, involontaire et stéréotypée mettant en jeu la moelle épinière",
+      "Un mouvement lent et réfléchi commandé par le cortex",
+      "Une digestion dans l'estomac",
+      "Une sécrétion d'hormone"
+    ],
+    "reponse": "Une réponse rapide, involontaire et stéréotypée mettant en jeu la moelle épinière"
+  },
+  {
+    "question": "Quel est le trajet de l'influx nerveux dans un arc réflexe simple ?",
+    "schema": "schema_svt_nerveux.png",
+    "options": [
+      "Récepteur sensoriel → nerf sensitif → moelle épinière → nerf moteur → effecteur",
+      "Effecteur → cerveau → nerf moteur → récepteur",
+      "Cerveau → estomac → cœur → poumon",
+      "Nerf moteur → moelle épinière → récepteur"
+    ],
+    "reponse": "Récepteur sensoriel → nerf sensitif → moelle épinière → nerf moteur → effecteur"
+  },
+  {
+    "question": "Dans l'intestin grêle, quelles structures augmentent considérablement la surface d'absorption des nutriments ?",
+    "schema": "schema_svt_corps.png",
+    "options": [
+      "Les villosités et microvillosités intestinales",
+      "Les alvéoles pulmonaires",
+      "Les papilles gustatives",
+      "Les valves cardiaques"
+    ],
+    "reponse": "Les villosités et microvillosités intestinales"
+  },
+  {
+    "question": "Quels sont les trois grands groupes de nutriments issus de la digestion ?",
+    "schema": "schema_svt_corps.png",
+    "options": [
+      "Glucose (oses), acides aminés et acides gras + glycérol",
+      "Amidon, protéines brutes et graisses solides",
+      "Oxygène, azote et argon",
+      "Vitamines, eau et sel uniquement"
+    ],
+    "reponse": "Glucose (oses), acides aminés et acides gras + glycérol"
+  },
+  {
+    "question": "Quel organe joue un rôle clé dans la régulation du taux de glucose dans le sang (glycémie) avec le pancréas ?",
+    "schema": "schema_svt_coeur.png",
+    "options": [
+      "Le foie",
+      "La rate",
+      "La thyroïde",
+      "Le poumon"
+    ],
+    "reponse": "Le foie"
+  },
+  {
+    "question": "Quelle hormone pancréatique fait baisser le taux de glucose dans le sang ?",
+    "schema": "schema_svt_coeur.png",
+    "options": [
+      "L'insuline",
+      "L'adrénaline",
+      "La thyroxine",
+      "La testostérone"
+    ],
+    "reponse": "L'insuline"
+  },
+  {
+    "question": "Quelle est l'unité structurale et fonctionnelle du rein qui assure la filtration du sang ?",
+    "schema": "schema_svt_coeur.png",
+    "options": [
+      "Le néphron",
+      "L'alvéole",
+      "Le neurone",
+      "La fibre musculaire"
+    ],
+    "reponse": "Le néphron"
+  },
+  {
+    "question": "Quelle est l'équation résumée de la photosynthèse chez une plante verte chlorophyllienne ?",
+    "schema": "schema_svt_corps.png",
+    "options": [
+      "CO₂ + H₂O + lumière → matière organique (glucose) + O₂",
+      "O₂ + glucose → CO₂ + H₂O + énergie",
+      "N₂ + H₂O → protéines + CO₂",
+      "CO₂ + O₂ → amidon + eau"
+    ],
+    "reponse": "CO₂ + H₂O + lumière → matière organique (glucose) + O₂"
+  },
+  {
+    "question": "Qu'est-ce que la respiration cellulaire ?",
+    "schema": "schema_svt_poumon.png",
+    "options": [
+      "L'oxydation de nutriments (comme le glucose) avec du dioxygène pour libérer de l'énergie",
+      "La fabrication de glucose à partir de la lumière",
+      "La filtration de l'urine",
+      "La circulation de la sève brute"
+    ],
+    "reponse": "L'oxydation de nutriments (comme le glucose) avec du dioxygène pour libérer de l'énergie"
+  },
+  {
+    "question": "Quelle est la différence entre la sève brute et la sève élaborée chez une plante ?",
+    "schema": "",
+    "options": [
+      "La sève brute contient eau et sels minéraux ; la sève élaborée contient en plus des matières organiques",
+      "La sève élaborée ne contient pas d'eau",
+      "La sève brute circule uniquement dans les fleurs",
+      "Elles ont exactement la même composition"
+    ],
+    "reponse": "La sève brute contient eau et sels minéraux ; la sève élaborée contient en plus des matières organiques"
+  },
+  {
+    "question": "Par quels vaisseaux circule principalement la sève brute des racines vers les feuilles ?",
+    "schema": "",
+    "options": [
+      "Le xylème",
+      "Le phloème",
+      "Les stomates",
+      "Les lenticelles"
+    ],
+    "reponse": "Le xylème"
+  },
+  {
+    "question": "Par quels vaisseaux circule principalement la sève élaborée ?",
+    "schema": "",
+    "options": [
+      "Le phloème",
+      "Le xylème",
+      "Les racines absorbantes",
+      "L'épiderme"
+    ],
+    "reponse": "Le phloème"
+  },
+  {
+    "question": "Quels sont les petits orifices situés surtout sous les feuilles permettant les échanges gazeux et la transpiration ?",
+    "schema": "",
+    "options": [
+      "Les stomates",
+      "Les poils absorbants",
+      "Les nodosités",
+      "Les sépales"
+    ],
+    "reponse": "Les stomates"
+  },
+  {
+    "question": "Quel est le rôle des poils absorbants des racines ?",
+    "schema": "",
+    "options": [
+      "Absorber l'eau et les sels minéraux du sol",
+      "Réaliser la photosynthèse",
+      "Produire du pollen",
+      "Fixer le dioxyde de carbone de l'air"
+    ],
+    "reponse": "Absorber l'eau et les sels minéraux du sol"
+  },
+  {
+    "question": "Qu'est-ce qu'un réseau trophique (réseau alimentaire) ?",
+    "schema": "",
+    "options": [
+      "L'ensemble de chaînes alimentaires interconnectées au sein d'un écosystème",
+      "Un seul animal carnivore",
+      "Un type de sol argileux",
+      "Un cycle de l'eau"
+    ],
+    "reponse": "L'ensemble de chaînes alimentaires interconnectées au sein d'un écosystème"
+  },
+  {
+    "question": "Pourquoi observe-t-on généralement une diminution de la biomasse à chaque maillon d'une chaîne alimentaire ?",
+    "schema": "",
+    "options": [
+      "Parce qu'une grande partie de l'énergie est utilisée pour le fonctionnement de l'organisme ou perdue sous forme de chaleur et déchets",
+      "Parce que les animaux refusent de manger",
+      "Parce que l'énergie augmente à chaque étape",
+      "Parce que les plantes n'ont pas d'énergie"
+    ],
+    "reponse": "Parce qu'une grande partie de l'énergie est utilisée pour le fonctionnement de l'organisme ou perdue sous forme de chaleur et déchets"
+  },
+  {
+    "question": "Quel est le principal gaz à effet de serre lié aux activités humaines (combustibles fossiles, déforestation) ?",
+    "schema": "schema_svt_corps.png",
+    "options": [
+      "Le dioxyde de carbone (CO₂)",
+      "Le dihydrogène (H₂)",
+      "L'hélium (He)",
+      "Le néon (Ne)"
+    ],
+    "reponse": "Le dioxyde de carbone (CO₂)"
+  },
+  {
+    "question": "Quelle est la différence entre une maladie infectieuse et une maladie carentielle ?",
+    "schema": "",
+    "options": [
+      "La maladie infectieuse est due à un microbe ; la maladie carentielle est due au manque d'un nutriment essentiel",
+      "La maladie carentielle est contagieuse par l'air",
+      "La maladie infectieuse est toujours héréditaire",
+      "Il n'y a aucune différence"
+    ],
+    "reponse": "La maladie infectieuse est due à un microbe ; la maladie carentielle est due au manque d'un nutriment essentiel"
+  },
+  {
+    "question": "Quelle maladie carentielle est liée à une carence sévère en protéines chez le jeune enfant ?",
+    "schema": "",
+    "options": [
+      "Le kwashiorkor",
+      "La myopie",
+      "L'asthme",
+      "Le tétanos"
+    ],
+    "reponse": "Le kwashiorkor"
+  },
+  {
+    "question": "Quel est le rôle de la bile produite par le foie et stockée dans la vésicule biliaire ?",
+    "schema": "schema_svt_corps.png",
+    "options": [
+      "Émulsionner les lipides (graisses) pour faciliter l'action des enzymes digestives",
+      "Digérer les protéines en acides aminés",
+      "Fabriquer des globules rouges",
+      "Filtrer l'air inspiré"
+    ],
+    "reponse": "Émulsionner les lipides (graisses) pour faciliter l'action des enzymes digestives"
+  },
+  {
+    "question": "Quel est le rôle des enzymes digestives ?",
+    "schema": "",
+    "options": [
+      "Accélérer la simplification moléculaire des aliments complexes en nutriments",
+      "Transportez l'oxygène dans le sang",
+      "Durcir les os",
+      "Fermer les valves cardiaques"
+    ],
+    "reponse": "Accélérer la simplification moléculaire des aliments complexes en nutriments"
+  },
+  {
+    "question": "Pourquoi le sang artériel quittant le ventricule gauche est-il riche en dioxygène ?",
+    "schema": "schema_svt_coeur.png",
+    "options": [
+      "Parce qu'il vient de s'enrichir en O₂ au niveau des poumons puis est passé par l'oreillette gauche",
+      "Parce qu'il a traversé les reins",
+      "Parce qu'il vient de l'estomac",
+      "Parce qu'il contient des bactéries bénéfiques"
+    ],
+    "reponse": "Parce qu'il vient de s'enrichir en O₂ au niveau des poumons puis est passé par l'oreillette gauche"
+  },
+  {
+    "question": "Quel est le rôle des valvules cardiaques (auriculo-ventriculaires et sigmoïdes) ?",
+    "schema": "schema_svt_coeur.png",
+    "options": [
+      "Assurer une circulation du sang à sens unique et éviter les reflux",
+      "Produire l'influx électrique du cœur",
+      "Fabriquer des anticorps",
+      "Stocker le sang"
+    ],
+    "reponse": "Assurer une circulation du sang à sens unique et éviter les reflux"
+  },
+  {
+    "question": "Comment se nomme la bactérie responsable du tétanos ?",
+    "schema": "schema_svt_corps.png",
+    "options": [
+      "Clostridium tetani (bacille tétanique)",
+      "Plasmodium falciparum",
+      "Mycobacterium tuberculosis",
+      "Vibrio cholerae"
+    ],
+    "reponse": "Clostridium tetani (bacille tétanique)"
+  },
+  {
+    "question": "Quel geste de prévention est essentiel face à une plaie souillée pour éviter le tétanos ?",
+    "schema": "schema_svt_corps.png",
+    "options": [
+      "Nettoyer/désinfecter la plaie et vérifier la mise à jour de la vaccination antitétanique",
+      "Appliquer de la terre humide sur la plaie",
+      "Ne rien faire si la plaie est petite",
+      "Prendre un antibiotique sans avis médical à vie"
+    ],
+    "reponse": "Nettoyer/désinfecter la plaie et vérifier la mise à jour de la vaccination antitétanique"
+  }
+]

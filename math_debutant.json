@@ -1,0 +1,552 @@
+[
+  {
+    "question": "Calcule : (-7) + (+12)",
+    "schema": "",
+    "options": [
+      "5",
+      "-5",
+      "19",
+      "-19"
+    ],
+    "reponse": "5"
+  },
+  {
+    "question": "Calcule : (-9) - (-4)",
+    "schema": "",
+    "options": [
+      "-5",
+      "-13",
+      "5",
+      "13"
+    ],
+    "reponse": "-5"
+  },
+  {
+    "question": "Calcule : (-6) × (-5)",
+    "schema": "",
+    "options": [
+      "30",
+      "-30",
+      "-11",
+      "11"
+    ],
+    "reponse": "30"
+  },
+  {
+    "question": "Calcule : (-24) ÷ (+6)",
+    "schema": "",
+    "options": [
+      "-4",
+      "4",
+      "-18",
+      "18"
+    ],
+    "reponse": "-4"
+  },
+  {
+    "question": "Quelle est la valeur de (-3)² ?",
+    "schema": "",
+    "options": [
+      "9",
+      "-9",
+      "6",
+      "-6"
+    ],
+    "reponse": "9"
+  },
+  {
+    "question": "Quelle est la valeur de -3² ?",
+    "schema": "",
+    "options": [
+      "-9",
+      "9",
+      "-6",
+      "6"
+    ],
+    "reponse": "-9"
+  },
+  {
+    "question": "Développe et réduis : 3(2x + 5)",
+    "schema": "",
+    "options": [
+      "6x + 15",
+      "6x + 5",
+      "5x + 15",
+      "6x - 15"
+    ],
+    "reponse": "6x + 15"
+  },
+  {
+    "question": "Factorise : 4x + 12",
+    "schema": "",
+    "options": [
+      "4(x + 3)",
+      "4(x + 12)",
+      "x(4 + 12)",
+      "2(2x + 3)"
+    ],
+    "reponse": "4(x + 3)"
+  },
+  {
+    "question": "Résous l'équation : x + 9 = 15",
+    "schema": "",
+    "options": [
+      "x = 6",
+      "x = 24",
+      "x = -6",
+      "x = 15/9"
+    ],
+    "reponse": "x = 6"
+  },
+  {
+    "question": "Résous l'équation : 3x = 21",
+    "schema": "",
+    "options": [
+      "x = 7",
+      "x = 18",
+      "x = 63",
+      "x = 3/21"
+    ],
+    "reponse": "x = 7"
+  },
+  {
+    "question": "Quel est le PGCD de 12 et 18 ?",
+    "schema": "",
+    "options": [
+      "6",
+      "36",
+      "3",
+      "2"
+    ],
+    "reponse": "6"
+  },
+  {
+    "question": "Quel est le PPCM de 4 et 6 ?",
+    "schema": "",
+    "options": [
+      "12",
+      "24",
+      "2",
+      "10"
+    ],
+    "reponse": "12"
+  },
+  {
+    "question": "Calcule : 2/3 + 1/6",
+    "schema": "",
+    "options": [
+      "5/6",
+      "3/9",
+      "1/2",
+      "3/6"
+    ],
+    "reponse": "5/6"
+  },
+  {
+    "question": "Calcule : 3/4 × 2/5",
+    "schema": "",
+    "options": [
+      "6/20 (ou 3/10)",
+      "5/9",
+      "6/9",
+      "15/8"
+    ],
+    "reponse": "6/20 (ou 3/10)"
+  },
+  {
+    "question": "Quelle est l'écriture décimale de 3/4 ?",
+    "schema": "",
+    "options": [
+      "0,75",
+      "0,34",
+      "1,33",
+      "3,4"
+    ],
+    "reponse": "0,75"
+  },
+  {
+    "question": "Quel est le pourcentage correspondant à 1/2 ?",
+    "schema": "",
+    "options": [
+      "50 %",
+      "20 %",
+      "25 %",
+      "12 %"
+    ],
+    "reponse": "50 %"
+  },
+  {
+    "question": "Calcule 25 % de 200 FCFA.",
+    "schema": "",
+    "options": [
+      "50 FCFA",
+      "25 FCFA",
+      "150 FCFA",
+      "75 FCFA"
+    ],
+    "reponse": "50 FCFA"
+  },
+  {
+    "question": "Quelle est la racine carrée de 81 ?",
+    "schema": "",
+    "options": [
+      "9",
+      "18",
+      "40,5",
+      "81"
+    ],
+    "reponse": "9"
+  },
+  {
+    "question": "Simplifie : √25 + √16",
+    "schema": "",
+    "options": [
+      "9",
+      "√41",
+      "41",
+      "20"
+    ],
+    "reponse": "9"
+  },
+  {
+    "question": "Dans un triangle rectangle en A, quel est le côté le plus long appelé hypoténuse ?",
+    "schema": "schema_math_triangle.png",
+    "options": [
+      "Le côté opposé à l'angle droit [BC]",
+      "Le côté [AB]",
+      "Le côté [AC]",
+      "La médiane"
+    ],
+    "reponse": "Le côté opposé à l'angle droit [BC]"
+  },
+  {
+    "question": "Selon le théorème de Pythagore dans un triangle ABC rectangle en A, quelle égalité est vraie ?",
+    "schema": "schema_math_triangle.png",
+    "options": [
+      "BC² = AB² + AC²",
+      "AB² = BC² + AC²",
+      "AC² = BC² - AB²",
+      "BC = AB + AC"
+    ],
+    "reponse": "BC² = AB² + AC²"
+  },
+  {
+    "question": "Dans un triangle rectangle dont les côtés de l'angle droit mesurent 3 cm et 4 cm, quelle est la longueur de l'hypoténuse ?",
+    "schema": "schema_math_triangle.png",
+    "options": [
+      "5 cm",
+      "7 cm",
+      "12 cm",
+      "25 cm"
+    ],
+    "reponse": "5 cm"
+  },
+  {
+    "question": "Quelle est la somme des mesures des angles d'un triangle ?",
+    "schema": "schema_math_triangle.png",
+    "options": [
+      "180°",
+      "90°",
+      "360°",
+      "45°"
+    ],
+    "reponse": "180°"
+  },
+  {
+    "question": "Quelle est l'aire d'un rectangle de longueur 8 cm et de largeur 5 cm ?",
+    "schema": "schema_math_cercle.png",
+    "options": [
+      "40 cm²",
+      "26 cm²",
+      "13 cm²",
+      "80 cm²"
+    ],
+    "reponse": "40 cm²"
+  },
+  {
+    "question": "Quel est le périmètre d'un carré de côté 6 cm ?",
+    "schema": "schema_math_cercle.png",
+    "options": [
+      "24 cm",
+      "36 cm",
+      "12 cm",
+      "18 cm"
+    ],
+    "reponse": "24 cm"
+  },
+  {
+    "question": "Quelle est l'aire d'un disque de rayon r ?",
+    "schema": "schema_math_cercle.png",
+    "options": [
+      "π × r²",
+      "2 × π × r",
+      "π × r",
+      "4 × π × r²"
+    ],
+    "reponse": "π × r²"
+  },
+  {
+    "question": "Quel est le périmètre d'un cercle de diamètre D ?",
+    "schema": "schema_math_cercle.png",
+    "options": [
+      "π × D",
+      "π × D²",
+      "π × D / 2",
+      "2 × D"
+    ],
+    "reponse": "π × D"
+  },
+  {
+    "question": "Quel est le volume d'un cube d'arête a = 3 cm ?",
+    "schema": "schema_math_solide.png",
+    "options": [
+      "27 cm³",
+      "9 cm³",
+      "18 cm³",
+      "12 cm³"
+    ],
+    "reponse": "27 cm³"
+  },
+  {
+    "question": "Quel est le volume d'un pavé droit de dimensions 4 cm, 3 cm et 2 cm ?",
+    "schema": "schema_math_solide.png",
+    "options": [
+      "24 cm³",
+      "9 cm³",
+      "18 cm³",
+      "12 cm³"
+    ],
+    "reponse": "24 cm³"
+  },
+  {
+    "question": "Quelle est la moyenne des nombres : 10, 12 et 14 ?",
+    "schema": "",
+    "options": [
+      "12",
+      "11",
+      "13",
+      "36"
+    ],
+    "reponse": "12"
+  },
+  {
+    "question": "Si x = 4, quelle est la valeur de 2x + 3 ?",
+    "schema": "",
+    "options": [
+      "11",
+      "27",
+      "9",
+      "7"
+    ],
+    "reponse": "11"
+  },
+  {
+    "question": "Résous l'équation : 2x - 4 = 10",
+    "schema": "",
+    "options": [
+      "x = 7",
+      "x = 3",
+      "x = 14",
+      "x = 5"
+    ],
+    "reponse": "x = 7"
+  },
+  {
+    "question": "Quel est l'opposé du nombre -13 ?",
+    "schema": "",
+    "options": [
+      "+13",
+      "-13",
+      "1/13",
+      "0"
+    ],
+    "reponse": "+13"
+  },
+  {
+    "question": "Quel est l'inverse du nombre 5 ?",
+    "schema": "",
+    "options": [
+      "1/5",
+      "-5",
+      "5",
+      "0,5"
+    ],
+    "reponse": "1/5"
+  },
+  {
+    "question": "Calcule : 10³",
+    "schema": "",
+    "options": [
+      "1 000",
+      "30",
+      "100",
+      "10 000"
+    ],
+    "reponse": "1 000"
+  },
+  {
+    "question": "Calcule : 10⁰",
+    "schema": "",
+    "options": [
+      "1",
+      "0",
+      "10",
+      "-1"
+    ],
+    "reponse": "1"
+  },
+  {
+    "question": "Écris 4 500 en notation scientifique.",
+    "schema": "",
+    "options": [
+      "4,5 × 10³",
+      "45 × 10²",
+      "0,45 × 10⁴",
+      "4,5 × 10⁴"
+    ],
+    "reponse": "4,5 × 10³"
+  },
+  {
+    "question": "Quelle est l'aire d'un triangle de base 10 cm et de hauteur 6 cm ?",
+    "schema": "schema_math_triangle.png",
+    "options": [
+      "30 cm²",
+      "60 cm²",
+      "16 cm²",
+      "20 cm²"
+    ],
+    "reponse": "30 cm²"
+  },
+  {
+    "question": "Deux angles complémentaires ont une somme égale à :",
+    "schema": "schema_math_cercle.png",
+    "options": [
+      "90°",
+      "180°",
+      "45°",
+      "360°"
+    ],
+    "reponse": "90°"
+  },
+  {
+    "question": "Deux angles supplémentaires ont une somme égale à :",
+    "schema": "schema_math_cercle.png",
+    "options": [
+      "180°",
+      "90°",
+      "360°",
+      "120°"
+    ],
+    "reponse": "180°"
+  },
+  {
+    "question": "Dans un triangle équilatéral, quelle est la mesure de chacun des trois angles ?",
+    "schema": "schema_math_triangle.png",
+    "options": [
+      "60°",
+      "90°",
+      "45°",
+      "120°"
+    ],
+    "reponse": "60°"
+  },
+  {
+    "question": "Si deux grandeurs sont proportionnelles et que 3 cahiers coûtent 1 500 FCFA, combien coûtent 6 cahiers ?",
+    "schema": "",
+    "options": [
+      "3 000 FCFA",
+      "2 000 FCFA",
+      "4 500 FCFA",
+      "2 500 FCFA"
+    ],
+    "reponse": "3 000 FCFA"
+  },
+  {
+    "question": "Convertis 2,5 mètres en centimètres.",
+    "schema": "",
+    "options": [
+      "250 cm",
+      "25 cm",
+      "2 500 cm",
+      "0,25 cm"
+    ],
+    "reponse": "250 cm"
+  },
+  {
+    "question": "Convertis 1,5 kilogramme en grammes.",
+    "schema": "",
+    "options": [
+      "1 500 g",
+      "150 g",
+      "15 g",
+      "15 000 g"
+    ],
+    "reponse": "1 500 g"
+  },
+  {
+    "question": "Convertis 1 litre en centimètres cubes (cm³).",
+    "schema": "schema_math_solide.png",
+    "options": [
+      "1 000 cm³",
+      "100 cm³",
+      "10 cm³",
+      "10 000 cm³"
+    ],
+    "reponse": "1 000 cm³"
+  },
+  {
+    "question": "Quelle est la valeur de √36 ?",
+    "schema": "",
+    "options": [
+      "6",
+      "18",
+      "12",
+      "36"
+    ],
+    "reponse": "6"
+  },
+  {
+    "question": "Quelle est la valeur de √100 ?",
+    "schema": "",
+    "options": [
+      "10",
+      "50",
+      "20",
+      "100"
+    ],
+    "reponse": "10"
+  },
+  {
+    "question": "Résous l'inéquation : x + 3 > 8",
+    "schema": "",
+    "options": [
+      "x > 5",
+      "x < 5",
+      "x > 11",
+      "x < 11"
+    ],
+    "reponse": "x > 5"
+  },
+  {
+    "question": "Quel est le double de 3x ?",
+    "schema": "",
+    "options": [
+      "6x",
+      "9x",
+      "3x²",
+      "5x"
+    ],
+    "reponse": "6x"
+  },
+  {
+    "question": "Quel est le carré de 7 ?",
+    "schema": "",
+    "options": [
+      "49",
+      "14",
+      "21",
+      "77"
+    ],
+    "reponse": "49"
+  }
+]

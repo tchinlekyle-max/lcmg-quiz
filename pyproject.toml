@@ -1,0 +1,16 @@
+[project]
+name = "lcmg-quiz"
+version = "0.1.0"
+description = "LCMG QUIZ - Préparation 3e au Cameroun (MATH, PCT, SVT)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "flet>=0.25.0",
+]
+
+[tool.flet]
+org = "cm.lcmg"
+product = "LCMG QUIZ"
+company = "LCMG"
+copyright = "Copyright (c) 2026 LCMG"
+assets_dir = "assets"
