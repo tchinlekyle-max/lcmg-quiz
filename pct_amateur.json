@@ -1,0 +1,552 @@
+[
+  {
+    "question": "Deux conducteurs ohmiques de résistances R₁ = 30 Ω et R₂ = 60 Ω sont branchés en dérivation (parallèle). Quelle est la résistance équivalente R_eq ?",
+    "schema": "schema_pct_appareil.png",
+    "options": [
+      "20 Ω",
+      "90 Ω",
+      "45 Ω",
+      "18 Ω"
+    ],
+    "reponse": "20 Ω"
+  },
+  {
+    "question": "Un radiateur électrique de 2 000 W fonctionne pendant 2 h 30 min. Quel est le coût de sa consommation si le kWh coûte 75 FCFA ?",
+    "schema": "",
+    "options": [
+      "375 FCFA",
+      "150 FCFA",
+      "300 FCFA",
+      "450 FCFA"
+    ],
+    "reponse": "375 FCFA"
+  },
+  {
+    "question": "Une lentille convergente a une distance focale f = 20 cm. Quelle est sa vergence C en dioptries ?",
+    "schema": "schema_pct_optique.png",
+    "options": [
+      "5 δ",
+      "0,05 δ",
+      "20 δ",
+      "2 δ"
+    ],
+    "reponse": "5 δ"
+  },
+  {
+    "question": "Un objet AB est placé perpendiculairement à l'axe optique d'une lentille convergente à une distance supérieure à 2f. L'image A'B' obtenue est :",
+    "schema": "schema_pct_optique.png",
+    "options": [
+      "Réelle, renversée et plus petite que l'objet",
+      "Virtuelle, droite et plus grande que l'objet",
+      "Réelle, droite et de même taille",
+      "Virtuelle et renversée"
+    ],
+    "reponse": "Réelle, renversée et plus petite que l'objet"
+  },
+  {
+    "question": "Quel défaut de l'œil se corrige par le port de verres équipés de lentilles divergentes ?",
+    "schema": "schema_pct_optique.png",
+    "options": [
+      "La myopie",
+      "L'hypermétropie",
+      "La presbytie",
+      "Le daltonisme"
+    ],
+    "reponse": "La myopie"
+  },
+  {
+    "question": "Quel défaut de l'œil se corrige à l'aide de lentilles convergentes ?",
+    "schema": "schema_pct_optique.png",
+    "options": [
+      "L'hypermétropie",
+      "La myopie",
+      "La cataracte",
+      "L'astigmatisme"
+    ],
+    "reponse": "L'hypermétropie"
+  },
+  {
+    "question": "Un solide de masse m = 400 g est suspendu à un dynamomètre. Immergé totalement dans l'eau, le dynamomètre indique 2,5 N (avec g = 10 N/kg). Quelle est la valeur de la poussée d'Archimède ?",
+    "schema": "schema_pct_appareil.png",
+    "options": [
+      "1,5 N",
+      "4,0 N",
+      "6,5 N",
+      "2,5 N"
+    ],
+    "reponse": "1,5 N"
+  },
+  {
+    "question": "Quelle est la masse volumique ρ de l'eau liquide pure ?",
+    "schema": "",
+    "options": [
+      "1 000 kg/m³ (soit 1 g/cm³)",
+      "100 kg/m³",
+      "10 000 kg/m³",
+      "0,1 kg/m³"
+    ],
+    "reponse": "1 000 kg/m³ (soit 1 g/cm³)"
+  },
+  {
+    "question": "Un objet de volume V = 200 cm³ est totalement immergé dans l'eau (ρ = 1 g/cm³, g = 10 N/kg). Quelle poussée d'Archimède subit-il ?",
+    "schema": "",
+    "options": [
+      "2 N",
+      "20 N",
+      "0,2 N",
+      "200 N"
+    ],
+    "reponse": "2 N"
+  },
+  {
+    "question": "Lorsqu'un solide est en équilibre sous l'action de deux forces F₁ et F₂, quelles conditions ces forces vérifient-elles ?",
+    "schema": "",
+    "options": [
+      "Même droite d'action, sens opposés et même intensité (F₁ = F₂)",
+      "Même sens et même intensité",
+      "Directions perpendiculaires",
+      "Somme des intensités nulle sans même droite d'action"
+    ],
+    "reponse": "Même droite d'action, sens opposés et même intensité (F₁ = F₂)"
+  },
+  {
+    "question": "Quelle est la formule du travail W d'une force constante F colinéaire au déplacement d ?",
+    "schema": "",
+    "options": [
+      "W = F × d",
+      "W = F / d",
+      "W = m × g",
+      "W = F × t"
+    ],
+    "reponse": "W = F × d"
+  },
+  {
+    "question": "Un ouvrier soulève verticalement un sac de ciment de 50 kg d'une hauteur de 2 m (g = 10 N/kg). Quel travail minimal fournit-il ?",
+    "schema": "",
+    "options": [
+      "1 000 J",
+      "100 J",
+      "250 J",
+      "500 J"
+    ],
+    "reponse": "1 000 J"
+  },
+  {
+    "question": "Quelle est la relation entre la puissance mécanique P, le travail W et la durée t ?",
+    "schema": "",
+    "options": [
+      "P = W / t",
+      "P = W × t",
+      "P = t / W",
+      "P = F / t"
+    ],
+    "reponse": "P = W / t"
+  },
+  {
+    "question": "Quelle est la formule de l'énergie cinétique E_c d'un solide de masse m animé d'une vitesse v ?",
+    "schema": "",
+    "options": [
+      "E_c = ½ × m × v²",
+      "E_c = m × v",
+      "E_c = m × g × h",
+      "E_c = ½ × m × v"
+    ],
+    "reponse": "E_c = ½ × m × v²"
+  },
+  {
+    "question": "Si la vitesse d'une voiture est multipliée par 2, par combien son énergie cinétique est-elle multipliée ?",
+    "schema": "",
+    "options": [
+      "4",
+      "2",
+      "8",
+      "1"
+    ],
+    "reponse": "4"
+  },
+  {
+    "question": "Quelle est la formule de l'énergie potentielle de pesanteur E_p d'un corps de masse m à une altitude h ?",
+    "schema": "",
+    "options": [
+      "E_p = m × g × h",
+      "E_p = ½ × m × v²",
+      "E_p = P / h",
+      "E_p = m × h"
+    ],
+    "reponse": "E_p = m × g × h"
+  },
+  {
+    "question": "Lors de la chute libre d'une pierre (sans frottements), comment évoluent son énergie potentielle et son énergie cinétique ?",
+    "schema": "",
+    "options": [
+      "E_p diminue et E_c augmente, mais leur somme E_m reste constante",
+      "E_p et E_c augmentent toutes les deux",
+      "E_p augmente et E_c diminue",
+      "E_m diminue constamment"
+    ],
+    "reponse": "E_p diminue et E_c augmente, mais leur somme E_m reste constante"
+  },
+  {
+    "question": "À l'oscilloscope, la sensibilité verticale est de 5 V/div et le sommet d'une tension sinusoïdale atteint 3 divisions. Quelle est la tension maximale U_max ?",
+    "schema": "schema_pct_appareil.png",
+    "options": [
+      "15 V",
+      "8 V",
+      "1,67 V",
+      "30 V"
+    ],
+    "reponse": "15 V"
+  },
+  {
+    "question": "Quelle est la relation entre la tension maximale U_max et la tension efficace U_eff d'une tension sinusoïdale ?",
+    "schema": "schema_pct_appareil.png",
+    "options": [
+      "U_max = U_eff × √2",
+      "U_eff = U_max × √2",
+      "U_max = 2 × U_eff",
+      "U_max = U_eff / 2"
+    ],
+    "reponse": "U_max = U_eff × √2"
+  },
+  {
+    "question": "Un voltmètre branché sur le secteur mesure U_eff = 220 V. Quelle est la valeur approximative de U_max ?",
+    "schema": "schema_pct_appareil.png",
+    "options": [
+      "311 V",
+      "155 V",
+      "440 V",
+      "220 V"
+    ],
+    "reponse": "311 V"
+  },
+  {
+    "question": "La période T d'un signal alternatif est de 0,02 s (20 ms). Quelle est sa fréquence f ?",
+    "schema": "",
+    "options": [
+      "50 Hz",
+      "20 Hz",
+      "0,02 Hz",
+      "100 Hz"
+    ],
+    "reponse": "50 Hz"
+  },
+  {
+    "question": "Un transformateur abaisseur possède N₁ = 1 000 spires au primaire et N₂ = 50 spires au secondaire. Si U₁ = 220 V, quelle est la tension U₂ au secondaire ?",
+    "schema": "schema_pct_appareil.png",
+    "options": [
+      "11 V",
+      "4 400 V",
+      "22 V",
+      "5,5 V"
+    ],
+    "reponse": "11 V"
+  },
+  {
+    "question": "Quel composant électronique ne laisse passer le courant électrique que dans un seul sens ?",
+    "schema": "",
+    "options": [
+      "La diode",
+      "Le conducteur ohmique",
+      "Le condensateur",
+      "L'interrupteur fermé"
+    ],
+    "reponse": "La diode"
+  },
+  {
+    "question": "Équilibre l'équation de la combustion complète de l'éthane : 2C₂H₆ + ... O₂ → 4CO₂ + 6H₂O",
+    "schema": "",
+    "options": [
+      "7",
+      "5",
+      "6",
+      "4"
+    ],
+    "reponse": "7"
+  },
+  {
+    "question": "Équilibre l'équation de la réduction de l'oxyde de fer III par le monoxyde de carbone : Fe₂O₃ + 3CO → ... Fe + 3CO₂",
+    "schema": "",
+    "options": [
+      "2",
+      "3",
+      "1",
+      "4"
+    ],
+    "reponse": "2"
+  },
+  {
+    "question": "Quelle est l'équation-bilan de la réaction entre les ions hydrogène H⁺ et le fer métallique Fe ?",
+    "schema": "",
+    "options": [
+      "Fe + 2H⁺ → Fe²⁺ + H₂",
+      "Fe + H⁺ → Fe⁺ + H",
+      "2Fe + 6H⁺ → 2Fe³⁺ + 3H₂",
+      "Fe + 2H⁺ → Fe²⁺ + 2H"
+    ],
+    "reponse": "Fe + 2H⁺ → Fe²⁺ + H₂"
+  },
+  {
+    "question": "Quel précipité obtient-on en ajoutant de la soude (NaOH) à une solution contenant des ions fer II (Fe²⁺) ?",
+    "schema": "",
+    "options": [
+      "Un précipité vert",
+      "Un précipité rouille (orange-brun)",
+      "Un précipité bleu",
+      "Un précipité blanc"
+    ],
+    "reponse": "Un précipité vert"
+  },
+  {
+    "question": "Quel précipité obtient-on en ajoutant de la soude (NaOH) à une solution contenant des ions fer III (Fe³⁺) ?",
+    "schema": "",
+    "options": [
+      "Un précipité rouille",
+      "Un précipité vert",
+      "Un précipité bleu",
+      "Aucun précipité"
+    ],
+    "reponse": "Un précipité rouille"
+  },
+  {
+    "question": "Quel précipité blanc gélatineux obtient-on avec de la soude en présence d'ions zinc Zn²⁺, soluble dans un excès de soude ?",
+    "schema": "",
+    "options": [
+      "Hydroxyde de zinc Zn(OH)₂",
+      "Sulfate de zinc",
+      "Chlorure de zinc",
+      "Oxyde de zinc"
+    ],
+    "reponse": "Hydroxyde de zinc Zn(OH)₂"
+  },
+  {
+    "question": "Lorsqu'on mélange une solution d'acide chlorhydrique (H⁺ + Cl⁻) et une solution de soude (Na⁺ + HO⁻), quels sont les ions spectateurs ?",
+    "schema": "",
+    "options": [
+      "Na⁺ et Cl⁻",
+      "H⁺ et HO⁻",
+      "H⁺ et Cl⁻",
+      "Na⁺ et HO⁻"
+    ],
+    "reponse": "Na⁺ et Cl⁻"
+  },
+  {
+    "question": "Quelle est l'équation-bilan simplifiée de la réaction entre un acide fort et une base forte en solution aqueuse ?",
+    "schema": "",
+    "options": [
+      "H⁺ + HO⁻ → H₂O",
+      "Na⁺ + Cl⁻ → NaCl",
+      "H₂ + O → H₂O",
+      "2H⁺ + O²⁻ → H₂O"
+    ],
+    "reponse": "H⁺ + HO⁻ → H₂O"
+  },
+  {
+    "question": "À quelle famille d'hydrocarbures appartient le méthane (CH₄) ?",
+    "schema": "",
+    "options": [
+      "Les alcanes",
+      "Les alcènes",
+      "Les alcynes",
+      "Les alcools"
+    ],
+    "reponse": "Les alcanes"
+  },
+  {
+    "question": "Quelle est la formule générale d'un alcane comportant n atomes de carbone ?",
+    "schema": "",
+    "options": [
+      "CₙH₂ₙ₊₂",
+      "CₙH₂ₙ",
+      "CₙH₂ₙ₋₂",
+      "CₙHₙ"
+    ],
+    "reponse": "CₙH₂ₙ₊₂"
+  },
+  {
+    "question": "Quelle est la formule brute du butane (alcane à 4 atomes de carbone) ?",
+    "schema": "",
+    "options": [
+      "C₄H₁₀",
+      "C₄H₈",
+      "C₄H₆",
+      "C₃H₈"
+    ],
+    "reponse": "C₄H₁₀"
+  },
+  {
+    "question": "Quelle est la formule brute du propane (alcane à 3 atomes de carbone) ?",
+    "schema": "",
+    "options": [
+      "C₃H₈",
+      "C₃H₆",
+      "C₄H₁₀",
+      "C₂H₆"
+    ],
+    "reponse": "C₃H₈"
+  },
+  {
+    "question": "Qu'est-ce qu'une combustion incomplète d'un alcane (manque de dioxygène) ?",
+    "schema": "",
+    "options": [
+      "Une combustion produisant du monoxyde de carbone (CO) toxique et du carbone (C)",
+      "Une combustion produisant uniquement de l'eau et du dioxyde de carbone",
+      "Une réaction sans dégagement de chaleur",
+      "Une combustion produisant du dioxygène"
+    ],
+    "reponse": "Une combustion produisant du monoxyde de carbone (CO) toxique et du carbone (C)"
+  },
+  {
+    "question": "Pourquoi le monoxyde de carbone (CO) est-il un gaz extrêmement dangereux ?",
+    "schema": "",
+    "options": [
+      "Il est incolore, inodore et mortel en se fixant sur l'hémoglobine du sang",
+      "Il est fortement acide et corrode la peau",
+      "Il est radioactif",
+      "Il explose au contact de l'eau"
+    ],
+    "reponse": "Il est incolore, inodore et mortel en se fixant sur l'hémoglobine du sang"
+  },
+  {
+    "question": "Qu'est-ce que l'électrolyse de l'eau ?",
+    "schema": "",
+    "options": [
+      "La décomposition de l'eau en dihydrogène et dioxygène par un courant électrique",
+      "La fusion de la glace par chauffage",
+      "La dissolution du sel dans l'eau",
+      "La filtration de l'eau boueuse"
+    ],
+    "reponse": "La décomposition de l'eau en dihydrogène et dioxygène par un courant électrique"
+  },
+  {
+    "question": "Lors de l'électrolyse de l'eau, quel est le rapport entre le volume de dihydrogène recueilli et celui de dioxygène ?",
+    "schema": "",
+    "options": [
+      "Le volume de H₂ est le double du volume de O₂",
+      "Les deux volumes sont égaux",
+      "Le volume de O₂ est le double de celui de H₂",
+      "Le volume de H₂ est le triple de celui de O₂"
+    ],
+    "reponse": "Le volume de H₂ est le double du volume de O₂"
+  },
+  {
+    "question": "Dans un métal conducteur, quelle est la nature des porteurs de charge responsables du courant électrique ?",
+    "schema": "",
+    "options": [
+      "Les électrons libres",
+      "Les ions positifs",
+      "Les protons du noyau",
+      "Les molécules d'air"
+    ],
+    "reponse": "Les électrons libres"
+  },
+  {
+    "question": "Dans une solution électrolytique (solution ionique), quels sont les porteurs de charge électrique ?",
+    "schema": "",
+    "options": [
+      "Les cations et les anions",
+      "Uniquement les électrons libres",
+      "Uniquement les molécules d'eau",
+      "Les neutrons"
+    ],
+    "reponse": "Les cations et les anions"
+  },
+  {
+    "question": "Lors du passage du courant dans un électrolyte, vers quelle électrode migrent les cations ?",
+    "schema": "",
+    "options": [
+      "Vers la cathode (électrode reliée à la borne -)",
+      "Vers l'anode (électrode reliée à la borne +)",
+      "Ils restent immobiles",
+      "Vers le centre du récipient"
+    ],
+    "reponse": "Vers la cathode (électrode reliée à la borne -)"
+  },
+  {
+    "question": "Un atome possède un numéro atomique Z = 13 et un nombre de masse A = 27. Combien de neutrons contient son noyau ?",
+    "schema": "",
+    "options": [
+      "14",
+      "13",
+      "27",
+      "40"
+    ],
+    "reponse": "14"
+  },
+  {
+    "question": "Un atome de magnésium (Z = 12) perd 2 électrons pour devenir l'ion Mg²⁺. Combien d'électrons possède cet ion ?",
+    "schema": "",
+    "options": [
+      "10",
+      "12",
+      "14",
+      "2"
+    ],
+    "reponse": "10"
+  },
+  {
+    "question": "Quelle est la formule statistique du chlorure de calcium formé d'ions Ca²⁺ et Cl⁻ ?",
+    "schema": "",
+    "options": [
+      "CaCl₂",
+      "Ca₂Cl",
+      "CaCl",
+      "Ca₂Cl₂"
+    ],
+    "reponse": "CaCl₂"
+  },
+  {
+    "question": "Quelle est la formule statistique du sulfate d'aluminium formé d'ions Al³⁺ et SO₄²⁻ ?",
+    "schema": "",
+    "options": [
+      "Al₂(SO₄)₃",
+      "Al₃(SO₄)₂",
+      "AlSO₄",
+      "Al₂SO₄"
+    ],
+    "reponse": "Al₂(SO₄)₃"
+  },
+  {
+    "question": "Quelle est l'unité de la quantité de matière en chimie ?",
+    "schema": "",
+    "options": [
+      "La mole (mol)",
+      "Le gramme (g)",
+      "Le litre (L)",
+      "Le pascal (Pa)"
+    ],
+    "reponse": "La mole (mol)"
+  },
+  {
+    "question": "Quelle est la masse molaire moléculaire de l'eau H₂O sachant que M(H) = 1 g/mol et M(O) = 16 g/mol ?",
+    "schema": "",
+    "options": [
+      "18 g/mol",
+      "17 g/mol",
+      "33 g/mol",
+      "10 g/mol"
+    ],
+    "reponse": "18 g/mol"
+  },
+  {
+    "question": "Quelle est la masse molaire moléculaire du dioxyde de carbone CO₂ avec M(C) = 12 g/mol et M(O) = 16 g/mol ?",
+    "schema": "",
+    "options": [
+      "44 g/mol",
+      "28 g/mol",
+      "32 g/mol",
+      "22 g/mol"
+    ],
+    "reponse": "44 g/mol"
+  },
+  {
+    "question": "Calcule la quantité de matière n contenue dans 36 g d'eau H₂O (M = 18 g/mol).",
+    "schema": "",
+    "options": [
+      "2 mol",
+      "0,5 mol",
+      "18 mol",
+      "648 mol"
+    ],
+    "reponse": "2 mol"
+  }
+]
