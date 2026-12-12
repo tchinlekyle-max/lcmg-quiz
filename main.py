@@ -16,8 +16,8 @@ MATIERES = {
 
 NIVEAUX = {
     "debutant": "Débutant",
+    "amateur": "Amateur",
     "genie": "Génie",
-    "prof": "Prof",
 }
 
 
