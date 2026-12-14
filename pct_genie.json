@@ -160,4 +160,7 @@
     "reponse": "50 N"
   },
   {
-    "question": "Un ressort à spires non jointives s'allonge de Δl = 4 cm lorsqu'on suspend à son extrémité une masse de 200 g (0,2 kg, g = 1
+    "question": "Un ressort à spires non jointives s'allonge de Δl = 4 cm lorsqu'on suspend à son extrémité une masse de 200 g (0,2 kg, g = 10 N/kg). Quelle est l'intensité de la force exercée par le ressort ?",
+    "options": ["2 N", "8 N", "20 N", "0,5 N"],
+    "reponse": "2 N"
+  },
