@@ -1,552 +1,252 @@
 [
   {
-    "question": "Quel est le rôle de la mitose dans la croissance d'un organisme pluricellulaire ?",
-    "schema": "schema_svt_corps.png",
-    "options": [
-      "Multiplier les cellules tout en conservant le même nombre de chromosomes",
-      "Diviser par deux le nombre de chromosomes",
-      "Transformer un ovule en spermatozoïde",
-      "Détruire les cellules âgées"
-    ],
-    "reponse": "Multiplier les cellules tout en conservant le même nombre de chromosomes"
+    "question": "Lors d'une réponse immunitaire adaptative, quel rôle central jouent les lymphocytes T4 (LT4) activés ?",
+    "options": ["Ils sécrètent des messagers chimiques (interleukines) qui stimulent la multiplication et la différenciation des lymphocytes B et T cytotoxiques", "Ils fabriquent directement tous les anticorps circulants sans intervention des lymphocytes B", "Ils transportent l'oxygène vers les muscles pendant l'effort", "Ils détruisent uniquement les globules rouges normaux"],
+    "reponse": "Ils sécrètent des messagers chimiques (interleukines) qui stimulent la multiplication et la différenciation des lymphocytes B et T cytotoxiques"
   },
   {
-    "question": "Quelle est la molécule qui porte l'information génétique à l'intérieur des chromosomes ?",
-    "schema": "schema_svt_corps.png",
-    "options": [
-      "L'ADN (acide désoxyribonucléique)",
-      "L'hémoglobine",
-      "L'insuline",
-      "La cellulose"
-    ],
-    "reponse": "L'ADN (acide désoxyribonucléique)"
+    "question": "Par quel mécanisme les lymphocytes T cytotoxiques (LTc) éliminent-ils une cellule infectée par un virus ?",
+    "options": ["Par contact direct avec la cellule cible et déclenchement de sa destruction (lyse cellulaire)", "En sécrétant des anticorps qui flottent dans le plasma", "En formant un caillot de plaquettes autour d'elle", "En augmentant la sécrétion de bile"],
+    "reponse": "Par contact direct avec la cellule cible et déclenchement de sa destruction (lyse cellulaire)"
   },
   {
-    "question": "Qu'est-ce qu'un gène ?",
-    "schema": "",
-    "options": [
-      "Une portion d'ADN qui commande un caractère héréditaire",
-      "Un type de globule blanc",
-      "Une hormone sexuelle",
-      "Un organite respiratoire"
-    ],
-    "reponse": "Une portion d'ADN qui commande un caractère héréditaire"
+    "question": "Pourquoi la phagocytose seule est-elle parfois insuffisante pour stopper une infection microbienne ?",
+    "options": ["Certains microbes résistent à la digestion intracellulaire ou se multiplient trop vite, nécessitant l'intervention de l'immunité adaptative spécifique", "Parce que les phagocytes n'existent que chez les plantes", "Parce que la phagocytose détruit les neurones", "Parce qu'elle ne se produit jamais après une blessure"],
+    "reponse": "Certains microbes résistent à la digestion intracellulaire ou se multiplient trop vite, nécessitant l'intervention de l'immunité adaptative spécifique"
   },
   {
-    "question": "Quel est le nom de la division cellulaire qui produit les gamètes (cellules sexuelles) ?",
-    "schema": "schema_svt_corps.png",
-    "options": [
-      "La méiose",
-      "La mitose",
-      "La phagocytose",
-      "La fermentation"
-    ],
-    "reponse": "La méiose"
+    "question": "Qu'est-ce qu'un complexe immun ?",
+    "options": ["L'assemblage formé par la fixation spécifique d'anticorps sur des antigènes, facilitant leur neutralisation et leur phagocytose", "Un groupe de neurones situés dans le cerveau", "Une hormone produite par l'ovaire", "Une cellule musculaire en contraction"],
+    "reponse": "L'assemblage formé par la fixation spécifique d'anticorps sur des antigènes, facilitant leur neutralisation et leur phagocytose"
   },
   {
-    "question": "Combien de chromosomes possède normalement une cellule somatique (non sexuelle) humaine ?",
-    "schema": "schema_svt_corps.png",
-    "options": [
-      "46 chromosomes (23 paires)",
-      "23 chromosomes",
-      "44 chromosomes",
-      "48 chromosomes"
-    ],
-    "reponse": "46 chromosomes (23 paires)"
+    "question": "Comment la séropositivité au VIH est-elle généralement mise en évidence lors d'un dépistage sanguin ?",
+    "options": ["Par la recherche d'anticorps anti-VIH (et/ou d'antigènes viraux) dans le sang du patient", "Par l'observation directe des spermatozoïdes", "Par la mesure du pH urinaire", "Par une simple radiographie du thorax"],
+    "reponse": "Par la recherche d'anticorps anti-VIH (et/ou d'antigènes viraux) dans le sang du patient"
   },
   {
-    "question": "Combien de chromosomes possède normalement un spermatozoïde ou un ovule humain ?",
-    "schema": "schema_svt_corps.png",
-    "options": [
-      "23 chromosomes",
-      "46 chromosomes",
-      "22 chromosomes",
-      "92 chromosomes"
-    ],
-    "reponse": "23 chromosomes"
+    "question": "Pourquoi une personne infectée par le VIH peut-elle rester apparemment en bonne santé pendant plusieurs années avant le stade SIDA ?",
+    "options": ["Parce que l'organisme compense un temps la destruction progressive des lymphocytes T4, jusqu'à ce que leur taux devienne trop bas", "Parce que le virus disparaît définitivement après 3 mois", "Parce que le VIH ne se multiplie jamais dans les cellules humaines", "Parce que les globules rouges remplacent les lymphocytes T4"],
+    "reponse": "Parce que l'organisme compense un temps la destruction progressive des lymphocytes T4, jusqu'à ce que leur taux devienne trop bas"
   },
   {
-    "question": "Quels sont les chromosomes sexuels chez une femme humaine normale ?",
-    "schema": "schema_svt_corps.png",
-    "options": [
-      "XX",
-      "XY",
-      "YY",
-      "X0"
-    ],
-    "reponse": "XX"
+    "question": "Quel est l'effet des traitements antirétroviraux (ARV) bien suivis chez une personne vivant avec le VIH ?",
+    "options": ["Freiner la multiplication du VIH, préserver ou restaurer les défenses immunitaires et réduire très fortement le risque de transmission", "Guérir définitivement en une seule prise sans suivi", "Remplacer la vaccination contre le tétanos", "Augmenter la charge virale dans le sang"],
+    "reponse": "Freiner la multiplication du VIH, préserver ou restaurer les défenses immunitaires et réduire très fortement le risque de transmission"
   },
   {
-    "question": "Quels sont les chromosomes sexuels chez un homme humain normal ?",
-    "schema": "schema_svt_corps.png",
-    "options": [
-      "XY",
-      "XX",
-      "YY",
-      "X0"
-    ],
-    "reponse": "XY"
+    "question": "Pourquoi un rappel vaccinal est-il parfois nécessaire plusieurs mois ou années après la première injection ?",
+    "options": ["Pour réactiver et amplifier la mémoire immunitaire (lymphocytes mémoires) afin de maintenir une protection durable et élevée", "Parce que le premier vaccin était un placebo", "Pour transformer un vaccin en antibiotique", "Pour modifier le groupe sanguin"],
+    "reponse": "Pour réactiver et amplifier la mémoire immunitaire (lymphocytes mémoires) afin de maintenir une protection durable et élevée"
   },
   {
-    "question": "Qu'est-ce que la nidation ?",
-    "schema": "",
-    "options": [
-      "La fixation de l'embryon dans la muqueuse de l'utérus",
-      "La libération d'un ovule par l'ovaire",
-      "La rencontre du spermatozoïde et de l'ovule",
-      "L'expulsion du bébé à la naissance"
-    ],
-    "reponse": "La fixation de l'embryon dans la muqueuse de l'utérus"
+    "question": "Quelle est la principale limite d'une sérothérapie antitétanique isolée (sans vaccination associée) chez une personne blessée ?",
+    "options": ["Les anticorps injectés sont éliminés en quelques semaines et ne créent pas de mémoire immunitaire durable", "Elle provoque systématiquement le SIDA", "Elle agit plus lentement qu'un vaccin", "Elle ne neutralise que les virus"],
+    "reponse": "Les anticorps injectés sont éliminés en quelques semaines et ne créent pas de mémoire immunitaire durable"
   },
   {
-    "question": "Comment appelle-t-on l'expulsion d'un ovule mature par l'ovaire ?",
-    "schema": "schema_svt_corps.png",
-    "options": [
-      "L'ovulation",
-      "La fécondation",
-      "La menstruation",
-      "La gestation"
-    ],
-    "reponse": "L'ovulation"
+    "question": "Lors d'un réflexe myotatique (comme le réflexe achilléen), quel est le rôle du fuseau neuromusculaire ?",
+    "options": ["C'est un récepteur sensible à l'étirement du muscle qui génère le message nerveux sensitif initial", "C'est le muscle antagoniste qui s'allonge passivement", "C'est une hormone qui régule la glycémie", "C'est un vaisseau sanguin"],
+    "reponse": "C'est un récepteur sensible à l'étirement du muscle qui génère le message nerveux sensitif initial"
   },
   {
-    "question": "Quelles hormones ovariennes sont principalement sécrétées par les ovaires au cours du cycle sexuel ?",
-    "schema": "schema_svt_corps.png",
-    "options": [
-      "Les œstrogènes et la progestérone",
-      "L'insuline et le glucagon",
-      "L'adrénaline et la thyroxine",
-      "La testostérone uniquement"
-    ],
-    "reponse": "Les œstrogènes et la progestérone"
+    "question": "Comment se transmet le message nerveux d'un neurone à un autre au niveau d'une synapse ?",
+    "options": ["Par la libération de substances chimiques appelées neurotransmetteurs dans la fente synaptique", "Par contact physique direct des noyaux cellulaires", "Par circulation d'air dans le nerf", "Par coagulation des plaquettes"],
+    "reponse": "Par la libération de substances chimiques appelées neurotransmetteurs dans la fente synaptique"
   },
   {
-    "question": "Quelle hormone est produite principalement par les testicules et détermine les caractères sexuels masculins ?",
-    "schema": "schema_svt_corps.png",
-    "options": [
-      "La testostérone",
-      "La progestérone",
-      "L'œstradiol",
-      "La prolactine"
-    ],
-    "reponse": "La testostérone"
+    "question": "Quel est le rôle des muscles antagonistes (par exemple biceps et triceps) lors d'un mouvement d'un membre ?",
+    "options": ["L'un se contracte pendant que l'autre se relâche pour permettre et contrôler le mouvement dans un sens puis dans l'autre", "Ils se contractent tous les deux à force maximale en permanence", "Ils produisent des globules rouges", "Ils filtrent le message nerveux"],
+    "reponse": "L'un se contracte pendant que l'autre se relâche pour permettre et contrôler le mouvement dans un sens puis dans l'autre"
   },
   {
-    "question": "Quel est le trajet schématique de la petite circulation (circulation pulmonaire) ?",
-    "schema": "schema_svt_coeur.png",
-    "options": [
-      "Cœur droit → poumons → cœur gauche",
-      "Cœur gauche → poumons → cœur droit",
-      "Cœur gauche → organes → cœur droit",
-      "Poumons → cœur droit → reins"
-    ],
-    "reponse": "Cœur droit → poumons → cœur gauche"
+    "question": "Pourquoi le cerveau n'est-il pas indispensable à la réalisation d'un réflexe médullaire simple ?",
+    "options": ["Parce que le centre nerveux intégrateur de ce réflexe est la moelle épinière, ce qui rend la réponse très rapide", "Parce que la moelle épinière pense à la place du cerveau", "Parce que les réflexes n'utilisent aucun nerf", "Parce que le cerveau est inactif pendant la journée"],
+    "reponse": "Parce que le centre nerveux intégrateur de ce réflexe est la moelle épinière, ce qui rend la réponse très rapide"
   },
   {
-    "question": "Quel est le trajet schématique de la grande circulation (circulation générale) ?",
-    "schema": "schema_svt_coeur.png",
-    "options": [
-      "Cœur gauche → organes → cœur droit",
-      "Cœur droit → organes → cœur gauche",
-      "Cœur droit → poumons → cœur gauche",
-      "Cerveau → cœur gauche → poumons"
-    ],
-    "reponse": "Cœur gauche → organes → cœur droit"
+    "question": "Comment certaines drogues ou l'alcool perturbent-ils le fonctionnement des synapses ?",
+    "options": ["En modifiant la libération, la fixation ou l'élimination des neurotransmetteurs, perturbant ainsi la communication nerveuse", "En détruisant uniquement la peau", "En augmentant la masse osseuse", "En accélérant la digestion des fibres"],
+    "reponse": "En modifiant la libération, la fixation ou l'élimination des neurotransmetteurs, perturbant ainsi la communication nerveuse"
   },
   {
-    "question": "Pourquoi la paroi du ventricule gauche est-elle plus épaisse que celle du ventricule droit ?",
-    "schema": "",
-    "options": [
-      "Parce qu'il propulse le sang dans tout l'organisme à plus forte pression",
-      "Parce qu'il reçoit le sang des veines caves",
-      "Parce qu'il filtre le sang",
-      "Parce qu'il ne contient pas de muscle"
-    ],
-    "reponse": "Parce qu'il propulse le sang dans tout l'organisme à plus forte pression"
+    "question": "Dans un cycle sexuel féminin normal de 28 jours, que se passe-t-il au niveau de la muqueuse utérine juste après l'ovulation (phase lutéale) ?",
+    "options": ["Sous l'action de la progestérone (et des œstrogènes), la muqueuse utérine s'épaissit et se vascularise davantage en vue d'une nidation", "La muqueuse utérine disparaît complètement dès le 15e jour", "L'ovule se transforme en spermatozoïde", "L'utérus cesse toute activité hormonale"],
+    "reponse": "Sous l'action de la progestérone (et des œstrogènes), la muqueuse utérine s'épaissit et se vascularise davantage en vue d'une nidation"
   },
   {
-    "question": "Quel pigment contenu dans les globules rouges fixe le dioxygène ?",
-    "schema": "schema_svt_coeur.png",
-    "options": [
-      "L'hémoglobine",
-      "La chlorophylle",
-      "La mélanine",
-      "La myosine"
-    ],
-    "reponse": "L'hémoglobine"
+    "question": "Quelle est la conséquence hormonale et utérine lorsqu'il n'y a pas eu fécondation à la fin d'un cycle ?",
+    "options": ["Le taux d'hormones ovariennes chute, entraînant la destruction superficielle de la muqueuse utérine et l'apparition des règles", "Le taux de progestérone augmente pendant 9 mois", "L'ovulation a lieu deux fois par semaine", "La cellule-œuf s'implante dans l'ovaire"],
+    "reponse": "Le taux d'hormones ovariennes chute, entraînant la destruction superficielle de la muqueuse utérine et l'apparition des règles"
   },
   {
-    "question": "Qu'est-ce que la phagocytose ?",
-    "schema": "schema_svt_corps.png",
-    "options": [
-      "L'ingestion et la digestion d'un microbe par un phagocyte (globule blanc)",
-      "La division d'une cellule en deux",
-      "La filtration du sang par le rein",
-      "La fabrication d'amidon par la plante"
-    ],
-    "reponse": "L'ingestion et la digestion d'un microbe par un phagocyte (globule blanc)"
+    "question": "Quel est le rôle biologique principal de la fécondation dans la continuité des espèces ?",
+    "options": ["Rétablir la formule chromosomique complète de l'espèce en réunissant les patrimoines des deux gamètes et créer une nouvelle combinaison génétique", "Empêcher la division cellulaire", "Produire de l'énergie thermique", "Éliminer les déchets azotés"],
+    "reponse": "Rétablir la formule chromosomique complète de l'espèce en réunissant les patrimoines des deux gamètes et créer une nouvelle combinaison génétique"
   },
   {
-    "question": "Qu'est-ce qu'un antigène ?",
-    "schema": "",
-    "options": [
-      "Une substance étrangère à l'organisme capable de déclencher une réponse immunitaire",
-      "Un anticorps produit par les globules rouges",
-      "Une vitamine du lait",
-      "Un nutriment énergétique"
-    ],
-    "reponse": "Une substance étrangère à l'organisme capable de déclencher une réponse immunitaire"
+    "question": "Si une fécondation a lieu après l'ovulation, pourquoi les règles n'apparaissent-elles pas à la date prévue du cycle suivant ?",
+    "options": ["Parce que le maintien d'un taux élevé d'hormones (progestérone) entretient la muqueuse utérine pour le développement de l'embryon", "Parce que les ovaires sont retirés lors de la fécondation", "Parce que le sang cesse de circuler dans l'utérus", "Parce que l'embryon bloque la respiration"],
+    "reponse": "Parce que le maintien d'un taux élevé d'hormones (progestérone) entretient la muqueuse utérine pour le développement de l'embryon"
   },
   {
-    "question": "Qu'est-ce qu'un anticorps ?",
-    "schema": "",
-    "options": [
-      "Une protéine produite par certains lymphocytes pour neutraliser un antigène spécifique",
-      "Un microbe pathogène",
-      "Une cellule du muscle cardiaque",
-      "Un déchet éliminé par l'urine"
-    ],
-    "reponse": "Une protéine produite par certains lymphocytes pour neutraliser un antigène spécifique"
+    "question": "Quel est le mécanisme d'action principal d'une pilule contraceptive œstroprogestative ?",
+    "options": ["Bloquer l'ovulation (et modifier la glaire cervicale / muqueuse utérine) pour empêcher la fécondation ou la nidation", "Détruire les virus du VIH", "Provoquer une immunité contre le paludisme", "Augmenter la production d'ovules"],
+    "reponse": "Bloquer l'ovulation (et modifier la glaire cervicale / muqueuse utérine) pour empêcher la fécondation ou la nidation"
   },
   {
-    "question": "Quelles cellules produisent les anticorps lors d'une réponse immunitaire spécifique ?",
-    "schema": "schema_svt_corps.png",
-    "options": [
-      "Les lymphocytes B (différenciés en plasmocytes)",
-      "Les hématies",
-      "Les plaquettes sanguines",
-      "Les neurones moteurs"
-    ],
-    "reponse": "Les lymphocytes B (différenciés en plasmocytes)"
+    "question": "Pourquoi le sang de la mère et celui du fœtus ne se mélangent-ils pas directement dans le placenta ?",
+    "options": ["Une barrière placentaire sépare les deux circulations tout en permettant les échanges sélectifs, limitant certains conflits sanguins et le passage de certains agents", "Parce que le fœtus n'a pas de sang", "Parce que le placenta est un os", "Parce que le sang fœtal circule dans l'estomac maternel"],
+    "reponse": "Une barrière placentaire sépare les deux circulations tout en permettant les échanges sélectifs, limitant certains conflits sanguins et le passage de certains agents"
   },
   {
-    "question": "Quelle est la différence essentielle entre la vaccination et la sérothérapie ?",
-    "schema": "",
-    "options": [
-      "Le vaccin stimule une immunité active et durable ; le sérum apporte des anticorps prêts à l'emploi",
-      "Le sérum agit plus lentement que le vaccin",
-      "Le vaccin contient des anticorps humains",
-      "Il n'y a aucune différence"
-    ],
-    "reponse": "Le vaccin stimule une immunité active et durable ; le sérum apporte des anticorps prêts à l'emploi"
+    "question": "Pourquoi certains virus ou toxines (comme le virus de la rubéole, le VIH ou l'alcool) représentent-ils un danger pour le fœtus malgré le placenta ?",
+    "options": ["Parce que la barrière placentaire n'est pas imperméable à toutes les substances ni à tous les agents infectieux", "Parce que le placenta attire volontairement les toxines vers le fœtus", "Parce que le fœtus produit de l'alcool", "Parce que le placenta n'a aucun rôle de filtration"],
+    "reponse": "Parce que la barrière placentaire n'est pas imperméable à toutes les substances ni à tous les agents infectieux"
   },
   {
-    "question": "Quel type de cellules immunitaires le VIH cible-t-il et détruit-il principalement ?",
-    "schema": "schema_svt_corps.png",
-    "options": [
-      "Les lymphocytes T4 (CD4)",
-      "Les globules rouges",
-      "Les plaquettes",
-      "Les cellules épidermiques"
-    ],
-    "reponse": "Les lymphocytes T4 (CD4)"
+    "question": "Quel est le rôle des testicules dans l'apparition et le maintien des caractères sexuels secondaires masculins à la puberté ?",
+    "options": ["Ils sécrètent la testostérone dans le sang, qui agit sur les organes cibles", "Ils produisent des globules rouges chargés d'hormones", "Ils envoient des influx nerveux aux poils", "Ils filtrent l'urine"],
+    "reponse": "Ils sécrètent la testostérone dans le sang, qui agit sur les organes cibles"
   },
   {
-    "question": "Quelles sont les trois principales voies de transmission du VIH ?",
-    "schema": "",
-    "options": [
-      "Sexuelle non protégée, sanguine (sang contaminé/objets coupants) et mère-enfant",
-      "Par l'air respiré, l'eau et les piqûres de moustiques",
-      "Par la salive, la poignée de main et les vêtements",
-      "Uniquement par l'eau du robinet"
-    ],
-    "reponse": "Sexuelle non protégée, sanguine (sang contaminé/objets coupants) et mère-enfant"
+    "question": "Quelle est la différence entre un caractère sexuel primaire et un caractère sexuel secondaire ?",
+    "options": ["Les caractères sexuels primaires sont les appareils reproducteurs présents dès la naissance ; les secondaires apparaissent à la puberté sous l'effet des hormones", "Les caractères secondaires sont présents à la naissance et disparaissent à la puberté", "Il n'y a aucune différence", "Les caractères primaires n'existent que chez l'animal"],
+    "reponse": "Les caractères sexuels primaires sont les appareils reproducteurs présents dès la naissance ; les secondaires apparaissent à la puberté sous l'effet des hormones"
   },
   {
-    "question": "Comment se transmet le message nerveux le long d'un neurone ?",
-    "schema": "schema_svt_nerveux.png",
-    "options": [
-      "Sous forme d'influx nerveux (signal bioélectrique)",
-      "Par le sang",
-      "Par diffusion de lumière",
-      "Par des ondes sonores"
-    ],
-    "reponse": "Sous forme d'influx nerveux (signal bioélectrique)"
+    "question": "Dans le cycle de transmission du paludisme, quel rôle joue le moustique anophèle femelle ?",
+    "options": ["C'est le vecteur qui transmet le Plasmodium d'une personne infectée à une autre lors de ses piqûres", "C'est une bactérie qui vit dans l'eau stagnante", "C'est un médicament antipaludique", "C'est un globule blanc humain"],
+    "reponse": "C'est le vecteur qui transmet le Plasmodium d'une personne infectée à une autre lors de ses piqûres"
   },
   {
-    "question": "Comment appelle-t-on la zone de communication entre deux neurones ?",
-    "schema": "schema_svt_nerveux.png",
-    "options": [
-      "Une synapse",
-      "Un axone",
-      "Un alvéole",
-      "Un néphron"
-    ],
-    "reponse": "Une synapse"
+    "question": "Pourquoi le traitement d'une personne atteinte de choléra repose-t-il en priorité sur la réhydratation (sels de réhydratation orale ou perfusion) en plus des mesures médicales ?",
+    "options": ["Parce que la perte massive d'eau et d'électrolytes due aux diarrhées peut entraîner un choc hypovolémique mortel en quelques heures", "Parce que l'eau pure est un antibiotique contre toutes les bactéries", "Parce que le choléra est causé par un manque d'eau dans l'air", "Pour faire baisser la tension artérielle à zéro"],
+    "reponse": "Parce que la perte massive d'eau et d'électrolytes due aux diarrhées peut entraîner un choc hypovolémique mortel en quelques heures"
   },
   {
-    "question": "Qu'est-ce qu'un réflexe médullaire (ou réflexe inné) ?",
-    "schema": "schema_svt_nerveux.png",
-    "options": [
-      "Une réponse rapide, involontaire et stéréotypée mettant en jeu la moelle épinière",
-      "Un mouvement lent et réfléchi commandé par le cortex",
-      "Une digestion dans l'estomac",
-      "Une sécrétion d'hormone"
-    ],
-    "reponse": "Une réponse rapide, involontaire et stéréotypée mettant en jeu la moelle épinière"
+    "question": "Pourquoi les antibiotiques sont-ils inefficaces contre le paludisme ?",
+    "options": ["Parce que le paludisme est dû à un protozoaire parasite (Plasmodium) et non à une bactérie", "Parce que le moustique détruit les antibiotiques", "Parce que le paludisme est une maladie génétique", "Parce que les antibiotiques n'agissent que sur la peau"],
+    "reponse": "Parce que le paludisme est dû à un protozoaire parasite (Plasmodium) et non à une bactérie"
   },
   {
-    "question": "Quel est le trajet de l'influx nerveux dans un arc réflexe simple ?",
-    "schema": "schema_svt_nerveux.png",
-    "options": [
-      "Récepteur sensoriel → nerf sensitif → moelle épinière → nerf moteur → effecteur",
-      "Effecteur → cerveau → nerf moteur → récepteur",
-      "Cerveau → estomac → cœur → poumon",
-      "Nerf moteur → moelle épinière → récepteur"
-    ],
-    "reponse": "Récepteur sensoriel → nerf sensitif → moelle épinière → nerf moteur → effecteur"
+    "question": "Comment l'antibiorésistance apparaît-elle fréquemment au sein d'une population bactérienne ?",
+    "options": ["Par sélection de bactéries résistantes lorsque l'antibiotique est mal utilisé (dose insuffisante, durée non respectée ou usage inutile)", "Parce que les cellules humaines deviennent résistantes aux médicaments", "Parce que les bactéries se transforment en virus", "Parce que l'eau du robinet contient des antibiotiques"],
+    "reponse": "Par sélection de bactéries résistantes lorsque l'antibiotique est mal utilisé (dose insuffisante, durée non respectée ou usage inutile)"
   },
   {
-    "question": "Dans l'intestin grêle, quelles structures augmentent considérablement la surface d'absorption des nutriments ?",
-    "schema": "schema_svt_corps.png",
-    "options": [
-      "Les villosités et microvillosités intestinales",
-      "Les alvéoles pulmonaires",
-      "Les papilles gustatives",
-      "Les valves cardiaques"
-    ],
-    "reponse": "Les villosités et microvillosités intestinales"
+    "question": "Lors d'une réponse immunitaire à médiation humorale, en quoi se transforment les lymphocytes B spécifiques activés ?",
+    "options": ["En plasmocytes (producteurs d'anticorps) et en lymphocytes B mémoires", "En globules rouges transporteurs de dioxygène", "En cellules nerveuses motrices", "En plaquettes sanguines"],
+    "reponse": "En plasmocytes (producteurs d'anticorps) et en lymphocytes B mémoires"
   },
   {
-    "question": "Quels sont les trois grands groupes de nutriments issus de la digestion ?",
-    "schema": "schema_svt_corps.png",
-    "options": [
-      "Glucose (oses), acides aminés et acides gras + glycérol",
-      "Amidon, protéines brutes et graisses solides",
-      "Oxygène, azote et argon",
-      "Vitamines, eau et sel uniquement"
-    ],
-    "reponse": "Glucose (oses), acides aminés et acides gras + glycérol"
+    "question": "Si un individu reçoit un sérum contenant des anticorps antitétaniques, quelle est l'évolution de la concentration de ces anticorps dans son sang au fil des semaines ?",
+    "options": ["Elle est élevée immédiatement après l'injection puis diminue progressivement jusqu'à disparaître", "Elle est nulle pendant 3 semaines puis explose à vie", "Elle reste constante pendant 50 ans", "Elle déclenche une multiplication des lymphocytes B spécifiques du tétanos"],
+    "reponse": "Elle est élevée immédiatement après l'injection puis diminue progressivement jusqu'à disparaître"
   },
   {
-    "question": "Quel organe joue un rôle clé dans la régulation du taux de glucose dans le sang (glycémie) avec le pancréas ?",
-    "schema": "schema_svt_coeur.png",
-    "options": [
-      "Le foie",
-      "La rate",
-      "La thyroïde",
-      "Le poumon"
-    ],
-    "reponse": "Le foie"
+    "question": "Qu'est-ce que la fenêtre sérologique (ou période fenêtre) après une contamination par le VIH ?",
+    "options": ["La période initiale durant laquelle le virus est déjà présent dans l'organisme mais les anticorps détectables par le test ne sont pas encore assez abondants", "La période où le patient est totalement guéri", "Un moment où le préservatif est inutile", "Une phase de régénération complète des lymphocytes T4"],
+    "reponse": "La période initiale durant laquelle le virus est déjà présent dans l'organisme mais les anticorps détectables par le test ne sont pas encore assez abondants"
   },
   {
-    "question": "Quelle hormone pancréatique fait baisser le taux de glucose dans le sang ?",
-    "schema": "schema_svt_coeur.png",
-    "options": [
-      "L'insuline",
-      "L'adrénaline",
-      "La thyroxine",
-      "La testostérone"
-    ],
-    "reponse": "L'insuline"
+    "question": "Pourquoi est-il recommandé de refaire un test de dépistage du VIH après le délai conseillé suite à une prise de risque ?",
+    "options": ["Pour tenir compte de l'éventuelle fenêtre sérologique et éviter un faux négatif précoce", "Parce que le premier test change le résultat du second", "Pour vérifier le groupe sanguin", "Parce que le test soigne l'infection"],
+    "reponse": "Pour tenir compte de l'éventuelle fenêtre sérologique et éviter un faux négatif précoce"
   },
   {
-    "question": "Quelle est l'unité structurale et fonctionnelle du rein qui assure la filtration du sang ?",
-    "schema": "schema_svt_coeur.png",
-    "options": [
-      "Le néphron",
-      "L'alvéole",
-      "Le neurone",
-      "La fibre musculaire"
-    ],
-    "reponse": "Le néphron"
+    "question": "Dans l'arc réflexe, quel est le rôle des fibres sensitives (neurones sensitifs) ?",
+    "options": ["Conduire le message nerveux depuis le récepteur sensoriel stimulé vers le centre nerveux (moelle épinière)", "Conduire l'ordre de contraction vers le muscle", "Sécréter des hormones dans le sang", "Assurer la digestion des aliments"],
+    "reponse": "Conduire le message nerveux depuis le récepteur sensoriel stimulé vers le centre nerveux (moelle épinière)"
   },
   {
-    "question": "Quelle est l'équation résumée de la photosynthèse chez une plante verte chlorophyllienne ?",
-    "schema": "schema_svt_corps.png",
-    "options": [
-      "CO₂ + H₂O + lumière → matière organique (glucose) + O₂",
-      "O₂ + glucose → CO₂ + H₂O + énergie",
-      "N₂ + H₂O → protéines + CO₂",
-      "CO₂ + O₂ → amidon + eau"
-    ],
-    "reponse": "CO₂ + H₂O + lumière → matière organique (glucose) + O₂"
+    "question": "Dans l'arc réflexe, quel est le rôle des fibres motrices (neurones moteurs) ?",
+    "options": ["Conduire le message nerveux moteur depuis le centre nerveux vers l'organe effecteur (muscle)", "Capteur de la douleur ou de l'étirement", "Fabriquer des anticorps", "Stocker le glycogène"],
+    "reponse": "Conduire le message nerveux moteur depuis le centre nerveux vers l'organe effecteur (muscle)"
   },
   {
-    "question": "Qu'est-ce que la respiration cellulaire ?",
-    "schema": "schema_svt_poumon.png",
-    "options": [
-      "L'oxydation de nutriments (comme le glucose) avec du dioxygène pour libérer de l'énergie",
-      "La fabrication de glucose à partir de la lumière",
-      "La filtration de l'urine",
-      "La circulation de la sève brute"
-    ],
-    "reponse": "L'oxydation de nutriments (comme le glucose) avec du dioxygène pour libérer de l'énergie"
+    "question": "Quelle est la conséquence d'une lésion de la moelle épinière à un niveau donné sur les réflexes situés en dessous de la lésion ?",
+    "options": ["Les réflexes dont l'arc passe uniquement par ce segment médullaire peuvent persister, mais la commande volontaire et la sensibilité consciente venant du cerveau sont interrompues", "Tous les muscles du corps deviennent plus forts", "Le cœur s'arrête immédiatement dans tous les cas", "Les os deviennent élastiques"],
+    "reponse": "Les réflexes dont l'arc passe uniquement par ce segment médullaire peuvent persister, mais la commande volontaire et la sensibilité consciente venant du cerveau sont interrompues"
   },
   {
-    "question": "Quelle est la différence entre la sève brute et la sève élaborée chez une plante ?",
-    "schema": "",
-    "options": [
-      "La sève brute contient eau et sels minéraux ; la sève élaborée contient en plus des matières organiques",
-      "La sève élaborée ne contient pas d'eau",
-      "La sève brute circule uniquement dans les fleurs",
-      "Elles ont exactement la même composition"
-    ],
-    "reponse": "La sève brute contient eau et sels minéraux ; la sève élaborée contient en plus des matières organiques"
+    "question": "Chez une femme ayant un cycle régulier de 28 jours dont les règles ont débuté le 1er du mois, quelle est la période de fécondité la plus probable ?",
+    "options": ["Autour du 14e jour (quelques jours avant et après le 14e jour, compte tenu de la durée de vie des gamètes)", "Le 1er et le 2e jour uniquement", "Le 27e et le 28e jour uniquement", "Uniquement pendant les règles"],
+    "reponse": "Autour du 14e jour (quelques jours avant et après le 14e jour, compte tenu de la durée de vie des gamètes)"
   },
   {
-    "question": "Par quels vaisseaux circule principalement la sève brute des racines vers les feuilles ?",
-    "schema": "",
-    "options": [
-      "Le xylème",
-      "Le phloème",
-      "Les stomates",
-      "Les lenticelles"
-    ],
-    "reponse": "Le xylème"
+    "question": "Pourquoi la méthode dite « du calendrier » (ou calcul des jours) est-elle moins fiable que d'autres méthodes contraceptives ?",
+    "options": ["Parce que la date de l'ovulation peut varier d'un cycle à l'autre (stress, fatigue, variations hormonales) et la durée de vie des spermatozoïdes varie", "Parce qu'elle protège contre le VIH", "Parce qu'elle bloque l'ovulation", "Parce qu'elle nécessite une intervention chirurgicale"],
+    "reponse": "Parce que la date de l'ovulation peut varier d'un cycle à l'autre (stress, fatigue, variations hormonales) et la durée de vie des spermatozoïdes varie"
   },
   {
-    "question": "Par quels vaisseaux circule principalement la sève élaborée ?",
-    "schema": "",
-    "options": [
-      "Le phloème",
-      "Le xylème",
-      "Les racines absorbantes",
-      "L'épiderme"
-    ],
-    "reponse": "Le phloème"
+    "question": "Où la cellule-œuf commence-t-elle à se diviser pour former un embryon avant d'atteindre l'utérus ?",
+    "options": ["Dans la trompe utérine (trompe de Fallope) lors de sa migration vers l'utérus", "Dans l'estomac", "Dans le vagin", "Dans la vessie"],
+    "reponse": "Dans la trompe utérine (trompe de Fallope) lors de sa migration vers l'utérus"
   },
   {
-    "question": "Quels sont les petits orifices situés surtout sous les feuilles permettant les échanges gazeux et la transpiration ?",
-    "schema": "",
-    "options": [
-      "Les stomates",
-      "Les poils absorbants",
-      "Les nodosités",
-      "Les sépales"
-    ],
-    "reponse": "Les stomates"
+    "question": "Qu'est-ce qu'une grossesse extra-utérine ?",
+    "options": ["L'implantation de l'embryon en dehors de la cavité utérine (le plus souvent dans une trompe), constituant une urgence médicale", "Une grossesse qui dure 12 mois", "Une grossesse avec des jumeaux", "Une grossesse sans placenta"],
+    "reponse": "L'implantation de l'embryon en dehors de la cavité utérine (le plus souvent dans une trompe), constituant une urgence médicale"
   },
   {
-    "question": "Quel est le rôle des poils absorbants des racines ?",
-    "schema": "",
-    "options": [
-      "Absorber l'eau et les sels minéraux du sol",
-      "Réaliser la photosynthèse",
-      "Produire du pollen",
-      "Fixer le dioxyde de carbone de l'air"
-    ],
-    "reponse": "Absorber l'eau et les sels minéraux du sol"
+    "question": "Quelle hormone est principalement responsable du développement de la muqueuse utérine après l'ovulation et du maintien de la grossesse ?",
+    "options": ["La progestérone", "L'insuline", "L'adrénaline", "La thyroxine"],
+    "reponse": "La progestérone"
   },
   {
-    "question": "Qu'est-ce qu'un réseau trophique (réseau alimentaire) ?",
-    "schema": "",
-    "options": [
-      "L'ensemble de chaînes alimentaires interconnectées au sein d'un écosystème",
-      "Un seul animal carnivore",
-      "Un type de sol argileux",
-      "Un cycle de l'eau"
-    ],
-    "reponse": "L'ensemble de chaînes alimentaires interconnectées au sein d'un écosystème"
+    "question": "Lors d'une infection bactérienne localisée, quel est l'intérêt de l'afflux de phagocytes et de liquide plasmatique au niveau de la zone infectée ?",
+    "options": ["Apporter les cellules et molécules de défense, diluer les toxines et isoler/détruire les agents pathogènes", "Favoriser la multiplication des bactéries", "Empêcher la cicatrisation", "Réduire l'apport de dioxygène aux cellules saines"],
+    "reponse": "Apporter les cellules et molécules de défense, diluer les toxines et isoler/détruire les agents pathogènes"
   },
   {
-    "question": "Pourquoi observe-t-on généralement une diminution de la biomasse à chaque maillon d'une chaîne alimentaire ?",
-    "schema": "",
-    "options": [
-      "Parce qu'une grande partie de l'énergie est utilisée pour le fonctionnement de l'organisme ou perdue sous forme de chaleur et déchets",
-      "Parce que les animaux refusent de manger",
-      "Parce que l'énergie augmente à chaque étape",
-      "Parce que les plantes n'ont pas d'énergie"
-    ],
-    "reponse": "Parce qu'une grande partie de l'énergie est utilisée pour le fonctionnement de l'organisme ou perdue sous forme de chaleur et déchets"
+    "question": "Pourquoi dit-on que la vaccination imite en partie une première rencontre avec l'antigène sans faire subir la maladie grave ?",
+    "options": ["Parce qu'elle déclenche une réponse immunitaire spécifique et la formation de cellules mémoires sans les effets pathogènes sévères de l'infection naturelle", "Parce qu'elle détruit tous les globules blancs", "Parce qu'elle agit uniquement par effet placebo", "Parce qu'elle remplace la phagocytose"],
+    "reponse": "Parce qu'elle déclenche une réponse immunitaire spécifique et la formation de cellules mémoires sans les effets pathogènes sévères de l'infection naturelle"
   },
   {
-    "question": "Quel est le principal gaz à effet de serre lié aux activités humaines (combustibles fossiles, déforestation) ?",
-    "schema": "schema_svt_corps.png",
-    "options": [
-      "Le dioxyde de carbone (CO₂)",
-      "Le dihydrogène (H₂)",
-      "L'hélium (He)",
-      "Le néon (Ne)"
-    ],
-    "reponse": "Le dioxyde de carbone (CO₂)"
+    "question": "Quelle est la principale différence entre un microbe pathogène et un microbe opportuniste ?",
+    "options": ["Un microbe pathogène peut provoquer une maladie même chez un sujet sain, tandis qu'un opportuniste profite surtout d'un affaiblissement des défenses (ex. : immunodépression)", "Un microbe opportuniste est toujours visible à l'œil nu", "Un microbe pathogène est toujours un médicament", "Il n'y a aucune différence"],
+    "reponse": "Un microbe pathogène peut provoquer une maladie même chez un sujet sain, tandis qu'un opportuniste profite surtout d'un affaiblissement des défenses (ex. : immunodépression)"
   },
   {
-    "question": "Quelle est la différence entre une maladie infectieuse et une maladie carentielle ?",
-    "schema": "",
-    "options": [
-      "La maladie infectieuse est due à un microbe ; la maladie carentielle est due au manque d'un nutriment essentiel",
-      "La maladie carentielle est contagieuse par l'air",
-      "La maladie infectieuse est toujours héréditaire",
-      "Il n'y a aucune différence"
-    ],
-    "reponse": "La maladie infectieuse est due à un microbe ; la maladie carentielle est due au manque d'un nutriment essentiel"
+    "question": "Dans une communauté, quel est l'avantage collectif d'une bonne couverture vaccinale ?",
+    "options": ["Réduire la circulation de l'agent infectieux et protéger indirectement aussi les personnes vulnérables qui ne peuvent pas être vaccinées (immunité collective)", "Supprimer la nécessité d'avoir une hygiène de base", "Augmenter le nombre de moustiques", "Rendre les antibiotiques inutiles pour les bactéries"],
+    "reponse": "Réduire la circulation de l'agent infectieux et protéger indirectement aussi les personnes vulnérables qui ne peuvent pas être vaccinées (immunité collective)"
   },
   {
-    "question": "Quelle maladie carentielle est liée à une carence sévère en protéines chez le jeune enfant ?",
-    "schema": "",
-    "options": [
-      "Le kwashiorkor",
-      "La myopie",
-      "L'asthme",
-      "Le tétanos"
-    ],
-    "reponse": "Le kwashiorkor"
+    "question": "Quel est le rôle des ovaires à partir de la puberté chez la jeune fille ?",
+    "options": ["Assurer la maturation et la libération périodique d'ovocytes (ovulation) et sécréter les hormones sexuelles féminines", "Produire les spermatozoïdes", "Assurer la digestion des lipides", "Pomper le sang artériel"],
+    "reponse": "Assurer la maturation et la libération périodique d'ovocytes (ovulation) et sécréter les hormones sexuelles féminines"
   },
   {
-    "question": "Quel est le rôle de la bile produite par le foie et stockée dans la vésicule biliaire ?",
-    "schema": "schema_svt_corps.png",
-    "options": [
-      "Émulsionner les lipides (graisses) pour faciliter l'action des enzymes digestives",
-      "Digérer les protéines en acides aminés",
-      "Fabriquer des globules rouges",
-      "Filtrer l'air inspiré"
-    ],
-    "reponse": "Émulsionner les lipides (graisses) pour faciliter l'action des enzymes digestives"
+    "question": "Quel est le rôle des testicules de manière continue à partir de la puberté chez le garçon ?",
+    "options": ["Produire des spermatozoïdes et sécréter de la testostérone", "Produire des ovules et de la progestérone", "Filtrer le sang pour produire la bile", "Assurer les réflexes médullaires"],
+    "reponse": "Produire des spermatozoïdes et sécréter de la testostérone"
   },
   {
-    "question": "Quel est le rôle des enzymes digestives ?",
-    "schema": "",
-    "options": [
-      "Accélérer la simplification moléculaire des aliments complexes en nutriments",
-      "Transportez l'oxygène dans le sang",
-      "Durcir les os",
-      "Fermer les valves cardiaques"
-    ],
-    "reponse": "Accélérer la simplification moléculaire des aliments complexes en nutriments"
+    "question": "Pourquoi l'association d'un préservatif et d'un autre moyen contraceptif (double protection) est-elle parfois recommandée ?",
+    "options": ["Pour combiner une très haute efficacité contraceptive et une protection efficace contre le VIH et les autres IST", "Pour augmenter le taux d'anticorps contre le paludisme", "Pour accélérer la cicatrisation des plaies cutanées", "Pour remplacer le suivi médical prénatal"],
+    "reponse": "Pour combiner une très haute efficacité contraceptive et une protection efficace contre le VIH et les autres IST"
   },
   {
-    "question": "Pourquoi le sang artériel quittant le ventricule gauche est-il riche en dioxygène ?",
-    "schema": "schema_svt_coeur.png",
-    "options": [
-      "Parce qu'il vient de s'enrichir en O₂ au niveau des poumons puis est passé par l'oreillette gauche",
-      "Parce qu'il a traversé les reins",
-      "Parce qu'il vient de l'estomac",
-      "Parce qu'il contient des bactéries bénéfiques"
-    ],
-    "reponse": "Parce qu'il vient de s'enrichir en O₂ au niveau des poumons puis est passé par l'oreillette gauche"
+    "question": "En cas de suspicion de choléra ou de diarrhée aiguë sévère, quelle mesure est prioritaire pour sauver la vie du patient ?",
+    "options": ["Réhydrater rapidement et consulter un centre de santé pour une prise en charge médicale adaptée", "Donner un bain glacé prolongé", "Supprimer toute boisson pendant 24 heures", "Appliquer une pommade sur le front uniquement"],
+    "reponse": "Réhydrater rapidement et consulter un centre de santé pour une prise en charge médicale adaptée"
   },
   {
-    "question": "Quel est le rôle des valvules cardiaques (auriculo-ventriculaires et sigmoïdes) ?",
-    "schema": "schema_svt_coeur.png",
-    "options": [
-      "Assurer une circulation du sang à sens unique et éviter les reflux",
-      "Produire l'influx électrique du cœur",
-      "Fabriquer des anticorps",
-      "Stocker le sang"
-    ],
-    "reponse": "Assurer une circulation du sang à sens unique et éviter les reflux"
+    "question": "Quel est le lien entre l'assainissement de l'eau et des excrétas et la prévention des maladies hydriques ?",
+    "options": ["Cela limite la contamination de l'eau de boisson et des aliments par les agents infectieux d'origine fécale", "Cela modifie la couleur du ciel", "Cela augmente la taille des moustiques", "Cela remplace la vaccination contre la rougeole"],
+    "reponse": "Cela limite la contamination de l'eau de boisson et des aliments par les agents infectieux d'origine fécale"
   },
   {
-    "question": "Comment se nomme la bactérie responsable du tétanos ?",
-    "schema": "schema_svt_corps.png",
-    "options": [
-      "Clostridium tetani (bacille tétanique)",
-      "Plasmodium falciparum",
-      "Mycobacterium tuberculosis",
-      "Vibrio cholerae"
-    ],
-    "reponse": "Clostridium tetani (bacille tétanique)"
+    "question": "Pourquoi le respect des doses et de la durée d'un traitement prescrit est-il essentiel ?",
+    "options": ["Pour éliminer efficacement l'agent infectieux ciblé et limiter les rechutes ou l'apparition de résistances", "Pour transformer un médicament en vaccin", "Pour éviter de dormir la nuit", "Pour changer de groupe sanguin"],
+    "reponse": "Pour éliminer efficacement l'agent infectieux ciblé et limiter les rechutes ou l'apparition de résistances"
   },
   {
-    "question": "Quel geste de prévention est essentiel face à une plaie souillée pour éviter le tétanos ?",
-    "schema": "schema_svt_corps.png",
-    "options": [
-      "Nettoyer/désinfecter la plaie et vérifier la mise à jour de la vaccination antitétanique",
-      "Appliquer de la terre humide sur la plaie",
-      "Ne rien faire si la plaie est petite",
-      "Prendre un antibiotique sans avis médical à vie"
-    ],
-    "reponse": "Nettoyer/désinfecter la plaie et vérifier la mise à jour de la vaccination antitétanique"
+    "question": "Quelle synthèse résume le mieux la défense de l'organisme face aux micro-organismes ?",
+    "options": ["Elle combine des barrières naturelles, une réponse innée rapide (inflammation et phagocytose) et une réponse adaptative spécifique avec mémoire immunitaire", "Elle repose uniquement sur les globules rouges sans intervention des globules blancs", "Elle ne fonctionne que lorsque l'on prend des antibiotiques", "Elle est identique quel que soit l'antigène et sans aucune mémoire"],
+    "reponse": "Elle combine des barrières naturelles, une réponse innée rapide (inflammation et phagocytose) et une réponse adaptative spécifique avec mémoire immunitaire"
   }
 ]
