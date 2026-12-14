@@ -1,552 +1,252 @@
 [
   {
-    "question": "Factorise l'expression : x² - 9",
-    "schema": "",
-    "options": [
-      "(x - 3)(x + 3)",
-      "(x - 9)(x + 1)",
-      "(x - 3)²",
-      "(x + 9)(x - 1)"
-    ],
-    "reponse": "(x - 3)(x + 3)"
+    "question": "Factoriser l'expression A = (2x - 1)² - (x + 3)².",
+    "options": ["(x - 4)(3x + 2)", "(x + 2)(3x - 4)", "(3x - 2)(x + 4)", "(x - 4)(3x - 2)"],
+    "reponse": "(x - 4)(3x + 2)"
   },
   {
-    "question": "Développe et réduis : (2x - 1)(x + 4)",
-    "schema": "",
-    "options": [
-      "2x² + 7x - 4",
-      "2x² + 9x - 4",
-      "2x² - 7x - 4",
-      "2x² + 7x + 4"
-    ],
-    "reponse": "2x² + 7x - 4"
+    "question": "Factoriser l'expression B = (3x - 2)(x + 4) - (3x - 2)².",
+    "options": ["(3x - 2)(-2x + 6)", "(3x - 2)(4x + 2)", "(3x - 2)(-2x + 2)", "(3x - 2)(2x - 6)"],
+    "reponse": "(3x - 2)(-2x + 6)"
   },
   {
-    "question": "Résous l'équation : 3x - 5 = 2x + 7",
-    "schema": "",
-    "options": [
-      "x = 12",
-      "x = 2",
-      "x = -12",
-      "x = 7"
-    ],
-    "reponse": "x = 12"
+    "question": "Développer et réduire C = (2√3 - 1)².",
+    "options": ["13 - 4√3", "11 - 4√3", "13 - 2√3", "7 - 4√3"],
+    "reponse": "13 - 4√3"
   },
   {
-    "question": "Écris √72 sous la forme a√b avec b le plus petit possible.",
-    "schema": "",
-    "options": [
-      "6√2",
-      "3√8",
-      "2√18",
-      "8√2"
-    ],
-    "reponse": "6√2"
+    "question": "Écrire sans radical au dénominateur le nombre D = 4 / (√5 - 1).",
+    "options": ["√5 + 1", "√5 - 1", "4√5 + 4", "(√5 + 1) / 2"],
+    "reponse": "√5 + 1"
   },
   {
-    "question": "Dans un triangle rectangle en B, quel est le rapport égal à cos(C) ?",
-    "schema": "schema_math_triangle.png",
-    "options": [
-      "BC / AC",
-      "AB / AC",
-      "AB / BC",
-      "AC / BC"
-    ],
-    "reponse": "BC / AC"
+    "question": "Simplifier l'expression E = √75 - 2√27 + √12.",
+    "options": ["√3", "3√3", "-√3", "5√3"],
+    "reponse": "√3"
   },
   {
-    "question": "Résous l'inéquation : 2x + 3 > 9",
-    "schema": "",
-    "options": [
-      "x > 3",
-      "x < 3",
-      "x > 6",
-      "x < 6"
-    ],
-    "reponse": "x > 3"
+    "question": "Si α est un angle aigu tel que sin(α) = 0,6, quelle est la valeur exacte de cos(α) ?",
+    "options": ["0,4", "0,8", "0,36", "0,64"],
+    "reponse": "0,8"
   },
   {
-    "question": "Factorise : 4x² - 12x + 9",
-    "schema": "",
-    "options": [
-      "(2x - 3)²",
-      "(2x + 3)²",
-      "(4x - 3)(x - 3)",
-      "(2x - 3)(2x + 3)"
-    ],
-    "reponse": "(2x - 3)²"
+    "question": "Si α est un angle aigu tel que cos(α) = 5/13, quelle est la valeur exacte de tan(α) ?",
+    "options": ["12/13", "12/5", "5/12", "8/5"],
+    "reponse": "12/5"
   },
   {
-    "question": "Calcule : (√5 + 2)(√5 - 2)",
-    "schema": "",
-    "options": [
-      "1",
-      "3",
-      "9",
-      "-1"
-    ],
-    "reponse": "1"
+    "question": "Pour tout angle aigu α, à quoi est égal (cos α + sin α)² + (cos α - sin α)² ?",
+    "options": ["1", "2", "0", "2 cos(α) sin(α)"],
+    "reponse": "2"
   },
   {
-    "question": "Quelle est l'image de 3 par la fonction f définie par f(x) = -2x + 5 ?",
-    "schema": "",
-    "options": [
-      "-1",
-      "11",
-      "1",
-      "-11"
-    ],
-    "reponse": "-1"
+    "question": "Dans un cercle, un angle inscrit mesure 34°. Quelle est la mesure de l'angle au centre qui intercepte le même arc ?",
+    "options": ["17°", "34°", "68°", "146°"],
+    "reponse": "68°"
   },
   {
-    "question": "Quel est le coefficient directeur de la droite d'équation y = 4x - 7 ?",
-    "schema": "",
-    "options": [
-      "4",
-      "-7",
-      "7",
-      "-4"
-    ],
+    "question": "Un quadrilatère ABCD est inscrit dans un cercle. Si l'angle BAD mesure 112°, quelle est la mesure de l'angle opposé BCD ?",
+    "options": ["112°", "68°", "56°", "78°"],
+    "reponse": "68°"
+  },
+  {
+    "question": "Les droites (AB) et (CD) sont sécantes en O (configuration papillon) avec (AC) // (BD). Si OA = 4 cm, OB = 6 cm et AC = 5 cm, combien vaut BD ?",
+    "options": ["7,5 cm", "3,33 cm", "10 cm", "7 cm"],
+    "reponse": "7,5 cm"
+  },
+  {
+    "question": "Dans un triangle ABC rectangle en A, H est le pied de la hauteur issue de A. Si BH = 4 cm et CH = 9 cm, quelle est la longueur AH ?",
+    "options": ["6 cm", "6,5 cm", "13 cm", "36 cm"],
+    "reponse": "6 cm"
+  },
+  {
+    "question": "Dans un triangle ABC rectangle en A, H est le pied de la hauteur issue de A. Si BH = 3 cm et BC = 12 cm, quelle est la longueur AB ?",
+    "options": ["6 cm", "9 cm", "4 cm", "36 cm"],
+    "reponse": "6 cm"
+  },
+  {
+    "question": "Résoudre dans ℝ l'inéquation : (2x - 1)/3 - (x + 2)/2 ≤ 1.",
+    "options": ["x ≤ 14", "x ≥ 14", "x ≤ 2", "x ≥ -2"],
+    "reponse": "x ≤ 14"
+  },
+  {
+    "question": "Résoudre le système : 2x + 3y = 13 et 3x - 2y = 0.",
+    "options": ["x = 2 et y = 3", "x = 3 et y = 2", "x = 4 et y = 6", "x = 1 et y = 3"],
+    "reponse": "x = 2 et y = 3"
+  },
+  {
+    "question": "Dans une ferme, on compte 25 têtes et 70 pattes entre des poules et des lapins. Combien y a-t-il de lapins ?",
+    "options": ["10 lapins", "15 lapins", "12 lapins", "20 lapins"],
+    "reponse": "10 lapins"
+  },
+  {
+    "question": "Un père a 42 ans et son fils a 12 ans. Dans combien d'années l'âge du père sera-t-il le double de celui de son fils ?",
+    "options": ["18 ans", "15 ans", "21 ans", "30 ans"],
+    "reponse": "18 ans"
+  },
+  {
+    "question": "Simplifier l'écriture de √[(3 - 2√5)²].",
+    "options": ["3 - 2√5", "2√5 - 3", "9 - 20", "2√5 + 3"],
+    "reponse": "2√5 - 3"
+  },
+  {
+    "question": "Quel est le signe du nombre 4 - 3√2 ?",
+    "options": ["Négatif, car 16 < 18", "Positif, car 4 > 3", "Nul", "Positif, car 16 > 12"],
+    "reponse": "Négatif, car 16 < 18"
+  },
+  {
+    "question": "Calculer (1 - √2)(1 + √2) + (√3)².",
+    "options": ["2", "4", "0", "-2"],
+    "reponse": "2"
+  },
+  {
+    "question": "Dans un repère orthonormé, on donne A(1 ; 3), B(4 ; 7) et C(7 ; 11). Que peut-on dire des points A, B et C ?",
+    "options": ["Ils sont alignés et B est le milieu de [AC]", "Le triangle ABC est rectangle en B", "Le triangle ABC est équilatéral", "B est le symétrique de A par rapport à C"],
+    "reponse": "Ils sont alignés et B est le milieu de [AC]"
+  },
+  {
+    "question": "Dans un repère orthonormé, deux droites de coefficients directeurs m et m' non nuls sont perpendiculaires si et seulement si :",
+    "options": ["m × m' = -1", "m + m' = 0", "m = m'", "m × m' = 1"],
+    "reponse": "m × m' = -1"
+  },
+  {
+    "question": "Déterminer l'équation réduite de la droite passant par A(2 ; -1) et parallèle à la droite d'équation y = 3x + 4.",
+    "options": ["y = 3x - 7", "y = 3x + 5", "y = -3x + 5", "y = (1/3)x - 5/3"],
+    "reponse": "y = 3x - 7"
+  },
+  {
+    "question": "Déterminer l'équation réduite de la droite passant par B(4 ; 1) et perpendiculaire à la droite d'équation y = 2x - 3.",
+    "options": ["y = -0,5x + 3", "y = 2x - 7", "y = -2x + 9", "y = 0,5x - 1"],
+    "reponse": "y = -0,5x + 3"
+  },
+  {
+    "question": "Dans un repère orthonormé, on donne A(-1 ; 2), B(3 ; 4) et C(2 ; -1). Quelle est la nature du triangle ABC ?",
+    "options": ["Rectangle en A", "Équilatéral", "Isocèle en B uniquement", "Aplati"],
+    "reponse": "Rectangle en A"
+  },
+  {
+    "question": "Soit ABCD un parallélogramme. À quoi est égal le vecteur AB + AD - AC ?",
+    "options": ["Le vecteur nul 0", "AC", "BD", "2AC"],
+    "reponse": "Le vecteur nul 0"
+  },
+  {
+    "question": "Dans un repère, on donne A(2 ; 3), B(5 ; 1) et C(-1 ; 4). Quelles sont les coordonnées du point D tel que ABCD soit un parallélogramme ?",
+    "options": ["(-4 ; 6)", "(2 ; 2)", "(8 ; 2)", "(-4 ; 2)"],
+    "reponse": "(-4 ; 6)"
+  },
+  {
+    "question": "On coupe une pyramide régulière à mi-hauteur par un plan parallèle à sa base. Quel est le rapport entre le volume de la petite pyramide obtenue et celui de la grande pyramide ?",
+    "options": ["1/8", "1/4", "1/2", "1/6"],
+    "reponse": "1/8"
+  },
+  {
+    "question": "Un cône de révolution de hauteur 12 cm et de rayon de base 6 cm est coupé par un plan parallèle à la base à 4 cm du sommet. Quel est le rayon de la section ?",
+    "options": ["2 cm", "3 cm", "4 cm", "1,5 cm"],
+    "reponse": "2 cm"
+  },
+  {
+    "question": "Une sphère de rayon 5 cm est coupée par un plan situé à 3 cm de son centre. Quel est le rayon du cercle de section ?",
+    "options": ["4 cm", "2 cm", "√34 cm", "3 cm"],
+    "reponse": "4 cm"
+  },
+  {
+    "question": "Quelle est l'aire totale d'une sphère de rayon R = 5 cm (en fonction de π) ?",
+    "options": ["100π cm²", "25π cm²", "50π cm²", "(500/3)π cm²"],
+    "reponse": "100π cm²"
+  },
+  {
+    "question": "Pour quelles valeurs de x la fraction rationnelle F(x) = (x² - 4) / (x² - 4x + 4) existe-t-elle ?",
+    "options": ["x ≠ 2", "x ≠ 2 et x ≠ -2", "x ≠ -2", "Pour tout x réel"],
+    "reponse": "x ≠ 2"
+  },
+  {
+    "question": "Pour x ≠ 2, quelle est la forme simplifiée de la fraction rationnelle (x² - 4) / (x - 2) ?",
+    "options": ["x + 2", "x - 2", "x² + 2", "2x"],
+    "reponse": "x + 2"
+  },
+  {
+    "question": "Résoudre dans ℝ l'équation (x - 3)² = 16.",
+    "options": ["x = 7 ou x = -1", "x = 7 seulement", "x = 19 ou x = -13", "x = 4 ou x = -4"],
+    "reponse": "x = 7 ou x = -1"
+  },
+  {
+    "question": "Un prix subit une hausse de 25 %. De quel pourcentage doit-il ensuite baisser pour revenir exactement à sa valeur initiale ?",
+    "options": ["20 %", "25 %", "15 %", "30 %"],
+    "reponse": "20 %"
+  },
+  {
+    "question": "Quelle est la médiane de la série ordonnée de 6 valeurs : 7, 9, 11, 13, 15, 18 ?",
+    "options": ["12", "11", "13", "11,5"],
+    "reponse": "12"
+  },
+  {
+    "question": "Dans une classe de 40 élèves, 15 garçons ont une moyenne de 10/20 et 25 filles ont une moyenne de 12/20. Quelle est la moyenne générale de la classe ?",
+    "options": ["11,25", "11", "11,5", "10,75"],
+    "reponse": "11,25"
+  },
+  {
+    "question": "Dans un diagramme circulaire, un effectif de 18 sur un effectif total de 72 est représenté par un angle au centre de :",
+    "options": ["90°", "45°", "72°", "18°"],
+    "reponse": "90°"
+  },
+  {
+    "question": "Soit f une application affine telle que f(1) = 4 et f(3) = 10. Quelle est l'expression de f(x) ?",
+    "options": ["f(x) = 3x + 1", "f(x) = 2x + 2", "f(x) = 3x - 1", "f(x) = -3x + 7"],
+    "reponse": "f(x) = 3x + 1"
+  },
+  {
+    "question": "Une application linéaire g vérifie g(-2) = 8. Quelle est la valeur de g(5) ?",
+    "options": ["-20", "20", "-10", "10"],
+    "reponse": "-20"
+  },
+  {
+    "question": "Simplifier l'écriture de (2⁻³ × 4²) / 2⁻¹.",
+    "options": ["4", "2", "8", "1/2"],
     "reponse": "4"
   },
   {
-    "question": "Écris 0,00045 en notation scientifique.",
-    "schema": "",
-    "options": [
-      "4,5 × 10⁻⁴",
-      "4,5 × 10⁴",
-      "45 × 10⁻⁵",
-      "0,45 × 10⁻³"
-    ],
-    "reponse": "4,5 × 10⁻⁴"
+    "question": "Écrire sous la forme a√b (avec b entier positif le plus petit possible) le nombre √(2⁴ × 3³ × 5).",
+    "options": ["12√15", "6√15", "12√5", "24√15"],
+    "reponse": "12√15"
   },
   {
-    "question": "Dans un triangle ABC, (MN) // (BC), M ∈ [AB], N ∈ [AC]. Si AM = 3 cm, AB = 9 cm et AN = 4 cm, combien mesure AC ?",
-    "schema": "schema_math_triangle.png",
-    "options": [
-      "12 cm",
-      "6 cm",
-      "1,33 cm",
-      "16 cm"
-    ],
-    "reponse": "12 cm"
+    "question": "Dans un triangle ABC, on donne AB = 7 cm, AC = 24 cm et BC = 25 cm. Que peut-on affirmer ?",
+    "options": ["Le triangle ABC est rectangle en A", "Le triangle ABC est rectangle en B", "Le triangle ABC est rectangle en C", "Le triangle ABC n'est pas rectangle"],
+    "reponse": "Le triangle ABC est rectangle en A"
   },
   {
-    "question": "Quel est le PGCD de 84 et 120 ?",
-    "schema": "",
-    "options": [
-      "12",
-      "24",
-      "6",
-      "18"
-    ],
+    "question": "Un terrain rectangulaire a un périmètre de 100 m et sa longueur dépasse sa largeur de 10 m. Quelle est son aire ?",
+    "options": ["600 m²", "625 m²", "500 m²", "2400 m²"],
+    "reponse": "600 m²"
+  },
+  {
+    "question": "Quel est l'ensemble des solutions dans ℝ de l'inéquation 3x - 1 < 5x + 7 ?",
+    "options": ["x > -4", "x < -4", "x > 4", "x < 4"],
+    "reponse": "x > -4"
+  },
+  {
+    "question": "Calculer la valeur exacte de cos(60°) + sin(30°) - tan(45°).",
+    "options": ["0", "1", "√3 - 1", "1/2"],
+    "reponse": "0"
+  },
+  {
+    "question": "Dans un triangle équilatéral de côté 6 cm, quelle est la longueur exacte d'une hauteur ?",
+    "options": ["3√3 cm", "3 cm", "6√3 cm", "3√2 cm"],
+    "reponse": "3√3 cm"
+  },
+  {
+    "question": "Si x + y = 10 et xy = 21, quelle est la valeur de x² + y² ?",
+    "options": ["58", "100", "79", "42"],
+    "reponse": "58"
+  },
+  {
+    "question": "Le produit de deux entiers consécutifs positifs vaut 132. Quel est le plus grand de ces deux entiers ?",
+    "options": ["12", "11", "13", "14"],
     "reponse": "12"
   },
   {
-    "question": "Calcule : √18 + √50",
-    "schema": "",
-    "options": [
-      "8√2",
-      "√68",
-      "10√2",
-      "4√17"
-    ],
-    "reponse": "8√2"
-  },
-  {
-    "question": "Résous : (x - 2)(x + 5) = 0",
-    "schema": "",
-    "options": [
-      "x = 2 ou x = -5",
-      "x = -2 ou x = 5",
-      "x = 2 et x = 5",
-      "x = -2 ou x = -5"
-    ],
-    "reponse": "x = 2 ou x = -5"
-  },
-  {
-    "question": "Quel est l'antécédent de 10 par la fonction linéaire g(x) = 2x ?",
-    "schema": "schema_math_cercle.png",
-    "options": [
-      "5",
-      "20",
-      "8",
-      "12"
-    ],
-    "reponse": "5"
-  },
-  {
-    "question": "Quelle est la valeur de sin(30°) ?",
-    "schema": "",
-    "options": [
-      "0,5",
-      "√3 / 2",
-      "√2 / 2",
-      "1"
-    ],
-    "reponse": "0,5"
-  },
-  {
-    "question": "Développe : (3x - 2)²",
-    "schema": "",
-    "options": [
-      "9x² - 12x + 4",
-      "9x² - 4",
-      "9x² + 12x + 4",
-      "6x² - 12x + 4"
-    ],
-    "reponse": "9x² - 12x + 4"
-  },
-  {
-    "question": "Calcule : (2 × 10³) × (3 × 10⁻⁵)",
-    "schema": "",
-    "options": [
-      "6 × 10⁻²",
-      "6 × 10²",
-      "5 × 10⁻²",
-      "6 × 10⁻⁸"
-    ],
-    "reponse": "6 × 10⁻²"
-  },
-  {
-    "question": "Si l'échelle d'une carte est 1 / 50 000, quelle distance réelle représente 4 cm sur la carte ?",
-    "schema": "",
-    "options": [
-      "2 km",
-      "200 m",
-      "20 km",
-      "500 m"
-    ],
-    "reponse": "2 km"
-  },
-  {
-    "question": "Factorise : (x + 1)(2x - 3) + (x + 1)(x + 5)",
-    "schema": "",
-    "options": [
-      "(x + 1)(3x + 2)",
-      "(x + 1)(3x + 8)",
-      "(x + 1)(2x - 15)",
-      "3(x + 1)(x + 2)"
-    ],
-    "reponse": "(x + 1)(3x + 2)"
-  },
-  {
-    "question": "Quelle est la valeur de tan(45°) ?",
-    "schema": "",
-    "options": [
-      "1",
-      "0",
-      "√3",
-      "0,5"
-    ],
-    "reponse": "1"
-  },
-  {
-    "question": "Dans une série de notes : 8, 12, 14, 10, 16 ; quelle est la moyenne ?",
-    "schema": "",
-    "options": [
-      "12",
-      "13",
-      "11",
-      "14"
-    ],
-    "reponse": "12"
-  },
-  {
-    "question": "Quel est le volume d'une sphère de rayon R ?",
-    "schema": "schema_math_cercle.png",
-    "options": [
-      "(4/3) × π × R³",
-      "4 × π × R²",
-      "(1/3) × π × R² × h",
-      "π × R² × h"
-    ],
-    "reponse": "(4/3) × π × R³"
-  },
-  {
-    "question": "Résous : 5 - 2x ≥ 11",
-    "schema": "",
-    "options": [
-      "x ≤ -3",
-      "x ≥ -3",
-      "x ≤ 3",
-      "x ≥ 3"
-    ],
-    "reponse": "x ≤ -3"
-  },
-  {
-    "question": "Simplifie l'écriture : √(25 × 7)",
-    "schema": "",
-    "options": [
-      "5√7",
-      "7√5",
-      "175",
-      "25√7"
-    ],
-    "reponse": "5√7"
-  },
-  {
-    "question": "Quelle est l'ordonnée à l'origine de la droite d'équation y = -3x + 9 ?",
-    "schema": "",
-    "options": [
-      "9",
-      "-3",
-      "3",
-      "-9"
-    ],
-    "reponse": "9"
-  },
-  {
-    "question": "Calcule : (3/4) ÷ (9/8)",
-    "schema": "",
-    "options": [
-      "2/3",
-      "27/32",
-      "3/2",
-      "6/8"
-    ],
-    "reponse": "2/3"
-  },
-  {
-    "question": "Un prix augmente de 10 %. Par quel coefficient multiplicateur faut-il le multiplier ?",
-    "schema": "",
-    "options": [
-      "1,1",
-      "0,9",
-      "1,10",
-      "0,1"
-    ],
-    "reponse": "1,1"
-  },
-  {
-    "question": "Quelle est la médiane de la série ordonnée : 5, 8, 11, 13, 15, 18, 20 ?",
-    "schema": "schema_math_triangle.png",
-    "options": [
-      "13",
-      "12",
-      "11",
-      "15"
-    ],
-    "reponse": "13"
-  },
-  {
-    "question": "Dans un triangle rectangle en A, si AB = 6 cm et AC = 8 cm, quelle est la longueur de [BC] ?",
-    "schema": "schema_math_triangle.png",
-    "options": [
-      "10 cm",
-      "14 cm",
-      "√14 cm",
-      "7 cm"
-    ],
-    "reponse": "10 cm"
-  },
-  {
-    "question": "Développe : (x - 4)(x + 4)",
-    "schema": "",
-    "options": [
-      "x² - 16",
-      "x² + 16",
-      "x² - 8x - 16",
-      "x² - 8"
-    ],
-    "reponse": "x² - 16"
-  },
-  {
-    "question": "Quel est le résultat de : 2⁻³ + 2⁰ ?",
-    "schema": "",
-    "options": [
-      "1,125",
-      "9/8",
-      "-7",
-      "1,5"
-    ],
-    "reponse": "9/8"
-  },
-  {
-    "question": "Quelle est la nature d'une fonction f définie par f(x) = -5x ?",
-    "schema": "",
-    "options": [
-      "Fonction linéaire",
-      "Fonction affine non linéaire",
-      "Fonction constante",
-      "Fonction carrée"
-    ],
-    "reponse": "Fonction linéaire"
-  },
-  {
-    "question": "Si deux droites sont parallèles, comment sont leurs coefficients directeurs (lorsqu'ils existent) ?",
-    "schema": "schema_math_angles.png",
-    "options": [
-      "Égaux",
-      "Opposés",
-      "Inverses",
-      "De produit égal à -1"
-    ],
-    "reponse": "Égaux"
-  },
-  {
-    "question": "Calcule : √45 - √20",
-    "schema": "",
-    "options": [
-      "√5",
-      "5√5",
-      "√25",
-      "3√5"
-    ],
-    "reponse": "√5"
-  },
-  {
-    "question": "Quelle est l'aire latérale d'un cylindre de révolution de rayon R et de hauteur h ?",
-    "schema": "schema_math_triangle.png",
-    "options": [
-      "2 × π × R × h",
-      "π × R² × h",
-      "2 × π × R²",
-      "π × R × h"
-    ],
-    "reponse": "2 × π × R × h"
-  },
-  {
-    "question": "Résous : (x + 1)/2 = 5",
-    "schema": "",
-    "options": [
-      "x = 9",
-      "x = 11",
-      "x = 4",
-      "x = 2,5"
-    ],
-    "reponse": "x = 9"
-  },
-  {
-    "question": "Dans un sac contenant 3 boules rouges, 5 boules bleues et 2 boules vertes, quelle est la probabilité de tirer une boule bleue ?",
-    "schema": "",
-    "options": [
-      "1/2",
-      "1/5",
-      "3/10",
-      "2/5"
-    ],
-    "reponse": "1/2"
-  },
-  {
-    "question": "Factorise : 9x² - 25",
-    "schema": "",
-    "options": [
-      "(3x - 5)(3x + 5)",
-      "(3x - 5)²",
-      "(9x - 5)(x + 5)",
-      "(3x + 5)²"
-    ],
-    "reponse": "(3x - 5)(3x + 5)"
-  },
-  {
-    "question": "Quelle est la valeur de cos(60°) ?",
-    "schema": "",
-    "options": [
-      "0,5",
-      "√3 / 2",
-      "√2 / 2",
-      "0"
-    ],
-    "reponse": "0,5"
-  },
-  {
-    "question": "Calcule : (10⁴)²",
-    "schema": "",
-    "options": [
-      "10⁸",
-      "10⁶",
-      "10¹⁶",
-      "20⁴"
-    ],
-    "reponse": "10⁸"
-  },
-  {
-    "question": "Si un objet subit un agrandissement de rapport k = 3, par combien son volume est-il multiplié ?",
-    "schema": "schema_math_solide.png",
-    "options": [
-      "27",
-      "9",
-      "3",
-      "6"
-    ],
-    "reponse": "27"
-  },
-  {
-    "question": "Quelle est l'étendue de la série : 7, 19, 12, 4, 15 ?",
-    "schema": "",
-    "options": [
-      "15",
-      "12",
-      "19",
-      "11"
-    ],
-    "reponse": "15"
-  },
-  {
-    "question": "Résous l'équation : x² = 49",
-    "schema": "",
-    "options": [
-      "x = 7 ou x = -7",
-      "x = 7 uniquement",
-      "x = -7 uniquement",
-      "Pas de solution"
-    ],
-    "reponse": "x = 7 ou x = -7"
-  },
-  {
-    "question": "Quelle est la formule du volume d'un cône de révolution de base d'aire B et de hauteur h ?",
-    "schema": "schema_math_triangle.png",
-    "options": [
-      "(1/3) × B × h",
-      "B × h",
-      "(1/2) × B × h",
-      "3 × B × h"
-    ],
-    "reponse": "(1/3) × B × h"
-  },
-  {
-    "question": "Réduis : 3√2 × 4√2",
-    "schema": "",
-    "options": [
-      "24",
-      "12√2",
-      "12√4",
-      "48"
-    ],
-    "reponse": "24"
-  },
-  {
-    "question": "Un article coûte 20 000 FCFA après une baisse de 20 %. Quel était son prix initial ?",
-    "schema": "",
-    "options": [
-      "25 000 FCFA",
-      "24 000 FCFA",
-      "16 000 FCFA",
-      "22 000 FCFA"
-    ],
-    "reponse": "25 000 FCFA"
-  },
-  {
-    "question": "Dans un triangle rectangle, si sin(α) = 0,6 et cos(α) = 0,8, que vaut tan(α) ?",
-    "schema": "schema_math_triangle.png",
-    "options": [
-      "0,75",
-      "1,33",
-      "1,4",
-      "0,48"
-    ],
-    "reponse": "0,75"
-  },
-  {
-    "question": "Développe et réduis : (x + 3)² - (x - 1)²",
-    "schema": "",
-    "options": [
-      "8x + 8",
-      "4x + 8",
-      "8x - 8",
-      "2x² + 4x + 8"
-    ],
-    "reponse": "8x + 8"
+    "question": "Un réservoir cylindrique de rayon 1 m et de hauteur 2 m est rempli aux trois quarts d'eau. Quel volume d'eau contient-il (en fonction de π) ?",
+    "options": ["1,5π m³", "2π m³", "0,5π m³", "3π m³"],
+    "reponse": "1,5π m³"
   }
 ]
