@@ -1,0 +1,252 @@
+[
+  {
+    "question": "Un conducteur ohmique de résistance R = 20 Ω est traversé par un courant d'intensité I = 0,5 A. Quelle est la tension U à ses bornes ?",
+    "options": ["10 V", "40 V", "0,025 V", "20,5 V"],
+    "reponse": "10 V"
+  },
+  {
+    "question": "Aux bornes d'un résistor, on mesure une tension U = 12 V et une intensité I = 0,3 A. Quelle est la valeur de sa résistance R ?",
+    "options": ["3,6 Ω", "40 Ω", "0,025 Ω", "12,3 Ω"],
+    "reponse": "40 Ω"
+  },
+  {
+    "question": "Un fer à repasser porte les indications 220 V — 1100 W. Quelle est l'intensité du courant qui le traverse en fonctionnement normal ?",
+    "options": ["5 A", "0,2 A", "242000 A", "4,4 A"],
+    "reponse": "5 A"
+  },
+  {
+    "question": "Une lampe de puissance P = 60 W fonctionne pendant 2 heures. Quelle énergie électrique consomme-t-elle en wattheures ?",
+    "options": ["30 Wh", "120 Wh", "62 Wh", "1200 Wh"],
+    "reponse": "120 Wh"
+  },
+  {
+    "question": "Quelle est la conversion de 0,5 kWh en joules (sachant que 1 kWh = 3 600 000 J) ?",
+    "options": ["1 800 000 J", "7 200 000 J", "180 000 J", "360 000 J"],
+    "reponse": "1 800 000 J"
+  },
+  {
+    "question": "Deux résistors identiques de résistance R = 10 Ω sont associés en série. Quelle est la résistance équivalente de l'association ?",
+    "options": ["5 Ω", "20 Ω", "100 Ω", "10 Ω"],
+    "reponse": "20 Ω"
+  },
+  {
+    "question": "Deux résistors identiques de résistance R = 10 Ω sont branchés en dérivation (parallèle). Quelle est la résistance équivalente ?",
+    "options": ["20 Ω", "5 Ω", "10 Ω", "2,5 Ω"],
+    "reponse": "5 Ω"
+  },
+  {
+    "question": "Pourquoi le fil de terre est-il indispensable sur les appareils électroménagers à carcasse métallique ?",
+    "options": ["Pour augmenter la puissance de l'appareil", "Pour évacuer vers la terre un courant de fuite en cas de défaut d'isolement", "Pour réduire la facture d'électricité", "Pour transformer le courant alternatif en continu"],
+    "reponse": "Pour évacuer vers la terre un courant de fuite en cas de défaut d'isolement"
+  },
+  {
+    "question": "Où doit-on placer un interrupteur ou un fusible sur un circuit domestique pour couper totalement l'alimentation d'un appareil ?",
+    "options": ["Sur le fil de phase", "Sur le fil neutre", "Sur le fil de terre", "N'importe où indifféremment"],
+    "reponse": "Sur le fil de phase"
+  },
+  {
+    "question": "Un objet a une masse m = 4 kg. En prenant g = 10 N/kg, quelle est l'intensité de son poids P ?",
+    "options": ["0,4 N", "14 N", "40 N", "2,5 N"],
+    "reponse": "40 N"
+  },
+  {
+    "question": "Un solide a un poids P = 15 N sur Terre où g = 10 N/kg. Quelle est sa masse m ?",
+    "options": ["150 kg", "1,5 kg", "25 kg", "0,67 kg"],
+    "reponse": "1,5 kg"
+  },
+  {
+    "question": "Quel est le point d'application du poids d'un corps homogène ?",
+    "options": ["La surface supérieure du corps", "Le centre de gravité du corps", "Le point de contact avec le sol", "La base du support"],
+    "reponse": "Le centre de gravité du corps"
+  },
+  {
+    "question": "Un solide de poids P = 8 N est entièrement immergé dans un liquide. Un dynamomètre indique une valeur apparente de 5 N. Quelle est l'intensité de la poussée d'Archimède PA ?",
+    "options": ["13 N", "3 N", "5 N", "8 N"],
+    "reponse": "3 N"
+  },
+  {
+    "question": "Un bloc de bois de poids P = 6 N flotte à la surface de l'eau. Quelle est la valeur de la poussée d'Archimède exercée par l'eau sur lui ?",
+    "options": ["0 N", "6 N", "12 N", "3 N"],
+    "reponse": "6 N"
+  },
+  {
+    "question": "De quels paramètres dépend l'intensité de la poussée d'Archimède exercée par un liquide sur un corps totalement immergé ?",
+    "options": ["La masse volumique du liquide et le volume immergé du corps", "Uniquement la masse du corps", "La forme extérieure du récipient", "La température du corps seulement"],
+    "reponse": "La masse volumique du liquide et le volume immergé du corps"
+  },
+  {
+    "question": "Un véhicule parcourt 90 km en 1 h 15 min. Quelle est sa vitesse moyenne en km/h ?",
+    "options": ["72 km/h", "112,5 km/h", "60 km/h", "80 km/h"],
+    "reponse": "72 km/h"
+  },
+  {
+    "question": "Un piéton marche à la vitesse constante de 5,4 km/h. Quelle est sa vitesse en m/s ?",
+    "options": ["1,5 m/s", "19,44 m/s", "5,4 m/s", "15 m/s"],
+    "reponse": "1,5 m/s"
+  },
+  {
+    "question": "Sur un chronophotographie, les positions successives d'une bille sont de plus en plus espacées à intervalles de temps égaux. Quel est le mouvement de la bille ?",
+    "options": ["Un mouvement uniforme", "Un mouvement accéléré", "Un mouvement ralenti", "Un mouvement immobile"],
+    "reponse": "Un mouvement accéléré"
+  },
+  {
+    "question": "Une force constante d'intensité F = 50 N déplace son point d'application de d = 4 m dans la même direction et le même sens. Quel est le travail mécanique W effectué ?",
+    "options": ["12,5 J", "200 J", "54 J", "46 J"],
+    "reponse": "200 J"
+  },
+  {
+    "question": "Un moteur effectue un travail mécanique W = 3000 J en une durée t = 15 s. Quelle est sa puissance mécanique moyenne ?",
+    "options": ["45000 W", "200 W", "0,005 W", "2985 W"],
+    "reponse": "200 W"
+  },
+  {
+    "question": "Quelle est la formule brute du méthane ?",
+    "options": ["CH₄", "C₂H₆", "C₃H₈", "C₄H₁₀"],
+    "reponse": "CH₄"
+  },
+  {
+    "question": "Quelle est la formule brute du butane ?",
+    "options": ["CH₄", "C₂H₆", "C₃H₈", "C₄H₁₀"],
+    "reponse": "C₄H₁₀"
+  },
+  {
+    "question": "Quelle est la formule brute de l'éthane ?",
+    "options": ["CH₄", "C₂H₆", "C₃H₈", "C₄H₁₀"],
+    "reponse": "C₂H₆"
+  },
+  {
+    "question": "Quelle est la formule brute du propane ?",
+    "options": ["CH₄", "C₂H₆", "C₃H₈", "C₄H₁₀"],
+    "reponse": "C₃H₈"
+  },
+  {
+    "question": "Lors d'une combustion incomplète du butane par manque de dioxygène, quel gaz toxique et incolore peut se former à la place du CO₂ ?",
+    "options": ["Le monoxyde de carbone (CO)", "Le dihydrogène (H₂)", "L'ozone (O₃)", "Le diazote (N₂)"],
+    "reponse": "Le monoxyde de carbone (CO)"
+  },
+  {
+    "question": "Quel dépôt noir observe-t-on parfois sur un récipient placé au-dessus d'une flamme jaune (combustion incomplète) ?",
+    "options": ["Du carbone (suie)", "Du soufre", "Du sel", "De l'alumine"],
+    "reponse": "Du carbone (suie)"
+  },
+  {
+    "question": "Équilibrer la combustion complète du méthane : CH₄ + ... O₂ → CO₂ + 2 H₂O.",
+    "options": ["1 O₂", "2 O₂", "3 O₂", "4 O₂"],
+    "reponse": "2 O₂"
+  },
+  {
+    "question": "Lorsqu'on plonge de la limaille de fer dans une solution de sulfate de cuivre (Cu²⁺ + SO₄²⁻), quel métal se dépose ?",
+    "options": ["Du zinc", "Du cuivre métallique rouge", "De l'aluminium", "De l'argent"],
+    "reponse": "Du cuivre métallique rouge"
+  },
+  {
+    "question": "Dans la réaction entre le fer et les ions cuivre II (Fe + Cu²⁺ → Fe²⁺ + Cu), quel est l'oxydant ?",
+    "options": ["L'atome de fer (Fe)", "L'ion cuivre II (Cu²⁺)", "Le cuivre solide (Cu)", "L'ion sulfate"],
+    "reponse": "L'ion cuivre II (Cu²⁺)"
+  },
+  {
+    "question": "Dans la réaction Fe + Cu²⁺ → Fe²⁺ + Cu, quel est le réducteur ?",
+    "options": ["L'ion cuivre II (Cu²⁺)", "L'atome de fer (Fe)", "L'ion fer II (Fe²⁺)", "L'eau"],
+    "reponse": "L'atome de fer (Fe)"
+  },
+  {
+    "question": "Qu'est-ce qu'une oxydation en chimie au niveau 3e ?",
+    "options": ["Un gain d'électrons", "Une perte d'électrons", "Une augmentation du pH", "Une dilution"],
+    "reponse": "Une perte d'électrons"
+  },
+  {
+    "question": "Qu'est-ce qu'une réduction en chimie au niveau 3e ?",
+    "options": ["Une perte d'électrons", "Un gain d'électrons", "Une évaporation", "Une combustion vive"],
+    "reponse": "Un gain d'électrons"
+  },
+  {
+    "question": "Lorsqu'on verse de l'acide chlorhydrique sur du zinc (Zn + 2H⁺ → Zn²⁺ + H₂), quel gaz se dégage ?",
+    "options": ["Le dioxygène", "Le dihydrogène", "Le dioxyde de carbone", "Le dichlore"],
+    "reponse": "Le dihydrogène"
+  },
+  {
+    "question": "Quelle est la formule de l'ion zinc ?",
+    "options": ["Zn⁺", "Zn²⁺", "Zn³⁺", "Zn⁻"],
+    "reponse": "Zn²⁺"
+  },
+  {
+    "question": "Quelle est la formule de l'ion aluminium ?",
+    "options": ["Al⁺", "Al²⁺", "Al³⁺", "Al³⁻"],
+    "reponse": "Al³⁺"
+  },
+  {
+    "question": "Quelle est la formule de l'ion hydroxyde ?",
+    "options": ["H⁺", "HO⁻", "O²⁻", "H₃O⁺"],
+    "reponse": "HO⁻"
+  },
+  {
+    "question": "Quel ion est responsable de l'acidité d'une solution aqueuse acide ?",
+    "options": ["L'ion hydroxyde (HO⁻)", "L'ion hydrogène / hydronium (H⁺ / H₃O⁺)", "L'ion sodium (Na⁺)", "L'ion chlorure (Cl⁻)"],
+    "reponse": "L'ion hydrogène / hydronium (H⁺ / H₃O⁺)"
+  },
+  {
+    "question": "Quel ion prédomine dans une solution aqueuse basique ?",
+    "options": ["L'ion hydroxyde (HO⁻)", "L'ion hydrogène (H⁺)", "L'ion chlorure (Cl⁻)", "L'ion sulfate (SO₄²⁻)"],
+    "reponse": "L'ion hydroxyde (HO⁻)"
+  },
+  {
+    "question": "Une solution a un pH = 2,5. Quelle est sa nature ?",
+    "options": ["Basique", "Neutre", "Acide", "Salée"],
+    "reponse": "Acide"
+  },
+  {
+    "question": "Une solution a un pH = 11. Quelle est sa nature ?",
+    "options": ["Acide", "Basique", "Neutre", "Pure"],
+    "reponse": "Basique"
+  },
+  {
+    "question": "Comment évolue le pH d'une solution basique (par exemple pH = 12) lorsqu'on ajoute de l'eau pure ?",
+    "options": ["Il augmente vers 14", "Il diminue en se rapprochant de 7", "Il devient inférieur à 7", "Il ne change jamais"],
+    "reponse": "Il diminue en se rapprochant de 7"
+  },
+  {
+    "question": "Avec quel réactif obtient-on un précipité bleu en présence d'ions cuivre II (Cu²⁺) ?",
+    "options": ["La soude (hydroxyde de sodium)", "L'eau de chaux", "Le nitrate d'argent", "Le chlorure de baryum"],
+    "reponse": "La soude (hydroxyde de sodium)"
+  },
+  {
+    "question": "Quel précipité blanc se forme lorsqu'on ajoute du nitrate d'argent à une solution contenant des ions chlorure (Cl⁻) ?",
+    "options": ["Un précipité bleu", "Un précipité vert", "Un précipité blanc qui noircit à la lumière", "Un précipité rouille"],
+    "reponse": "Un précipité blanc qui noircit à la lumière"
+  },
+  {
+    "question": "Quel précipité vert se forme lorsqu'on ajoute de la soude à une solution contenant des ions fer II (Fe²⁺) ?",
+    "options": ["Un précipité vert d'hydroxyde de fer II", "Un précipité rouge brique", "Un précipité bleu", "Un précipité jaune"],
+    "reponse": "Un précipité vert d'hydroxyde de fer II"
+  },
+  {
+    "question": "Quel précipité rouille se forme lorsqu'on ajoute de la soude à une solution contenant des ions fer III (Fe³⁺) ?",
+    "options": ["Un précipité vert", "Un précipité rouille d'hydroxyde de fer III", "Un précipité blanc", "Un précipité noir"],
+    "reponse": "Un précipité rouille d'hydroxyde de fer III"
+  },
+  {
+    "question": "Pourquoi le cuivre ne réagit-il pas avec l'acide chlorhydrique dilué à froid contrairement au fer et au zinc ?",
+    "options": ["Parce que le cuivre est moins actif (moins réducteur) que le dihydrogène dans la classification simplifiée", "Parce que le cuivre est un gaz", "Parce que l'acide chlorhydrique ne contient pas d'ions H⁺", "Parce que le cuivre flotte sur l'acide"],
+    "reponse": "Parce que le cuivre est moins actif (moins réducteur) que le dihydrogène dans la classification simplifiée"
+  },
+  {
+    "question": "Quel est le rôle d'un disjoncteur différentiel dans une habitation ?",
+    "options": ["Mesurer la tension du secteur", "Couper le courant en cas de fuite de courant vers la terre ou de surcharge", "Augmenter l'intensité dans les prises", "Remplacer les fils électriques"],
+    "reponse": "Couper le courant en cas de fuite de courant vers la terre ou de surcharge"
+  },
+  {
+    "question": "Un appareil de résistance R = 50 Ω est alimenté sous une tension U = 200 V. Quelle puissance électrique consomme-t-il ?",
+    "options": ["4 W", "800 W", "10000 W", "250 W"],
+    "reponse": "800 W"
+  },
+  {
+    "question": "Quelle est la relation reliant la puissance électrique P, la résistance R et l'intensité I ?",
+    "options": ["P = R × I²", "P = R / I", "P = R + I²", "P = I / R²"],
+    "reponse": "P = R × I²"
+  },
+  {
+    "question": "Parmi les couples suivants, lequel correspond à deux alcanes ?",
+    "options": ["Méthane et butane", "Dioxyde de carbone et eau", "Fer et cuivre", "Acide chlorhydrique et soude"],
+    "reponse": "Méthane et butane"
+  }
+]
