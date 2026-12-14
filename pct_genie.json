@@ -1,552 +1,163 @@
 [
   {
-    "question": "Un conducteur ohmique de résistance R = 20 Ω est traversé par un courant d'intensité I = 0,3 A. Quelle est la tension U à ses bornes ?",
-    "schema": "schema_pct_appareil.png",
-    "options": [
-      "6 V",
-      "66,7 V",
-      "0,015 V",
-      "20,3 V"
-    ],
+    "question": "Un solide de volume V = 200 cm³ (soit 2 × 10⁻⁴ m³) est entièrement immergé dans l'eau de masse volumique ρ = 1000 kg/m³. Avec g = 10 N/kg, quelle est l'intensité de la poussée d'Archimède PA ?",
+    "options": ["2 N", "20 N", "0,2 N", "2000 N"],
+    "reponse": "2 N"
+  },
+  {
+    "question": "Un corps de masse m = 1,2 kg (g = 10 N/kg) est suspendu à un dynamomètre et totalement plongé dans l'eau. Si la poussée d'Archimède vaut PA = 4 N, quelle indication lit-on sur le dynamomètre ?",
+    "options": ["8 N", "16 N", "4 N", "12 N"],
+    "reponse": "8 N"
+  },
+  {
+    "question": "Un bloc homogène flotte à la surface de l'eau avec 60 % de son volume immergé. Si la masse volumique de l'eau est 1000 kg/m³, quelle est la masse volumique du bloc ?",
+    "options": ["600 kg/m³", "400 kg/m³", "1667 kg/m³", "60 kg/m³"],
+    "reponse": "600 kg/m³"
+  },
+  {
+    "question": "Un objet flotte dans l'eau (ρ = 1000 kg/m³). On le transfère dans une huile de masse volumique ρ' = 800 kg/m³ où il flotte encore. Que devient le volume immergé de l'objet ?",
+    "options": ["Il augmente (une plus grande fraction est immergée)", "Il diminue", "Il devient nul", "Il reste identique"],
+    "reponse": "Il augmente (une plus grande fraction est immergée)"
+  },
+  {
+    "question": "Un treuil soulève verticalement et à vitesse constante une charge de poids P = 1500 N sur une hauteur h = 6 m en 10 s. Quelle est la puissance mécanique développée ?",
+    "options": ["900 W", "9000 W", "250 W", "1500 W"],
+    "reponse": "900 W"
+  },
+  {
+    "question": "Une voiture de masse 1000 kg roule à la vitesse constante de 72 km/h sur une route horizontale. Si les forces de frottement opposées au mouvement ont une intensité totale F = 500 N, quelle est la puissance du moteur ?",
+    "options": ["10 000 W (10 kW)", "36 000 W", "500 W", "14 400 W"],
+    "reponse": "10 000 W (10 kW)"
+  },
+  {
+    "question": "Un résistor R₁ = 15 Ω et un résistor R₂ = 30 Ω sont branchés en série aux bornes d'un générateur de tension U = 9 V. Quelle est l'intensité I du courant dans le circuit ?",
+    "options": ["0,2 A", "0,6 A", "5 A", "4,5 A"],
+    "reponse": "0,2 A"
+  },
+  {
+    "question": "Dans le montage précédent (R₁ = 15 Ω et R₂ = 30 Ω en série sous U = 9 V avec I = 0,2 A), quelle est la tension U₂ aux bornes de R₂ ?",
+    "options": ["6 V", "3 V", "9 V", "4,5 V"],
     "reponse": "6 V"
   },
   {
-    "question": "Une lampe porte les indications 12 V et 6 W. Quelle est l'intensité nominale du courant qui la traverse ?",
-    "schema": "schema_pct_appareil.png",
-    "options": [
-      "0,5 A",
-      "2 A",
-      "72 A",
-      "18 A"
-    ],
-    "reponse": "0,5 A"
+    "question": "Deux résistors R₁ = 20 Ω et R₂ = 30 Ω sont montés en dérivation. Quelle est la résistance équivalente Req ?",
+    "options": ["12 Ω", "50 Ω", "25 Ω", "10 Ω"],
+    "reponse": "12 Ω"
   },
   {
-    "question": "Un fer à repasser de puissance 1 200 W fonctionne pendant 30 minutes. Quelle énergie électrique consomme-t-il en kWh ?",
-    "schema": "",
-    "options": [
-      "0,6 kWh",
-      "600 kWh",
-      "36 000 kWh",
-      "1,2 kWh"
-    ],
-    "reponse": "0,6 kWh"
+    "question": "Un chauffe-eau électrique de puissance P = 2000 W fonctionne pendant 1 h 30 min. Quelle énergie électrique consomme-t-il en kilowattheures ?",
+    "options": ["3 kWh", "2 kWh", "3000 kWh", "1,5 kWh"],
+    "reponse": "3 kWh"
   },
   {
-    "question": "Un corps de masse m = 2,5 kg est soumis à son poids sur Terre (g ≈ 10 N/kg). Quelle est la valeur de son poids P ?",
-    "schema": "",
-    "options": [
-      "25 N",
-      "0,25 N",
-      "4 N",
-      "12,5 N"
-    ],
-    "reponse": "25 N"
+    "question": "Sur une ligne domestique protégée par un disjoncteur réglé sur 16 A sous une tension de 220 V, quelle puissance maximale peut-on brancher sans faire disjoncter ?",
+    "options": ["3520 W", "13,75 W", "236 W", "7040 W"],
+    "reponse": "3520 W"
   },
   {
-    "question": "Un objet a un poids P = 180 N sur Terre (g = 10 N/kg). Quelle est sa masse m ?",
-    "schema": "",
-    "options": [
-      "18 kg",
-      "1 800 kg",
-      "1,8 kg",
-      "180 N"
-    ],
-    "reponse": "18 kg"
+    "question": "On branche simultanément sur une même multiprise protégée par un fusible 10 A sous 220 V : un fer à repasser (1200 W) et un grille-pain (1500 W). Que se passe-t-il ?",
+    "options": ["La puissance totale (2700 W) dépasse la limite (2200 W), provoquant une surintensité qui fait fondre le fusible", "Tout fonctionne normalement sans risque", "La tension chute à 110 V sans coupure", "Le fusible augmente sa capacité à 15 A"],
+    "reponse": "La puissance totale (2700 W) dépasse la limite (2200 W), provoquant une surintensité qui fait fondre le fusible"
   },
   {
-    "question": "Quel est le nom de l'ion de formule SO₄²⁻ ?",
-    "schema": "",
-    "options": [
-      "L'ion sulfate",
-      "L'ion sulfure",
-      "L'ion sodium",
-      "L'ion carbonate"
-    ],
-    "reponse": "L'ion sulfate"
+    "question": "Quelle est la formule générale d'un alcane à n atomes de carbone ?",
+    "options": ["CₙH₂ₙ₊₂", "CₙH₂ₙ", "CₙH₂ₙ₋₂", "CₙHₙ"],
+    "reponse": "CₙH₂ₙ₊₂"
   },
   {
-    "question": "Quel est le nom de l'ion de formule Cu²⁺ ?",
-    "schema": "",
-    "options": [
-      "L'ion cuivre II",
-      "L'ion chlorure",
-      "L'ion calcium",
-      "L'ion fer III"
-    ],
-    "reponse": "L'ion cuivre II"
+    "question": "Quel est le nom de l'alcane de formule brute C₃H₈ ?",
+    "options": ["Le méthane", "L'éthane", "Le propane", "Le butane"],
+    "reponse": "Le propane"
   },
   {
-    "question": "Lorsqu'on ajoute de l'eau à une solution acide (pH = 3), comment évolue son pH ?",
-    "schema": "",
-    "options": [
-      "Il augmente en se rapprochant de 7",
-      "Il diminue en se rapprochant de 0",
-      "Il reste égal à 3",
-      "Il devient supérieur à 10"
-    ],
-    "reponse": "Il augmente en se rapprochant de 7"
+    "question": "Quel est le nom de l'alcane de formule brute C₂H₆ ?",
+    "options": ["Le méthane", "L'éthane", "Le propane", "Le butane"],
+    "reponse": "L'éthane"
   },
   {
-    "question": "Quel test permet de caractériser l'ion chlorure Cl⁻ dans une solution ?",
-    "schema": "",
-    "options": [
-      "Un précipité blanc qui noircit à la lumière avec le nitrate d'argent",
-      "Un précipité bleu avec la soude",
-      "Un gaz qui trouble l'eau de chaux",
-      "Une flamme jaune"
-    ],
-    "reponse": "Un précipité blanc qui noircit à la lumière avec le nitrate d'argent"
+    "question": "Équilibrer l'équation de combustion complète du butane : 2 C₄H₁₀ + ... O₂ → 8 CO₂ + 10 H₂O.",
+    "options": ["13 O₂", "10 O₂", "8 O₂", "6,5 O₂"],
+    "reponse": "13 O₂"
   },
   {
-    "question": "Quel test permet de caractériser l'ion cuivre II Cu²⁺ ?",
-    "schema": "",
-    "options": [
-      "Un précipité bleu d'hydroxyde de cuivre II avec la soude",
-      "Un précipité blanc avec le nitrate d'argent",
-      "Une effervescence avec l'acide chlorhydrique",
-      "Un gaz qui fait pop à l'approche d'une flamme"
-    ],
-    "reponse": "Un précipité bleu d'hydroxyde de cuivre II avec la soude"
+    "question": "Pourquoi la combustion incomplète du butane dans un espace mal aéré est-elle particulièrement dangereuse ?",
+    "options": ["Elle produit du monoxyde de carbone (CO), gaz toxique inodore qui se fixe sur l'hémoglobine", "Elle libère du dioxygène pur explosif", "Elle gèle l'air ambiant", "Elle transforme le butane en acide chlorhydrique"],
+    "reponse": "Elle produit du monoxyde de carbone (CO), gaz toxique inodore qui se fixe sur l'hémoglobine"
   },
   {
-    "question": "Une voiture parcourt 150 km en 2 heures. Quelle est sa vitesse moyenne en km/h ?",
-    "schema": "",
-    "options": [
-      "75 km/h",
-      "300 km/h",
-      "0,013 km/h",
-      "50 km/h"
-    ],
-    "reponse": "75 km/h"
+    "question": "Dans la réaction Fe + 2 H⁺ → Fe²⁺ + H₂, quelle demi-équation correspond à l'oxydation ?",
+    "options": ["Fe → Fe²⁺ + 2 e⁻", "2 H⁺ + 2 e⁻ → H₂", "Fe²⁺ + 2 e⁻ → Fe", "H₂ → 2 H⁺ + 2 e⁻"],
+    "reponse": "Fe → Fe²⁺ + 2 e⁻"
   },
   {
-    "question": "Convertis une vitesse de 72 km/h en m/s.",
-    "schema": "",
-    "options": [
-      "20 m/s",
-      "259,2 m/s",
-      "72 m/s",
-      "36 m/s"
-    ],
-    "reponse": "20 m/s"
+    "question": "Dans la réaction Zn + Cu²⁺ → Zn²⁺ + Cu, quelle espèce chimique subit une réduction ?",
+    "options": ["L'ion Cu²⁺ qui gagne 2 électrons pour donner Cu", "L'atome Zn qui gagne 2 électrons", "L'ion Zn²⁺ qui perd 2 électrons", "Le cuivre Cu qui perd 2 électrons"],
+    "reponse": "L'ion Cu²⁺ qui gagne 2 électrons pour donner Cu"
   },
   {
-    "question": "Combien de temps met un cycliste roulant à 15 m/s pour parcourir une distance de 450 m ?",
-    "schema": "",
-    "options": [
-      "30 s",
-      "6 750 s",
-      "0,033 s",
-      "45 s"
-    ],
-    "reponse": "30 s"
+    "question": "Lorsqu'on plonge une lame de zinc dans une solution de sulfate de cuivre II, quel changement observe-t-on progressivement ?",
+    "options": ["La couleur bleue de la solution s'atténue et un dépôt rouge de cuivre apparaît sur le zinc", "La solution devient violette et le zinc disparaît sans dépôt", "Il se forme un gaz qui trouble l'eau de chaux", "Aucune réaction ne se produit"],
+    "reponse": "La couleur bleue de la solution s'atténue et un dépôt rouge de cuivre apparaît sur le zinc"
   },
   {
-    "question": "Quelle est la formule de l'énergie électrique E en joules (J) ?",
-    "schema": "",
-    "options": [
-      "E = P × t (avec P en W et t en s)",
-      "E = P × t (avec P en W et t en h)",
-      "E = U / I",
-      "E = m × g × h"
-    ],
-    "reponse": "E = P × t (avec P en W et t en s)"
+    "question": "On verse un excès d'acide chlorhydrique sur un mélange de poudre de fer et de poudre de cuivre. Qu'observe-t-on à la fin de la réaction ?",
+    "options": ["Le fer réagit avec dégagement de dihydrogène, tandis que le cuivre reste intact au fond", "Le cuivre et le fer se dissolvent tous les deux complètement", "Seul le cuivre réagit avec dégagement de CO₂", "Aucun gaz ne se forme"],
+    "reponse": "Le fer réagit avec dégagement de dihydrogène, tandis que le cuivre reste intact au fond"
   },
   {
-    "question": "Combien y a-t-il de joules dans 1 wattheure (1 Wh) ?",
-    "schema": "",
-    "options": [
-      "3 600 J",
-      "60 J",
-      "1 000 J",
-      "360 J"
-    ],
-    "reponse": "3 600 J"
+    "question": "Quelle est la formule de l'ion sulfate ?",
+    "options": ["SO₄²⁻", "SO₃²⁻", "SO₄²⁺", "S²⁻"],
+    "reponse": "SO₄²⁻"
   },
   {
-    "question": "Quelle est la relation entre la tension U, la résistance R et l'intensité I pour calculer R ?",
-    "schema": "schema_pct_appareil.png",
-    "options": [
-      "R = U / I",
-      "R = U × I",
-      "R = I / U",
-      "R = U + I"
-    ],
-    "reponse": "R = U / I"
+    "question": "Quelle est la formule de l'ion nitrate ?",
+    "options": ["NO₃⁻", "NO₂⁻", "NH₄⁺", "NO₃⁺"],
+    "reponse": "NO₃⁻"
   },
   {
-    "question": "Deux conducteurs ohmiques de résistances R₁ = 10 Ω et R₂ = 20 Ω sont associés en série. Quelle est la résistance équivalente ?",
-    "schema": "schema_pct_appareil.png",
-    "options": [
-      "30 Ω",
-      "200 Ω",
-      "6,67 Ω",
-      "10 Ω"
-    ],
-    "reponse": "30 Ω"
+    "question": "Une solution aqueuse est électriquement neutre. Si elle contient 2 mol/L d'ions Na⁺ et 1 mol/L d'ions SO₄²⁻, quelle est la concentration molaire des autres ions (ou vérifie l'électroneutralité) ?",
+    "options": ["Les charges positives (+2) compensent exactement les charges négatives (-2)", "La solution est chargée positivement", "La solution est chargée négativement", "Il manque des ions H⁺ obligatoirement"],
+    "reponse": "Les charges positives (+2) compensent exactement les charges négatives (-2)"
   },
   {
-    "question": "Quel est le nom de la réaction chimique entre un acide et une base qui conduit à la neutralisation ?",
-    "schema": "",
-    "options": [
-      "La réaction acide-base (neutralisation)",
-      "La distillation",
-      "La fusion",
-      "L'électrolyse"
-    ],
-    "reponse": "La réaction acide-base (neutralisation)"
+    "question": "Une solution acide a un pH = 3. On y ajoute de l'eau distillée jusqu'à obtenir un pH = 5. Que peut-on dire de la concentration des ions H⁺ ?",
+    "options": ["Elle a diminué (la solution est moins acide)", "Elle a augmenté", "Elle n'a pas changé", "Elle est devenue nulle"],
+    "reponse": "Elle a diminué (la solution est moins acide)"
   },
   {
-    "question": "Quelle est l'équation-bilan de la combustion complète du carbone dans le dioxygène ?",
-    "schema": "",
-    "options": [
-      "C + O₂ → CO₂",
-      "2C + O₂ → 2CO",
-      "C + O → CO",
-      "CH₄ + O₂ → CO₂ + H₂O"
-    ],
-    "reponse": "C + O₂ → CO₂"
+    "question": "Pourquoi ne faut-il jamais verser de l'eau directement sur un acide concentré, ni utiliser de l'eau pour éteindre un feu d'origine électrique ?",
+    "options": ["L'eau conduit le courant (risque d'électrocution) et la dilution d'un acide concentré peut provoquer des projections dangereuses", "Parce que l'eau fait exploser les métaux nobles", "Parce que l'eau augmente la tension du secteur", "Parce que l'eau transforme l'acide en base forte instantanément"],
+    "reponse": "L'eau conduit le courant (risque d'électrocution) et la dilution d'un acide concentré peut provoquer des projections dangereuses"
   },
   {
-    "question": "Équilibre l'équation suivante : CH₄ + O₂ → CO₂ + H₂O",
-    "schema": "",
-    "options": [
-      "CH₄ + 2O₂ → CO₂ + 2H₂O",
-      "CH₄ + O₂ → CO₂ + 2H₂O",
-      "2CH₄ + 2O₂ → CO₂ + H₂O",
-      "CH₄ + 3O₂ → 2CO₂ + 2H₂O"
-    ],
-    "reponse": "CH₄ + 2O₂ → CO₂ + 2H₂O"
+    "question": "Quel précipité blanc se forme lorsqu'on ajoute de la soude à une solution contenant des ions zinc (Zn²⁺) ?",
+    "options": ["Un précipité blanc d'hydroxyde de zinc", "Un précipité bleu", "Un précipité rouille", "Un précipité noir"],
+    "reponse": "Un précipité blanc d'hydroxyde de zinc"
   },
   {
-    "question": "Quel est le rôle d'un fusible ou d'un disjoncteur dans une installation électrique domestique ?",
-    "schema": "",
-    "options": [
-      "Protéger contre les surintensités et courts-circuits",
-      "Augmenter la tension du secteur",
-      "Mesurer la puissance consommée",
-      "Transformer le courant continu en alternatif"
-    ],
-    "reponse": "Protéger contre les surintensités et courts-circuits"
+    "question": "Quel précipité blanc se forme lorsqu'on ajoute du chlorure de baryum acidifié à une solution contenant des ions sulfate (SO₄²⁻) ?",
+    "options": ["Un précipité blanc de sulfate de baryum", "Un précipité bleu", "Un précipité vert", "Un précipité jaune"],
+    "reponse": "Un précipité blanc de sulfate de baryum"
   },
   {
-    "question": "Qu'est-ce qu'un court-circuit ?",
-    "schema": "schema_pct_appareil.png",
-    "options": [
-      "Un contact direct entre les deux bornes d'un générateur sans dipôle récepteur",
-      "L'ouverture d'un interrupteur",
-      "La diminution de la tension d'une pile",
-      "L'ajout d'une lampe en série"
-    ],
-    "reponse": "Un contact direct entre les deux bornes d'un générateur sans dipôle récepteur"
+    "question": "Un mobile parcourt la première moitié d'un trajet de 120 km à 60 km/h, puis la seconde moitié (60 km) à 30 km/h. Quelle est sa vitesse moyenne sur l'ensemble du trajet ?",
+    "options": ["40 km/h", "45 km/h", "50 km/h", "30 km/h"],
+    "reponse": "40 km/h"
   },
   {
-    "question": "Dans une installation domestique en 230 V, quel fil est relié à la terre pour la sécurité des personnes ?",
-    "schema": "",
-    "options": [
-      "Le fil vert et jaune",
-      "Le fil marron ou rouge (phase)",
-      "Le fil bleu (neutre)",
-      "Le fil noir uniquement"
-    ],
-    "reponse": "Le fil vert et jaune"
+    "question": "Dans le problème précédent (60 km à 60 km/h puis 60 km à 30 km/h), quelle est la durée totale du trajet ?",
+    "options": ["3 heures", "2 heures", "4 heures", "1,5 heure"],
+    "reponse": "3 heures"
   },
   {
-    "question": "Quel est le nom de l'effet qui provoque l'échauffement d'un conducteur ohmique traversé par un courant ?",
-    "schema": "schema_pct_appareil.png",
-    "options": [
-      "L'effet Joule",
-      "L'effet magnétique",
-      "L'induction électromagnétique",
-      "La capillarité"
-    ],
-    "reponse": "L'effet Joule"
+    "question": "Un pendule ou un corps en chute libre rectiligne accélérée voit sa vitesse passer de 0 m/s à 20 m/s en 4 s. Quelle est sa vitesse moyenne durant ces 4 s (si l'accélération est uniforme) ?",
+    "options": ["10 m/s", "5 m/s", "20 m/s", "80 m/s"],
+    "reponse": "10 m/s"
   },
   {
-    "question": "Quelle est la formule de la pression P exercée par une force pressante F sur une surface S ?",
-    "schema": "",
-    "options": [
-      "P = F / S",
-      "P = F × S",
-      "P = S / F",
-      "P = m × g"
-    ],
-    "reponse": "P = F / S"
+    "question": "Un solide de masse m = 5 kg est posé sur une table horizontale. Quelle est l'intensité de la réaction normale R du support exercée sur le solide (g = 10 N/kg) ?",
+    "options": ["50 N", "5 N", "0 N", "15 N"],
+    "reponse": "50 N"
   },
   {
-    "question": "Une force de 50 N s'exerce perpendiculairement sur une surface de 0,5 m². Quelle est la pression exercée ?",
-    "schema": "",
-    "options": [
-      "100 Pa",
-      "25 Pa",
-      "0,01 Pa",
-      "50,5 Pa"
-    ],
-    "reponse": "100 Pa"
-  },
-  {
-    "question": "Comment appelle-t-on la poussée exercée par un fluide (liquide ou gaz) sur un corps immergé ?",
-    "schema": "",
-    "options": [
-      "La poussée d'Archimède",
-      "La force de frottement",
-      "La tension superficielle",
-      "La force centrifuge"
-    ],
-    "reponse": "La poussée d'Archimède"
-  },
-  {
-    "question": "Quand un solide flotte à la surface de l'eau, comment se compare son poids P à la poussée d'Archimède F_A ?",
-    "schema": "",
-    "options": [
-      "P = F_A",
-      "P > F_A",
-      "P < F_A",
-      "F_A = 0"
-    ],
-    "reponse": "P = F_A"
-  },
-  {
-    "question": "Quel est l'atome qui possède 6 protons dans son noyau ?",
-    "schema": "",
-    "options": [
-      "Le carbone",
-      "L'oxygène",
-      "L'azote",
-      "Le soufre"
-    ],
-    "reponse": "Le carbone"
-  },
-  {
-    "question": "Si un atome de chlore possède 17 protons et 17 électrons, et qu'il gagne 1 électron, quel ion forme-t-il ?",
-    "schema": "",
-    "options": [
-      "L'ion chlorure Cl⁻",
-      "L'ion chlorure Cl⁺",
-      "Un atome de soufre",
-      "L'ion sodium Na⁺"
-    ],
-    "reponse": "L'ion chlorure Cl⁻"
-  },
-  {
-    "question": "Quelle est la formule de l'ion fer III ?",
-    "schema": "",
-    "options": [
-      "Fe³⁺",
-      "Fe²⁺",
-      "Fe³⁻",
-      "F³⁺"
-    ],
-    "reponse": "Fe³⁺"
-  },
-  {
-    "question": "Quelle est la formule de l'ion zinc II ?",
-    "schema": "",
-    "options": [
-      "Zn²⁺",
-      "Zn⁺",
-      "Zn²⁻",
-      "Z²⁺"
-    ],
-    "reponse": "Zn²⁺"
-  },
-  {
-    "question": "Quel gaz se dégage lorsqu'on verse de l'acide chlorhydrique sur du fer ou du zinc ?",
-    "schema": "",
-    "options": [
-      "Le dihydrogène (H₂)",
-      "Le dioxygène (O₂)",
-      "Le dioxyde de carbone (CO₂)",
-      "Le diazote (N₂)"
-    ],
-    "reponse": "Le dihydrogène (H₂)"
-  },
-  {
-    "question": "Quel test caractéristique permet d'identifier le dihydrogène ?",
-    "schema": "",
-    "options": [
-      "Il émet une légère détonation (« pop ») à l'approche d'une flamme",
-      "Il trouble l'eau de chaux",
-      "Il rallume une bûchette",
-      "Il bleuit le sulfate de cuivre anhydre"
-    ],
-    "reponse": "Il émet une légère détonation (« pop ») à l'approche d'une flamme"
-  },
-  {
-    "question": "Quel réactif permet de mettre en évidence la présence d'eau ?",
-    "schema": "",
-    "options": [
-      "Le sulfate de cuivre anhydre (qui devient bleu)",
-      "L'eau de chaux",
-      "Le nitrate d'argent",
-      "La soude"
-    ],
-    "reponse": "Le sulfate de cuivre anhydre (qui devient bleu)"
-  },
-  {
-    "question": "Dans un circuit comportant plusieurs appareils branchés en dérivation sur le secteur (230 V), quelle est la tension aux bornes de chaque appareil ?",
-    "schema": "schema_pct_appareil.png",
-    "options": [
-      "Égale à 230 V",
-      "Partagée entre les appareils",
-      "Nulle",
-      "Égale à 12 V"
-    ],
-    "reponse": "Égale à 230 V"
-  },
-  {
-    "question": "Pourquoi ne faut-il pas brancher trop d'appareils de forte puissance sur une même multiprise ?",
-    "schema": "schema_pct_appareil.png",
-    "options": [
-      "Risque de surintensité, d'échauffement et d'incendie",
-      "Cela fait baisser la fréquence du courant",
-      "Cela inverse les pôles",
-      "Cela charge la batterie du compteur"
-    ],
-    "reponse": "Risque de surintensité, d'échauffement et d'incendie"
-  },
-  {
-    "question": "Quel est le nom du phénomène de transformation d'un gaz en liquide ?",
-    "schema": "",
-    "options": [
-      "La liquéfaction (ou condensation liquide)",
-      "La sublimation",
-      "La fusion",
-      "La vaporisation"
-    ],
-    "reponse": "La liquéfaction (ou condensation liquide)"
-  },
-  {
-    "question": "Quel est le nom du passage direct de l'état solide à l'état gazeux ?",
-    "schema": "",
-    "options": [
-      "La sublimation",
-      "La solidification",
-      "La condensation",
-      "La vaporisation"
-    ],
-    "reponse": "La sublimation"
-  },
-  {
-    "question": "Quelle est la vitesse approximative de la lumière dans le vide ou dans l'air ?",
-    "schema": "schema_pct_optique.png",
-    "options": [
-      "300 000 km/s (3 × 10⁸ m/s)",
-      "340 m/s",
-      "30 000 km/s",
-      "150 000 km/s"
-    ],
-    "reponse": "300 000 km/s (3 × 10⁸ m/s)"
-  },
-  {
-    "question": "Quelle est la vitesse approximative du son dans l'air à température ordinaire ?",
-    "schema": "",
-    "options": [
-      "Environ 340 m/s",
-      "300 000 km/s",
-      "1 500 m/s",
-      "100 m/s"
-    ],
-    "reponse": "Environ 340 m/s"
-  },
-  {
-    "question": "Pourquoi voit-on l'éclair d'un orage avant d'entendre le coup de tonnerre ?",
-    "schema": "",
-    "options": [
-      "Parce que la lumière se propage beaucoup plus vite que le son",
-      "Parce que le son part en retard",
-      "Parce que la lumière traverse les nuages plus facilement",
-      "Parce que le tonnerre est réfléchi par le sol"
-    ],
-    "reponse": "Parce que la lumière se propage beaucoup plus vite que le son"
-  },
-  {
-    "question": "Quel est le nom de la lentille qui fait converger les rayons lumineux parallèles vers un point appelé foyer image ?",
-    "schema": "schema_pct_optique.png",
-    "options": [
-      "Lentille convergente",
-      "Lentille divergente",
-      "Miroir plan",
-      "Prisme opaque"
-    ],
-    "reponse": "Lentille convergente"
-  },
-  {
-    "question": "Quelle est l'unité de la vergence C d'une lentille ?",
-    "schema": "schema_pct_optique.png",
-    "options": [
-      "La dioptrie (δ)",
-      "Le mètre (m)",
-      "Le watt (W)",
-      "Le lux (lx)"
-    ],
-    "reponse": "La dioptrie (δ)"
-  },
-  {
-    "question": "Quelle est la relation entre la vergence C et la distance focale f (en mètres) d'une lentille ?",
-    "schema": "schema_pct_optique.png",
-    "options": [
-      "C = 1 / f",
-      "C = f",
-      "C = f²",
-      "C = 2 / f"
-    ],
-    "reponse": "C = 1 / f"
-  },
-  {
-    "question": "Quel appareil permet d'observer une tension électrique variable sur un écran ?",
-    "schema": "schema_pct_appareil.png",
-    "options": [
-      "L'oscilloscope",
-      "Le dynamomètre",
-      "Le baromètre",
-      "L'hygromètre"
-    ],
-    "reponse": "L'oscilloscope"
-  },
-  {
-    "question": "Quelle est la fréquence du courant alternatif domestique au Cameroun et en Europe ?",
-    "schema": "",
-    "options": [
-      "50 Hz",
-      "60 Hz",
-      "100 Hz",
-      "0 Hz"
-    ],
-    "reponse": "50 Hz"
-  },
-  {
-    "question": "Quel est le nom de l'ion de formule OH⁻ ou HO⁻ ?",
-    "schema": "",
-    "options": [
-      "L'ion hydroxyde",
-      "L'ion hydrogène",
-      "L'ion oxydant",
-      "L'ion oxyde"
-    ],
-    "reponse": "L'ion hydroxyde"
-  },
-  {
-    "question": "Si le pH d'une solution passe de 5 à 2, la solution devient :",
-    "schema": "",
-    "options": [
-      "Plus acide",
-      "Plus basique",
-      "Neutre",
-      "Moins conductrice"
-    ],
-    "reponse": "Plus acide"
-  },
-  {
-    "question": "Quel est le rôle d'un transformateur électrique ?",
-    "schema": "",
-    "options": [
-      "Modifier la valeur d'une tension alternative",
-      "Stocker l'énergie électrique comme une pile",
-      "Redresser le courant continu",
-      "Mesurer la résistance"
-    ],
-    "reponse": "Modifier la valeur d'une tension alternative"
-  }
-]
+    "question": "Un ressort à spires non jointives s'allonge de Δl = 4 cm lorsqu'on suspend à son extrémité une masse de 200 g (0,2 kg, g = 1
