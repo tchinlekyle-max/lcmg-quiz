@@ -164,3 +164,89 @@
     "options": ["2 N", "8 N", "20 N", "0,5 N"],
     "reponse": "2 N"
   },
+  {
+    "question": "Un conducteur ohmique de résistance R = 100 Ω est traversé par un courant d'intensité I = 0,2 A pendant 5 minutes (300 s). Quelle énergie thermique (effet Joule) dégage-t-il ?",
+    "options": ["1200 J", "4 J", "6000 J", "20 J"],
+    "reponse": "1200 J"
+  },
+  {
+    "question": "Si on double l'intensité I du courant traversant un conducteur ohmique de résistance R constante, par quel facteur est multipliée la puissance dissipée par effet Joule (P = R × I²) ?",
+    "options": ["Par 4", "Par 2", "Par 8", "Elle reste inchangée"],
+    "reponse": "Par 4"
+  },
+  {
+    "question": "Deux lampes identiques (12 V — 6 W) sont branchées en série sous une tension totale de 24 V. Quelle est la puissance consommée par chaque lampe ?",
+    "options": ["6 W", "3 W", "12 W", "24 W"],
+    "reponse": "6 W"
+  },
+  {
+    "question": "Si on branche deux lampes (220 V — 100 W) en série sur le secteur 220 V, comment brillent-elles par rapport à leur branchement normal en dérivation sous 220 V ?",
+    "options": ["Elles brillent beaucoup moins fort car chacune reçoit environ 110 V", "Elles brillent plus fort qu'en dérivation", "Elles grillent immédiatement", "Elles brillent exactement pareil"],
+    "reponse": "Elles brillent beaucoup moins fort car chacune reçoit environ 110 V"
+  },
+  {
+    "question": "Quel est le nom de l'alcane contenant 4 atomes de carbone et 10 atomes d'hydrogène ?",
+    "options": ["Le butane", "Le propane", "L'éthane", "Le pentane"],
+    "reponse": "Le butane"
+  },
+  {
+    "question": "Quel est le nom de l'alcane contenant 1 atome de carbone et 4 atomes d'hydrogène ?",
+    "options": ["Le méthane", "L'éthane", "Le propane", "Le butane"],
+    "reponse": "Le méthane"
+  },
+  {
+    "question": "Lors de la combustion complète d'un alcane, on obtient 44 g de dioxyde de carbone et de l'eau. Quel gaz a été consommé en même temps que l'alcane ?",
+    "options": ["Le dioxygène (O₂)", "Le dihydrogène (H₂)", "Le monoxyde de carbone (CO)", "L'argon (Ar)"],
+    "reponse": "Le dioxygène (O₂)"
+  },
+  {
+    "question": "Pourquoi le fer rouille-t-il plus vite dans l'air marin humide et salé que dans l'air sec ?",
+    "options": ["L'eau et les ions présents dans l'eau salée favorisent et accélèrent l'oxydation du fer", "Le sel empêche le dioxygène d'atteindre le fer", "L'air salé refroidit le fer en dessous de 0 °C", "Le fer se transforme en aluminium"],
+    "reponse": "L'eau et les ions présents dans l'eau salée favorisent et accélèrent l'oxydation du fer"
+  },
+  {
+    "question": "Lorsqu'on ajoute de la soude à une solution incolore et qu'il se forme un précipité blanc qui ne se dissout pas en excès de soude (contrairement au zinc), quel ion peut être présent ?",
+    "options": ["L'ion magnésium (Mg²⁺)", "L'ion cuivre II (Cu²⁺)", "L'ion fer III (Fe³⁺)", "L'ion chlorure (Cl⁻)"],
+    "reponse": "L'ion magnésium (Mg²⁺)"
+  },
+  {
+    "question": "Quel est l'intérêt pratique de l'utilisation du kilowattheure (kWh) plutôt que du joule (J) pour facturer l'énergie électrique domestique ?",
+    "options": ["Le joule est une unité très petite, le kWh donne des nombres plus simples et plus lisibles", "Le joule ne s'applique qu'à la mécanique", "Le kWh mesure la tension aux prises", "Le joule dépend de la température extérieure"],
+    "reponse": "Le joule est une unité très petite, le kWh donne des nombres plus simples et plus lisibles"
+  },
+  {
+    "question": "Un solide a une masse m = 3 kg et un volume V = 1,5 dm³ (0,0015 m³). Quelle est sa masse volumique en kg/m³ ?",
+    "options": ["2000 kg/m³", "2 kg/m³", "4,5 kg/m³", "500 kg/m³"],
+    "reponse": "2000 kg/m³"
+  },
+  {
+    "question": "Un solide de masse volumique 2000 kg/m³ est plongé dans l'eau (1000 kg/m³). Va-t-il flotter ou couler ?",
+    "options": ["Il coule, car sa masse volumique est supérieure à celle de l'eau", "Il flotte à la surface", "Il reste en équilibre au milieu sans toucher le fond", "Il se dissout"],
+    "reponse": "Il coule, car sa masse volumique est supérieure à celle de l'eau"
+  },
+  {
+    "question": "Quelle est la relation entre le travail mécanique W, la puissance moyenne P et la durée t ?",
+    "options": ["W = P × t", "W = P / t", "W = t / P", "W = P + t"],
+    "reponse": "W = P × t"
+  },
+  {
+    "question": "Un appareil électrique porte l'indication 220 V — 440 W. Quelle est la résistance électrique de son élément chauffant en fonctionnement normal ?",
+    "options": ["110 Ω", "2 Ω", "96,8 Ω", "220 Ω"],
+    "reponse": "110 Ω"
+  },
+  {
+    "question": "Lorsqu'on dilue une solution d'acide chlorhydrique de pH = 2 avec de l'eau distillée, quelle valeur de pH est plausible après dilution ?",
+    "options": ["pH = 4", "pH = 1", "pH = 0,5", "pH = 9"],
+    "reponse": "pH = 4"
+  },
+  {
+    "question": "Dans une réaction chimique, pourquoi l'équation-bilan doit-elle être équilibrée ?",
+    "options": ["Pour respecter la conservation des éléments chimiques (atomes) et des charges électriques", "Pour augmenter la masse des produits formés", "Pour changer le nom des réactifs", "Uniquement pour des raisons esthétiques"],
+    "reponse": "Pour respecter la conservation des éléments chimiques (atomes) et des charges électriques"
+  },
+  {
+    "question": "Un camion de masse 4000 kg descend une pente à vitesse constante. Quelle est la valeur de la somme vectorielle des forces qui s'exercent sur lui ?",
+    "options": ["Le vecteur nul (somme des forces égale à 0)", "40 000 N vers le bas", "4000 N vers l'avant", "Dépend de la longueur de la pente"],
+    "reponse": "Le vecteur nul (somme des forces égale à 0)"
+  }
+]
