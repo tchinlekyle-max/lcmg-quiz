@@ -1,552 +1,252 @@
 [
   {
-    "question": "Quelle est l'unité légale de la tension électrique ?",
-    "schema": "schema_pct_appareil.png",
-    "options": [
-      "L'ampère (A)",
-      "Le volt (V)",
-      "L'ohm (Ω)",
-      "Le watt (W)"
-    ],
+    "question": "Quelle est l'unité légale de la tension électrique dans le Système international ?",
+    "options": ["L'ampère (A)", "Le volt (V)", "L'ohm (Ω)", "Le watt (W)"],
     "reponse": "Le volt (V)"
   },
   {
-    "question": "Quel appareil mesure l'intensité du courant électrique ?",
-    "schema": "schema_pct_appareil.png",
-    "options": [
-      "L'ampèremètre",
-      "Le voltmètre",
-      "L'ohmmètre",
-      "Le dynamomètre"
-    ],
+    "question": "Quelle est l'unité légale de l'intensité du courant électrique ?",
+    "options": ["Le volt (V)", "L'ampère (A)", "Le joule (J)", "Le farad (F)"],
+    "reponse": "L'ampère (A)"
+  },
+  {
+    "question": "Quel appareil mesure l'intensité d'un courant électrique ?",
+    "options": ["Le voltmètre", "L'ampèremètre", "L'ohmmètre", "Le wattmètre"],
     "reponse": "L'ampèremètre"
   },
   {
-    "question": "Comment se branche un voltmètre aux bornes d'un dipôle ?",
-    "schema": "schema_pct_appareil.png",
-    "options": [
-      "En dérivation (parallèle)",
-      "En série",
-      "En court-circuit",
-      "Sur la terre uniquement"
-    ],
+    "question": "Comment branche-t-on un voltmètre aux bornes d'un dipôle ?",
+    "options": ["En série", "En dérivation (parallèle)", "Avant l'interrupteur", "Uniquement sur le fil neutre"],
     "reponse": "En dérivation (parallèle)"
   },
   {
-    "question": "Comment se branche un ampèremètre dans un circuit ?",
-    "schema": "schema_pct_appareil.png",
-    "options": [
-      "En série",
-      "En dérivation",
-      "En parallèle avec la pile",
-      "Sans interrupteur"
-    ],
+    "question": "Comment branche-t-on un ampèremètre dans un circuit électrique ?",
+    "options": ["En dérivation", "En série", "En court-circuit", "Sur la prise de terre"],
     "reponse": "En série"
   },
   {
     "question": "Quelle est l'unité légale de la résistance électrique ?",
-    "schema": "schema_pct_appareil.png",
-    "options": [
-      "L'ohm (Ω)",
-      "Le volt (V)",
-      "L'ampère (A)",
-      "Le joule (J)"
-    ],
+    "options": ["Le watt (W)", "L'ohm (Ω)", "Le volt (V)", "L'ampère (A)"],
     "reponse": "L'ohm (Ω)"
   },
   {
-    "question": "Quelle est la formule de la loi d'Ohm aux bornes d'un conducteur ohmique ?",
-    "schema": "schema_pct_appareil.png",
-    "options": [
-      "U = R × I",
-      "P = U × I",
-      "R = U × I",
-      "I = U × R"
-    ],
-    "reponse": "U = R × I"
-  },
-  {
     "question": "Quelle est l'unité légale de la puissance électrique ?",
-    "schema": "",
-    "options": [
-      "Le watt (W)",
-      "Le kilowattheure (kWh)",
-      "Le volt (V)",
-      "L'ampère (A)"
-    ],
+    "options": ["Le joule (J)", "Le watt (W)", "L'ampère (A)", "Le volt (V)"],
     "reponse": "Le watt (W)"
   },
   {
-    "question": "Quelle est la formule de la puissance électrique en courant continu ?",
-    "schema": "",
-    "options": [
-      "P = U × I",
-      "P = R × I",
-      "P = U / I",
-      "P = m × g"
-    ],
+    "question": "Quelle est la relation entre la puissance électrique P, la tension U et l'intensité I en courant continu ?",
+    "options": ["P = U / I", "P = U × I", "P = R × I", "P = U + I"],
     "reponse": "P = U × I"
   },
   {
-    "question": "Quelle est l'unité légale d'une force ?",
-    "schema": "",
-    "options": [
-      "Le newton (N)",
-      "Le kilogramme (kg)",
-      "Le pascal (Pa)",
-      "Le mètre (m)"
-    ],
-    "reponse": "Le newton (N)"
+    "question": "À quoi sert le coupe-circuit (fusible ou disjoncteur) dans une installation domestique ?",
+    "options": ["À augmenter la tension du secteur", "À protéger le circuit contre les surintensités et courts-circuits", "À transformer le courant continu en alternatif", "À mesurer la consommation en kilowattheures"],
+    "reponse": "À protéger le circuit contre les surintensités et courts-circuits"
   },
   {
-    "question": "Quel appareil permet de mesurer la valeur d'une force ?",
-    "schema": "schema_pct_appareil.png",
-    "options": [
-      "Le dynamomètre",
-      "La balance",
-      "L'ampèremètre",
-      "Le manomètre"
-    ],
-    "reponse": "Le dynamomètre"
+    "question": "Dans une installation électrique domestique, quel fil est dangereux au toucher car il présente une tension par rapport à la terre ?",
+    "options": ["Le fil de phase", "Le fil neutre", "Le conducteur de terre", "La gaine isolante"],
+    "reponse": "Le fil de phase"
   },
   {
-    "question": "Quelle est la relation entre le poids P et la masse m d'un corps ?",
-    "schema": "",
-    "options": [
-      "P = m × g",
-      "m = P × g",
-      "P = m / g",
-      "P = m + g"
-    ],
-    "reponse": "P = m × g"
-  },
-  {
-    "question": "Quelle est l'unité de la masse dans le système international ?",
-    "schema": "",
-    "options": [
-      "Le kilogramme (kg)",
-      "Le newton (N)",
-      "Le gramme (g)",
-      "La tonne (t)"
-    ],
+    "question": "Quelle est l'unité légale de la masse dans le Système international ?",
+    "options": ["Le newton (N)", "Le kilogramme (kg)", "Le gramme (g)", "Le mètre (m)"],
     "reponse": "Le kilogramme (kg)"
   },
   {
-    "question": "La masse d'un objet change-t-elle entre la Terre et la Lune ?",
-    "schema": "",
-    "options": [
-      "Non, elle reste constante",
-      "Oui, elle est 6 fois plus petite sur la Lune",
-      "Oui, elle est 6 fois plus grande sur la Lune",
-      "Oui, elle devient nulle"
-    ],
-    "reponse": "Non, elle reste constante"
+    "question": "Quelle est l'unité légale de l'intensité d'une force (ou du poids) ?",
+    "options": ["Le kilogramme (kg)", "Le newton (N)", "Le joule (J)", "Le pascal (Pa)"],
+    "reponse": "Le newton (N)"
   },
   {
-    "question": "Quel est le symbole chimique de l'atome de carbone ?",
-    "schema": "",
-    "options": [
-      "C",
-      "Ca",
-      "Co",
-      "Cr"
-    ],
-    "reponse": "C"
+    "question": "Quel instrument permet de mesurer l'intensité d'une force ?",
+    "options": ["La balance", "Le dynamomètre", "Le chronomètre", "L'éprouvette graduée"],
+    "reponse": "Le dynamomètre"
   },
   {
-    "question": "Quel est le symbole chimique de l'atome d'hydrogène ?",
-    "schema": "",
-    "options": [
-      "H",
-      "He",
-      "Hg",
-      "O"
-    ],
-    "reponse": "H"
+    "question": "Quelle est la relation entre le poids P d'un corps, sa masse m et l'intensité de pesanteur g ?",
+    "options": ["P = m / g", "P = m × g", "P = m + g", "P = g / m"],
+    "reponse": "P = m × g"
   },
   {
-    "question": "Quel est le symbole chimique de l'atome d'oxygène ?",
-    "schema": "",
-    "options": [
-      "O",
-      "Ox",
-      "Og",
-      "N"
-    ],
-    "reponse": "O"
+    "question": "La masse d'un objet dépend-elle du lieu où il se trouve (Terre ou Lune) ?",
+    "options": ["Oui, elle diminue sur la Lune", "Non, la masse est constante", "Oui, elle est nulle dans l'espace", "Oui, elle double sur la Lune"],
+    "reponse": "Non, la masse est constante"
   },
   {
-    "question": "Quelle est la formule chimique de la molécule d'eau ?",
-    "schema": "",
-    "options": [
-      "H₂O",
-      "CO₂",
-      "H₂O₂",
-      "HO₂"
-    ],
-    "reponse": "H₂O"
-  },
-  {
-    "question": "Quelle est la formule chimique du dioxyde de carbone ?",
-    "schema": "",
-    "options": [
-      "CO₂",
-      "CO",
-      "C₂O",
-      "O₂"
-    ],
-    "reponse": "CO₂"
-  },
-  {
-    "question": "De quelles particules est composé le noyau d'un atome ?",
-    "schema": "",
-    "options": [
-      "Protons et neutrons",
-      "Électrons et protons",
-      "Électrons et neutrons",
-      "Photons et électrons"
-    ],
-    "reponse": "Protons et neutrons"
-  },
-  {
-    "question": "Quel est le signe de la charge électrique d'un électron ?",
-    "schema": "",
-    "options": [
-      "Négatif (-)",
-      "Positif (+)",
-      "Neutre (0)",
-      "Variable"
-    ],
-    "reponse": "Négatif (-)"
-  },
-  {
-    "question": "Un atome est électriquement neutre parce qu'il possède autant de :",
-    "schema": "",
-    "options": [
-      "Protons que d'électrons",
-      "Neutrons que d'électrons",
-      "Molécules que d'atomes",
-      "Ions que d'électrons"
-    ],
-    "reponse": "Protons que d'électrons"
-  },
-  {
-    "question": "Qu'est-ce qu'un cation ?",
-    "schema": "",
-    "options": [
-      "Un ion chargé positivement",
-      "Un ion chargé négativement",
-      "Un atome neutre",
-      "Une molécule"
-    ],
-    "reponse": "Un ion chargé positivement"
-  },
-  {
-    "question": "Qu'est-ce qu'un anion ?",
-    "schema": "",
-    "options": [
-      "Un ion chargé négativement",
-      "Un ion chargé positivement",
-      "Un neutron",
-      "Un électron libre"
-    ],
-    "reponse": "Un ion chargé négativement"
-  },
-  {
-    "question": "Quelle est la formule de l'ion chlorure ?",
-    "schema": "",
-    "options": [
-      "Cl⁻",
-      "Cl⁺",
-      "Na⁺",
-      "Ca²⁺"
-    ],
-    "reponse": "Cl⁻"
-  },
-  {
-    "question": "Quelle est la formule de l'ion sodium ?",
-    "schema": "",
-    "options": [
-      "Na⁺",
-      "Na⁻",
-      "Cl⁻",
-      "Fe²⁺"
-    ],
-    "reponse": "Na⁺"
-  },
-  {
-    "question": "Quelle est la formule de l'ion fer II ?",
-    "schema": "",
-    "options": [
-      "Fe²⁺",
-      "Fe³⁺",
-      "Fe²⁻",
-      "F⁻"
-    ],
-    "reponse": "Fe²⁺"
-  },
-  {
-    "question": "Quelle est l'unité légale de la pression ?",
-    "schema": "",
-    "options": [
-      "Le pascal (Pa)",
-      "Le newton (N)",
-      "Le bar",
-      "Le joule (J)"
-    ],
-    "reponse": "Le pascal (Pa)"
-  },
-  {
-    "question": "Dans un circuit en série comportant une lampe et une résistance, si la lampe grille, que fait la résistance ?",
-    "schema": "schema_pct_appareil.png",
-    "options": [
-      "Le courant ne passe plus dans le circuit",
-      "Elle brille plus fort",
-      "Elle devient une pile",
-      "Elle n'est plus affectée"
-    ],
-    "reponse": "Le courant ne passe plus dans le circuit"
-  },
-  {
-    "question": "Quel est le sens conventionnel du courant électrique à l'extérieur d'un générateur ?",
-    "schema": "schema_pct_appareil.png",
-    "options": [
-      "De la borne (+) vers la borne (-)",
-      "De la borne (-) vers la borne (+)",
-      "Toujours de gauche à droite",
-      "Toujours vers le bas"
-    ],
-    "reponse": "De la borne (+) vers la borne (-)"
-  },
-  {
-    "question": "Quel est l'appareil qui mesure l'énergie électrique consommée dans une maison ?",
-    "schema": "schema_pct_appareil.png",
-    "options": [
-      "Le compteur électrique",
-      "Le voltmètre",
-      "L'ampèremètre",
-      "L'alcootest"
-    ],
-    "reponse": "Le compteur électrique"
-  },
-  {
-    "question": "Quelle est l'unité pratique de l'énergie électrique sur une facture d'électricité ?",
-    "schema": "",
-    "options": [
-      "Le kilowattheure (kWh)",
-      "Le volt (V)",
-      "L'ampère (A)",
-      "L'ohm (Ω)"
-    ],
-    "reponse": "Le kilowattheure (kWh)"
-  },
-  {
-    "question": "Quelle est la formule de l'énergie électrique E consommée pendant une durée t ?",
-    "schema": "",
-    "options": [
-      "E = P × t",
-      "E = U × R",
-      "E = P / t",
-      "E = m × g"
-    ],
-    "reponse": "E = P × t"
-  },
-  {
-    "question": "Quel métal est un très bon conducteur électrique et très utilisé dans les câbles ?",
-    "schema": "",
-    "options": [
-      "Le cuivre",
-      "Le plastique",
-      "Le verre",
-      "Le bois sec"
-    ],
-    "reponse": "Le cuivre"
-  },
-  {
-    "question": "Quelle est la vitesse moyenne v d'un mobile parcourant une distance d pendant une durée t ?",
-    "schema": "",
-    "options": [
-      "v = d / t",
-      "v = d × t",
-      "v = t / d",
-      "v = d + t"
-    ],
+    "question": "Quelle est la formule de la vitesse moyenne v d'un mobile parcourant une distance d pendant une durée t ?",
+    "options": ["v = d × t", "v = d / t", "v = t / d", "v = d + t"],
     "reponse": "v = d / t"
   },
   {
-    "question": "Quelle est l'unité de la vitesse dans le système international ?",
-    "schema": "",
-    "options": [
-      "Le mètre par seconde (m/s)",
-      "Le kilomètre (km)",
-      "La seconde (s)",
-      "Le newton (N)"
-    ],
+    "question": "Quelle est l'unité légale de la vitesse dans le Système international ?",
+    "options": ["Le km/h", "Le mètre par seconde (m/s)", "Le mètre (m)", "La seconde (s)"],
     "reponse": "Le mètre par seconde (m/s)"
   },
   {
-    "question": "Comment convertit-on une vitesse en km/h vers m/s ?",
-    "schema": "",
-    "options": [
-      "On divise par 3,6",
-      "On multiplie par 3,6",
-      "On ajoute 3,6",
-      "On multiplie par 60"
-    ],
-    "reponse": "On divise par 3,6"
+    "question": "Quel est le sens de la poussée d'Archimède exercée par un fluide sur un corps immergé ?",
+    "options": ["Horizontal vers la droite", "Vertical vers le bas", "Vertical vers le haut", "Oblique"],
+    "reponse": "Vertical vers le haut"
   },
   {
-    "question": "Quel mouvement a un objet dont la vitesse augmente régulièrement au cours du temps ?",
-    "schema": "",
-    "options": [
-      "Un mouvement accéléré",
-      "Un mouvement uniforme",
-      "Un mouvement ralenti",
-      "Un état de repos"
-    ],
-    "reponse": "Un mouvement accéléré"
+    "question": "Quand un solide flotte à la surface d'un liquide en équilibre, comment est l'intensité de la poussée d'Archimède PA par rapport à son poids P ?",
+    "options": ["PA est égale à P", "PA est supérieure à P", "PA est nulle", "PA est la moitié de P"],
+    "reponse": "PA est égale à P"
   },
   {
-    "question": "Quel mouvement a un objet dont la vitesse reste constante ?",
-    "schema": "",
-    "options": [
-      "Un mouvement uniforme",
-      "Un mouvement accéléré",
-      "Un mouvement freiné",
-      "Un mouvement circulaire"
-    ],
-    "reponse": "Un mouvement uniforme"
+    "question": "Quelle est l'unité légale du travail mécanique dans le Système international ?",
+    "options": ["Le watt (W)", "Le joule (J)", "Le newton (N)", "L'ampère (A)"],
+    "reponse": "Le joule (J)"
   },
   {
-    "question": "Quelle est la valeur approchée de l'intensité de la pesanteur g sur Terre ?",
-    "schema": "schema_pct_appareil.png",
-    "options": [
-      "9,8 N/kg (ou environ 10 N/kg)",
-      "1,6 N/kg",
-      "100 N/kg",
-      "0,98 N/kg"
-    ],
-    "reponse": "9,8 N/kg (ou environ 10 N/kg)"
+    "question": "Quel est le symbole chimique de l'atome de fer ?",
+    "options": ["F", "Fe", "Fr", "Ir"],
+    "reponse": "Fe"
   },
   {
-    "question": "Quel est le nom du phénomène où un liquide se transforme en gaz à toute température ?",
-    "schema": "",
-    "options": [
-      "L'évaporation",
-      "La solidification",
-      "La fusion",
-      "La condensation"
-    ],
-    "reponse": "L'évaporation"
+    "question": "Quel est le symbole chimique de l'atome de cuivre ?",
+    "options": ["C", "Co", "Cu", "Cr"],
+    "reponse": "Cu"
   },
   {
-    "question": "Quel est le passage de l'état solide à l'état liquide ?",
-    "schema": "",
-    "options": [
-      "La fusion",
-      "La vaporisation",
-      "La liquéfaction",
-      "La solidification"
-    ],
-    "reponse": "La fusion"
+    "question": "Quel est le symbole chimique de l'atome d'aluminium ?",
+    "options": ["Al", "Am", "Au", "Ag"],
+    "reponse": "Al"
   },
   {
-    "question": "Quel gaz est majoritaire dans l'air (environ 78 %) ?",
-    "schema": "",
-    "options": [
-      "Le diazote",
-      "Le dioxygène",
-      "Le dioxyde de carbone",
-      "L'argon"
-    ],
-    "reponse": "Le diazote"
+    "question": "Quel est le symbole chimique de l'atome de zinc ?",
+    "options": ["Z", "Zi", "Zn", "Zr"],
+    "reponse": "Zn"
   },
   {
-    "question": "Quel gaz permet la combustion (il entretient la flamme) ?",
-    "schema": "",
-    "options": [
-      "Le dioxygène",
-      "Le diazote",
-      "Le dihydrogène",
-      "Le méthane"
-    ],
-    "reponse": "Le dioxygène"
+    "question": "Quelle est la formule chimique du dioxyde de carbone ?",
+    "options": ["CO", "CO₂", "C₂O", "O₂"],
+    "reponse": "CO₂"
   },
   {
-    "question": "Quel test permet d'identifier le dioxygène ?",
-    "schema": "",
-    "options": [
-      "Il ravive une bûchette incandescente",
-      "Il trouble l'eau de chaux",
-      "Il produit une petite détonation",
-      "Il éteint toute flamme"
-    ],
-    "reponse": "Il ravive une bûchette incandescente"
+    "question": "Quelle est la formule chimique du méthane ?",
+    "options": ["CH₄", "C₂H₆", "C₄H₁₀", "CO₂"],
+    "reponse": "CH₄"
   },
   {
-    "question": "Quel test permet d'identifier le dioxyde de carbone ?",
-    "schema": "",
-    "options": [
-      "Il trouble l'eau de chaux",
-      "Il ravive une flamme",
-      "Il brûle avec une flamme bleue",
-      "Il rend l'eau bleue"
-    ],
-    "reponse": "Il trouble l'eau de chaux"
+    "question": "Quelle est la formule chimique du butane ?",
+    "options": ["CH₄", "C₄H₁₀", "C₂H₄", "C₃H₈"],
+    "reponse": "C₄H₁₀"
   },
   {
-    "question": "Que signifie une solution aqueuse acide ?",
-    "schema": "",
-    "options": [
-      "Son pH est inférieur à 7",
-      "Son pH est supérieur à 7",
-      "Son pH est égal à 7",
-      "Elle ne contient pas d'eau"
-    ],
-    "reponse": "Son pH est inférieur à 7"
+    "question": "À quelle famille de composés organiques appartiennent le méthane et le butane ?",
+    "options": ["Les alcools", "Les alcanes", "Les acides", "Les sels"],
+    "reponse": "Les alcanes"
+  },
+  {
+    "question": "Quels sont les deux produits principaux de la combustion complète d'un alcane dans le dioxygène ?",
+    "options": ["Le carbone et le dihydrogène", "Le dioxyde de carbone et l'eau", "Le monoxyde de carbone et le diazote", "Le dioxygène et l'eau"],
+    "reponse": "Le dioxyde de carbone et l'eau"
+  },
+  {
+    "question": "Quel gaz est produit lorsqu'on fait réagir l'acide chlorhydrique avec du zinc ou du fer ?",
+    "options": ["Le dioxygène", "Le dihydrogène", "Le dioxyde de carbone", "Le diazote"],
+    "reponse": "Le dihydrogène"
+  },
+  {
+    "question": "Quel test permet d'identifier le gaz dihydrogène (H₂) ?",
+    "options": ["Il rallume une bûchette incandescente", "Il émet une légère détonation à l'approche d'une flamme", "Il trouble l'eau de chaux", "Il éteint toute flamme"],
+    "reponse": "Il émet une légère détonation à l'approche d'une flamme"
+  },
+  {
+    "question": "Quel réactif permet de mettre en évidence la présence du dioxyde de carbone (CO₂) ?",
+    "options": ["L'eau de chaux qu'il trouble", "Le sulfate de cuivre anhydre", "La flamme d'une allumette", "L'eau distillée"],
+    "reponse": "L'eau de chaux qu'il trouble"
+  },
+  {
+    "question": "Quel est le nom de la rouille qui se forme sur le fer humide en présence de dioxygène ?",
+    "options": ["L'alumine", "L'oxyde de fer (III)", "Le sulfate de cuivre", "Le carbonate de calcium"],
+    "reponse": "L'oxyde de fer (III)"
+  },
+  {
+    "question": "Quelle est la formule de l'ion chlorure ?",
+    "options": ["Cl⁺", "Cl⁻", "Cl₂", "Na⁺"],
+    "reponse": "Cl⁻"
+  },
+  {
+    "question": "Quelle est la formule de l'ion cuivre (II) ?",
+    "options": ["Cu⁺", "Cu²⁺", "Cu²⁻", "CuO"],
+    "reponse": "Cu²⁺"
+  },
+  {
+    "question": "Quelle est la formule de l'ion fer (II) ?",
+    "options": ["Fe⁺", "Fe²⁺", "Fe³⁺", "Fe²⁻"],
+    "reponse": "Fe²⁺"
+  },
+  {
+    "question": "Quelle est la formule de l'ion fer (III) ?",
+    "options": ["Fe²⁺", "Fe³⁺", "Fe³⁻", "FeO"],
+    "reponse": "Fe³⁺"
+  },
+  {
+    "question": "Une solution aqueuse est dite acide lorsque son pH est :",
+    "options": ["Égal à 7", "Inférieur à 7", "Supérieur à 7", "Toujours égal à 0"],
+    "reponse": "Inférieur à 7"
+  },
+  {
+    "question": "Une solution aqueuse est dite basique lorsque son pH est :",
+    "options": ["Inférieur à 7", "Égal à 7", "Supérieur à 7", "Négatif"],
+    "reponse": "Supérieur à 7"
   },
   {
     "question": "Quel est le pH d'une solution neutre à 25 °C ?",
-    "schema": "",
-    "options": [
-      "7",
-      "0",
-      "14",
-      "1"
-    ],
+    "options": ["0", "7", "14", "1"],
     "reponse": "7"
   },
   {
-    "question": "Que signifie une solution aqueuse basique ?",
-    "schema": "",
-    "options": [
-      "Son pH est supérieur à 7",
-      "Son pH est inférieur à 7",
-      "Son pH est égal à 0",
-      "Elle est toujours rouge"
-    ],
-    "reponse": "Son pH est supérieur à 7"
+    "question": "Comment varie le pH d'une solution acide lorsqu'on y ajoute de l'eau distillée (dilution) ?",
+    "options": ["Il augmente en se rapprochant de 7", "Il diminue en se rapprochant de 0", "Il reste toujours égal à 0", "Il dépasse 14"],
+    "reponse": "Il augmente en se rapprochant de 7"
   },
   {
-    "question": "Quel ion est responsable de l'acidité d'une solution aqueuse ?",
-    "schema": "",
-    "options": [
-      "L'ion hydrogène H⁺",
-      "L'ion hydroxyde HO⁻",
-      "L'ion sodium Na⁺",
-      "L'ion sulfate SO₄²⁻"
-    ],
-    "reponse": "L'ion hydrogène H⁺"
+    "question": "Quel est le nom de la couche protectrice qui se forme naturellement à la surface de l'aluminium à l'air ?",
+    "options": ["La rouille", "L'alumine", "Le vert-de-gris", "Le calcaire"],
+    "reponse": "L'alumine"
   },
   {
-    "question": "Quel ion est caractéristique d'une solution basique ?",
-    "schema": "",
-    "options": [
-      "L'ion hydroxyde HO⁻",
-      "L'ion hydrogène H⁺",
-      "L'ion chlorure Cl⁻",
-      "L'ion nitrate NO₃⁻"
-    ],
-    "reponse": "L'ion hydroxyde HO⁻"
+    "question": "Comment appelle-t-on un mouvement dont la trajectoire est une droite ?",
+    "options": ["Un mouvement circulaire", "Un mouvement rectiligne", "Un mouvement curviligne", "Un mouvement parabolique"],
+    "reponse": "Un mouvement rectiligne"
+  },
+  {
+    "question": "Comment appelle-t-on un mouvement dont la vitesse reste constante au cours du temps ?",
+    "options": ["Un mouvement accéléré", "Un mouvement uniforme", "Un mouvement ralenti", "Un mouvement circulaire"],
+    "reponse": "Un mouvement uniforme"
+  },
+  {
+    "question": "Quelle est la conversion de 36 km/h en m/s ?",
+    "options": ["3,6 m/s", "10 m/s", "36 m/s", "129,6 m/s"],
+    "reponse": "10 m/s"
+  },
+  {
+    "question": "Quelle est la conversion de 15 m/s en km/h ?",
+    "options": ["15 km/h", "54 km/h", "4,16 km/h", "90 km/h"],
+    "reponse": "54 km/h"
+  },
+  {
+    "question": "Quelle est la formule de la loi d'Ohm pour un conducteur ohmique de résistance R traversé par un courant d'intensité I sous une tension U ?",
+    "options": ["U = R × I", "U = R / I", "U = I / R", "U = R + I"],
+    "reponse": "U = R × I"
+  },
+  {
+    "question": "Quelle est l'unité pratique d'énergie électrique utilisée sur les factures d'électricité ?",
+    "options": ["Le kilowattheure (kWh)", "Le newton (N)", "L'ampère (A)", "L'ohm (Ω)"],
+    "reponse": "Le kilowattheure (kWh)"
+  },
+  {
+    "question": "Quel est le symbole chimique du carbone ?",
+    "options": ["Ca", "C", "Co", "Cr"],
+    "reponse": "C"
+  },
+  {
+    "question": "Parmi les matériaux suivants, lequel est un bon conducteur électrique ?",
+    "options": ["Le bois sec", "Le plastique", "Le cuivre", "Le verre"],
+    "reponse": "Le cuivre"
   }
 ]
