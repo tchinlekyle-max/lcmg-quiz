@@ -1,552 +1,252 @@
 [
   {
-    "question": "Quel organite contrôle les activités de la cellule ?",
-    "schema": "schema_svt_corps.png",
-    "options": [
-      "Le noyau",
-      "La membrane plasmique",
-      "Le cytoplasme",
-      "La vacuole"
-    ],
-    "reponse": "Le noyau"
+    "question": "Qu'est-ce qu'un microbe (ou micro-organisme) ?",
+    "options": ["Un animal visible à l'œil nu", "Un être vivant microscopique invisible à l'œil nu", "Un médicament contre la fièvre", "Un organe du système digestif"],
+    "reponse": "Un être vivant microscopique invisible à l'œil nu"
   },
   {
-    "question": "Quelle structure délimite la cellule et contrôle les échanges avec l'extérieur ?",
-    "schema": "schema_svt_corps.png",
-    "options": [
-      "La membrane plasmique",
-      "Le noyau",
-      "Le chromosome",
-      "Le ribosome"
-    ],
-    "reponse": "La membrane plasmique"
+    "question": "Parmi les éléments suivants, lequel est une bactérie ?",
+    "options": ["Le bacille de Koch", "Le moustique anophèle", "Le globule rouge", "La plaquette sanguine"],
+    "reponse": "Le bacille de Koch"
   },
   {
-    "question": "Comment appelle-t-on les éléments qui portent l'information génétique dans le noyau de la cellule ?",
-    "schema": "schema_svt_corps.png",
-    "options": [
-      "Les chromosomes",
-      "Les mitochondries",
-      "Les globules rouges",
-      "Les enzymes"
-    ],
-    "reponse": "Les chromosomes"
+    "question": "Comment se multiplient généralement les bactéries dans un milieu favorable ?",
+    "options": ["Par division cellulaire (scissiparité)", "En pondant des œufs", "Par photosynthèse uniquement", "En formant des graines"],
+    "reponse": "Par division cellulaire (scissiparité)"
   },
   {
-    "question": "Quel est le nom de la division cellulaire qui donne deux cellules filles identiques à la cellule mère ?",
-    "schema": "schema_svt_corps.png",
-    "options": [
-      "La mitose",
-      "La fécondation",
-      "La digestion",
-      "La transpiration"
-    ],
-    "reponse": "La mitose"
+    "question": "Quelle est la particularité principale d'un virus par rapport à une bactérie ?",
+    "options": ["Il a besoin d'une cellule hôte vivante pour se multiplier", "Il mesure plusieurs centimètres", "Il se soigne toujours avec un antibiotique", "Il possède un noyau visible à l'œil nu"],
+    "reponse": "Il a besoin d'une cellule hôte vivante pour se multiplier"
   },
   {
-    "question": "Comment appelle-t-on les cellules reproductrices (gamètes) ?",
-    "schema": "schema_svt_corps.png",
-    "options": [
-      "Le spermatozoïde et l'ovule",
-      "Le globule blanc et le globule rouge",
-      "La cellule nerveuse et la cellule musculaire",
-      "La cellule épidermique et le neurone"
-    ],
-    "reponse": "Le spermatozoïde et l'ovule"
+    "question": "Quel médicament agit spécifiquement contre les infections bactériennes ?",
+    "options": ["L'antibiotique", "Le vaccin", "L'antiseptique sur les plaies virales uniquement", "L'insuline"],
+    "reponse": "L'antibiotique"
   },
   {
-    "question": "Où se produit généralement la fécondation chez l'espèce humaine ?",
-    "schema": "schema_svt_corps.png",
-    "options": [
-      "Dans la trompe de Fallope (pavillon / tiers externe de la trompe)",
-      "Dans l'ovaire",
-      "Dans l'utérus",
-      "Dans le vagin"
-    ],
-    "reponse": "Dans la trompe de Fallope (pavillon / tiers externe de la trompe)"
-  },
-  {
-    "question": "Où se développe l'embryon puis le fœtus pendant la grossesse ?",
-    "schema": "schema_svt_corps.png",
-    "options": [
-      "Dans l'utérus",
-      "Dans l'ovaire",
-      "Dans la trompe",
-      "Dans l'estomac"
-    ],
-    "reponse": "Dans l'utérus"
-  },
-  {
-    "question": "Quel organe produit les ovules chez la femme ?",
-    "schema": "schema_svt_corps.png",
-    "options": [
-      "L'ovaire",
-      "L'utérus",
-      "La trompe",
-      "Le col de l'utérus"
-    ],
-    "reponse": "L'ovaire"
-  },
-  {
-    "question": "Quel organe produit les spermatozoïdes chez l'homme ?",
-    "schema": "schema_svt_corps.png",
-    "options": [
-      "Le testicule",
-      "La prostate",
-      "La vésicule séminale",
-      "L'urètre"
-    ],
-    "reponse": "Le testicule"
-  },
-  {
-    "question": "Quel est le nom de la cellule issue de l'union d'un spermatozoïde et d'un ovule ?",
-    "schema": "schema_svt_corps.png",
-    "options": [
-      "La cellule-œuf (ou zygote)",
-      "L'embryon",
-      "Le fœtus",
-      "La blastula"
-    ],
-    "reponse": "La cellule-œuf (ou zygote)"
-  },
-  {
-    "question": "Quel organe assure les échanges nutritifs et respiratoires entre la mère et le fœtus ?",
-    "schema": "schema_svt_corps.png",
-    "options": [
-      "Le placenta",
-      "Le cœur",
-      "Le foie",
-      "Le poumon"
-    ],
-    "reponse": "Le placenta"
-  },
-  {
-    "question": "Quel est le nom du système qui transporte le sang dans tout l'organisme ?",
-    "schema": "schema_svt_coeur.png",
-    "options": [
-      "L'appareil circulatoire (cardiovasculaire)",
-      "L'appareil digestif",
-      "L'appareil respiratoire",
-      "L'appareil excréteur"
-    ],
-    "reponse": "L'appareil circulatoire (cardiovasculaire)"
-  },
-  {
-    "question": "Quel organe agit comme une pompe pour faire circuler le sang ?",
-    "schema": "schema_svt_coeur.png",
-    "options": [
-      "Le cœur",
-      "Le rein",
-      "L'estomac",
-      "La rate"
-    ],
-    "reponse": "Le cœur"
-  },
-  {
-    "question": "Quels vaisseaux sanguins transportent le sang du cœur vers les organes ?",
-    "schema": "schema_svt_coeur.png",
-    "options": [
-      "Les artères",
-      "Les veines",
-      "Les vaisseaux lymphatiques",
-      "Les bronches"
-    ],
-    "reponse": "Les artères"
-  },
-  {
-    "question": "Quels vaisseaux sanguins ramènent le sang des organes vers le cœur ?",
-    "schema": "schema_svt_coeur.png",
-    "options": [
-      "Les veines",
-      "Les artères",
-      "Les capillaires lymphatiques",
-      "Les uretères"
-    ],
-    "reponse": "Les veines"
-  },
-  {
-    "question": "Quel composant du sang transporte le dioxygène ?",
-    "schema": "schema_svt_coeur.png",
-    "options": [
-      "Les hématies (globules rouges)",
-      "Les leucocytes (globules blancs)",
-      "Les plaquettes sanguines",
-      "Le plasma seul"
-    ],
-    "reponse": "Les hématies (globules rouges)"
-  },
-  {
-    "question": "Quel est le rôle principal des globules blancs (leucocytes) ?",
-    "schema": "schema_svt_coeur.png",
-    "options": [
-      "Défendre l'organisme contre les microbes",
-      "Transporter le dioxygène",
-      "Permettre la coagulation du sang",
-      "Digérer les aliments"
-    ],
-    "reponse": "Défendre l'organisme contre les microbes"
-  },
-  {
-    "question": "Quel est le rôle des plaquettes sanguines ?",
-    "schema": "schema_svt_coeur.png",
-    "options": [
-      "Participer à la coagulation et arrêter les saignements",
-      "Transporter le dioxygène",
-      "Fabriquer des hormones",
-      "Filtrer l'urine"
-    ],
-    "reponse": "Participer à la coagulation et arrêter les saignements"
-  },
-  {
-    "question": "Dans quel organe se font les échanges gazeux (entrée de O₂ et sortie de CO₂) chez l'Homme ?",
-    "schema": "schema_svt_corps.png",
-    "options": [
-      "Les poumons (alvéoles pulmonaires)",
-      "Le cœur",
-      "Le foie",
-      "L'intestin grêle"
-    ],
-    "reponse": "Les poumons (alvéoles pulmonaires)"
-  },
-  {
-    "question": "Quel gaz l'organisme rejette-t-il principalement lors de l'expiration ?",
-    "schema": "",
-    "options": [
-      "Le dioxyde de carbone (CO₂)",
-      "Le dioxygène (O₂)",
-      "L'ozone",
-      "Le méthane"
-    ],
-    "reponse": "Le dioxyde de carbone (CO₂)"
-  },
-  {
-    "question": "Quel est le rôle de l'appareil digestif ?",
-    "schema": "",
-    "options": [
-      "Transformer les aliments en nutriments assimilables",
-      "Filtrer le sang pour produire l'urine",
-      "Faire circuler la lymphe",
-      "Coordonner les mouvements"
-    ],
-    "reponse": "Transformer les aliments en nutriments assimilables"
-  },
-  {
-    "question": "Où s'effectue principalement l'absorption des nutriments vers le sang ?",
-    "schema": "schema_svt_coeur.png",
-    "options": [
-      "Dans l'intestin grêle",
-      "Dans l'œsophage",
-      "Dans la bouche",
-      "Dans la vessie"
-    ],
-    "reponse": "Dans l'intestin grêle"
-  },
-  {
-    "question": "Quels organes filtrent le sang pour éliminer les déchets azotés sous forme d'urine ?",
-    "schema": "schema_svt_coeur.png",
-    "options": [
-      "Les reins",
-      "Les poumons",
-      "Les ovaires",
-      "Les muscles"
-    ],
-    "reponse": "Les reins"
-  },
-  {
-    "question": "Quel organe stocke temporairement l'urine avant son évacuation ?",
-    "schema": "schema_svt_corps.png",
-    "options": [
-      "La vessie",
-      "Le rein",
-      "Le foie",
-      "L'estomac"
-    ],
-    "reponse": "La vessie"
-  },
-  {
-    "question": "Quel est le nom de la cellule nerveuse ?",
-    "schema": "schema_svt_corps.png",
-    "options": [
-      "Le neurone",
-      "L'hématie",
-      "La fibre musculaire",
-      "L'ostéocyte"
-    ],
-    "reponse": "Le neurone"
-  },
-  {
-    "question": "Quels sont les deux organes principaux du système nerveux central ?",
-    "schema": "schema_svt_nerveux.png",
-    "options": [
-      "L'encéphale (cerveau) et la moelle épinière",
-      "Le cœur et les poumons",
-      "Les nerfs et les muscles",
-      "Le rein et la vessie"
-    ],
-    "reponse": "L'encéphale (cerveau) et la moelle épinière"
-  },
-  {
-    "question": "Quel organe est le centre de commande de la motricité volontaire ?",
-    "schema": "schema_svt_corps.png",
-    "options": [
-      "Le cerveau",
-      "L'estomac",
-      "La rate",
-      "Le pancréas"
-    ],
-    "reponse": "Le cerveau"
-  },
-  {
-    "question": "Qu'est-ce qu'un microbe (micro-organisme) ?",
-    "schema": "",
-    "options": [
-      "Un être vivant microscopique (bactérie, virus, champignon, protozoaire)",
-      "Un os du squelette",
-      "Un vaisseau sanguin",
-      "Un nutriment"
-    ],
-    "reponse": "Un être vivant microscopique (bactérie, virus, champignon, protozoaire)"
-  },
-  {
-    "question": "Quel agent est responsable du paludisme (malaria) ?",
-    "schema": "",
-    "options": [
-      "Un protozoaire (Plasmodium) transmis par l'anophèle femelle",
-      "Un ver intestinal",
-      "Une carence en vitamine C",
-      "Un choc thermique"
-    ],
-    "reponse": "Un protozoaire (Plasmodium) transmis par l'anophèle femelle"
-  },
-  {
-    "question": "Quel moustique transmet le parasite du paludisme ?",
-    "schema": "",
-    "options": [
-      "L'anophèle femelle",
-      "Le moustique mâle",
-      "La mouche tsé-tsé",
-      "La tique"
-    ],
-    "reponse": "L'anophèle femelle"
-  },
-  {
-    "question": "Comment appelle-t-on une substance qui détruit ou freine la croissance des bactéries ?",
-    "schema": "schema_svt_corps.png",
-    "options": [
-      "Un antibiotique",
-      "Un vaccin",
-      "Un antalgique",
-      "Un sérum"
-    ],
-    "reponse": "Un antibiotique"
-  },
-  {
-    "question": "Les antibiotiques sont-ils efficaces contre les virus (comme celui du VIH ou de la grippe) ?",
-    "schema": "",
-    "options": [
-      "Non, ils n'agissent pas sur les virus",
-      "Oui, toujours",
-      "Oui, uniquement la nuit",
-      "Oui, à forte dose"
-    ],
+    "question": "Les antibiotiques sont-ils efficaces contre les virus (comme celui de la grippe ou du VIH) ?",
+    "options": ["Non, ils n'agissent pas sur les virus", "Oui, ils détruisent tous les virus", "Oui, à double dose", "Seulement chez l'enfant"],
     "reponse": "Non, ils n'agissent pas sur les virus"
   },
   {
-    "question": "Quel est le but principal d'un vaccin ?",
-    "schema": "",
-    "options": [
-      "Préparer et stimuler les défenses immunitaires contre un agent pathogène",
-      "Soigner une fracture osseuse",
-      "Remplacer les globules rouges",
-      "Faire baisser la tension artérielle"
-    ],
-    "reponse": "Préparer et stimuler les défenses immunitaires contre un agent pathogène"
+    "question": "Quelle est la première barrière naturelle de défense de l'organisme contre les microbes ?",
+    "options": ["La peau et les muqueuses", "Les anticorps circulants", "La moelle osseuse", "Le foie"],
+    "reponse": "La peau et les muqueuses"
+  },
+  {
+    "question": "Quel liquide corporel contient des enzymes (comme le lysozyme) capables de détruire certains microbes ?",
+    "options": ["Les larmes et la salive", "La bile", "L'urine uniquement", "Le liquide céphalo-rachidien"],
+    "reponse": "Les larmes et la salive"
+  },
+  {
+    "question": "Comment appelle-t-on la réaction rapide et locale de l'organisme après une petite blessure (rougeur, chaleur, gonflement, douleur) ?",
+    "options": ["La réaction inflammatoire", "La digestion", "La respiration cellulaire", "La fécondation"],
+    "reponse": "La réaction inflammatoire"
+  },
+  {
+    "question": "Quelle cellule du système immunitaire engloutit et digère les microbes lors de la phagocytose ?",
+    "options": ["Le phagocyte (globule blanc phagocytaire)", "Le globule rouge (hématie)", "La cellule musculaire", "Le neurone"],
+    "reponse": "Le phagocyte (globule blanc phagocytaire)"
+  },
+  {
+    "question": "La phagocytose est une défense immunitaire :",
+    "options": ["Innée et non spécifique", "Adaptative uniquement", "Artificielle due aux médicaments", "Limitée aux plantes"],
+    "reponse": "Innée et non spécifique"
+  },
+  {
+    "question": "Qu'est-ce qu'un antigène ?",
+    "options": ["Une substance étrangère capable de déclencher une réponse immunitaire", "Un globule rouge sans noyau", "Un vaisseau sanguin", "Une vitamine"],
+    "reponse": "Une substance étrangère capable de déclencher une réponse immunitaire"
+  },
+  {
+    "question": "Qu'est-ce qu'un anticorps ?",
+    "options": ["Une protéine produite par l'organisme pour neutraliser un antigène précis", "Un microbe pathogène", "Un os du crâne", "Un nerf sensitif"],
+    "reponse": "Une protéine produite par l'organisme pour neutraliser un antigène précis"
+  },
+  {
+    "question": "Quelles cellules produisent les anticorps ?",
+    "options": ["Les lymphocytes B (devenus plasmocytes)", "Les globules rouges", "Les plaquettes", "Les cellules épidermiques"],
+    "reponse": "Les lymphocytes B (devenus plasmocytes)"
+  },
+  {
+    "question": "Quel est le rôle principal de la vaccination ?",
+    "options": ["Prévenir une maladie en créant une mémoire immunitaire", "Soigner une fracture osseuse", "Remplacer la respiration", "Nettoyer l'eau potable"],
+    "reponse": "Prévenir une maladie en créant une mémoire immunitaire"
+  },
+  {
+    "question": "Que contient généralement un vaccin ?",
+    "options": ["Des microbes atténués ou tués, ou des antigènes inoffensifs", "Des globules rouges d'un donneur", "De l'eau oxygénée pure", "Des hormones de croissance"],
+    "reponse": "Des microbes atténués ou tués, ou des antigènes inoffensifs"
+  },
+  {
+    "question": "La vaccination est une méthode :",
+    "options": ["Préventive", "Curative uniquement", "Chirurgicale", "Digestive"],
+    "reponse": "Préventive"
   },
   {
     "question": "Que signifie le sigle VIH ?",
-    "schema": "",
-    "options": [
-      "Virus de l'Immunodéficience Humaine",
-      "Vaccin International contre l'Hépatite",
-      "Virus Interne Hépatique",
-      "Variation Immunitaire Humaine"
-    ],
+    "options": ["Virus de l'Immunodéficience Humaine", "Vaccin Intégral contre l'Hépatite", "Voie d'Injection Hospitalière", "Virus Intestinal Humain"],
     "reponse": "Virus de l'Immunodéficience Humaine"
   },
   {
-    "question": "Que signifie le sigle SIDA ?",
-    "schema": "",
-    "options": [
-      "Syndrome d'ImmunoDéficience Acquise",
-      "Système Immunitaire Défensif Actif",
-      "Symptôme Infectieux Digestif Aigu",
-      "Surveillance Immunitaire Des Affections"
-    ],
-    "reponse": "Syndrome d'ImmunoDéficience Acquise"
+    "question": "Quelles cellules du système immunitaire le VIH attaque-t-il principalement ?",
+    "options": ["Les lymphocytes T4", "Les globules rouges", "Les cellules du cartilage", "Les cheveux"],
+    "reponse": "Les lymphocytes T4"
   },
   {
-    "question": "Quel est le rôle des plantes vertes chlorophylliennes à la lumière ?",
-    "schema": "",
-    "options": [
-      "Réaliser la photosynthèse en produisant de la matière organique et du dioxygène",
-      "Consommer uniquement du dioxygène sans lumière",
-      "Produire de l'urine",
-      "Transporter le sang"
-    ],
-    "reponse": "Réaliser la photosynthèse en produisant de la matière organique et du dioxygène"
+    "question": "Parmi les modes de transmission suivants, lequel permet la transmission du VIH ?",
+    "options": ["Les rapports sexuels non protégés avec une personne infectée", "Une poignée de main", "Partager un repas ou une assiette", "Une piqûre de moustique"],
+    "reponse": "Les rapports sexuels non protégés avec une personne infectée"
   },
   {
-    "question": "Quel pigment permet aux plantes vertes d'absorber l'énergie lumineuse ?",
-    "schema": "",
-    "options": [
-      "La chlorophylle",
-      "L'hémoglobine",
-      "La mélanine",
-      "La kératine"
-    ],
-    "reponse": "La chlorophylle"
+    "question": "Quel moyen efficace permet de réduire fortement le risque de transmission sexuelle du VIH et des IST ?",
+    "options": ["L'utilisation correcte et systématique du préservatif", "Boire du lait chaud", "Prendre un aspirine avant le rapport", "Se laver les mains après"],
+    "reponse": "L'utilisation correcte et systématique du préservatif"
   },
   {
-    "question": "Dans une chaîne alimentaire, quel est le rôle des producteurs (végétaux chlorophylliens) ?",
-    "schema": "",
-    "options": [
-      "Produire de la matière organique à partir de matière minérale et de lumière",
-      "Décomposer uniquement les cadavres",
-      "Chasser d'autres animaux",
-      "Filtrer l'air"
-    ],
-    "reponse": "Produire de la matière organique à partir de matière minérale et de lumière"
+    "question": "Comment appelle-t-on les maladies qui profitent de l'affaiblissement des défenses immunitaires causé par le VIH ?",
+    "options": ["Les maladies opportunistes", "Les maladies génétiques héréditaires", "Les carences en vitamine C", "Les fractures"],
+    "reponse": "Les maladies opportunistes"
   },
   {
-    "question": "Comment appelle-t-on un animal qui se nourrit uniquement de végétaux ?",
-    "schema": "",
-    "options": [
-      "Un herbivore (consommateur primaire)",
-      "Un carnivore",
-      "Un décomposeur",
-      "Un prédateur"
-    ],
-    "reponse": "Un herbivore (consommateur primaire)"
+    "question": "Quel est l'organe central du système nerveux protégé par la boîte crânienne ?",
+    "options": ["Le cerveau (encéphale)", "Le cœur", "L'estomac", "Le rein"],
+    "reponse": "Le cerveau (encéphale)"
   },
   {
-    "question": "Quel est le rôle des décomposeurs (champignons, bactéries du sol, vers de terre) ?",
-    "schema": "schema_svt_corps.png",
-    "options": [
-      "Recycler la matière organique morte en matière minérale",
-      "Faire la photosynthèse",
-      "Fabriquer des anticorps",
-      "Produire du sang"
-    ],
-    "reponse": "Recycler la matière organique morte en matière minérale"
+    "question": "Quel organe du système nerveux est logé à l'intérieur de la colonne vertébrale ?",
+    "options": ["La moelle épinière", "La rate", "La vésicule biliaire", "Le pancréas"],
+    "reponse": "La moelle épinière"
   },
   {
-    "question": "Qu'est-ce qu'un écosystème ?",
-    "schema": "schema_svt_corps.png",
-    "options": [
-      "L'ensemble formé par un milieu (biotope) et les êtres vivants qui l'occupent (biocénose)",
-      "Uniquement une forêt",
-      "Un type de roche",
-      "Un organe du corps"
-    ],
-    "reponse": "L'ensemble formé par un milieu (biotope) et les êtres vivants qui l'occupent (biocénose)"
+    "question": "Comment s'appelle la cellule nerveuse spécialisée dans la transmission des messages nerveux ?",
+    "options": ["Le neurone", "L'hématie", "La fibre musculaire", "L'ostéocyte"],
+    "reponse": "Le neurone"
   },
   {
-    "question": "Comment appelle-t-on le milieu de vie physico-chimique d'un écosystème (sol, eau, air, température, lumière) ?",
-    "schema": "schema_svt_corps.png",
-    "options": [
-      "Le biotope",
-      "La biocénose",
-      "La chaîne trophique",
-      "L'espèce"
-    ],
-    "reponse": "Le biotope"
+    "question": "Quel est le rôle d'un organe sensoriel (comme l'œil, l'oreille ou la peau) ?",
+    "options": ["Capteur d'une stimulation et point de départ d'un message nerveux sensitif", "Pomper le sang dans tout le corps", "Produire de la bile", "Fabriquer des anticorps"],
+    "reponse": "Capteur d'une stimulation et point de départ d'un message nerveux sensitif"
   },
   {
-    "question": "Comment appelle-t-on l'ensemble des êtres vivants d'un écosystème ?",
-    "schema": "schema_svt_corps.png",
-    "options": [
-      "La biocénose",
-      "Le biotope",
-      "L'atmosphère",
-      "Le relief"
-    ],
-    "reponse": "La biocénose"
+    "question": "Quel est le rôle d'un muscle lors d'un mouvement ?",
+    "options": ["C'est un organe effecteur qui se contracte pour produire le mouvement", "C'est le centre de la mémoire", "Il filtre le sang", "Il produit l'insuline"],
+    "reponse": "C'est un organe effecteur qui se contracte pour produire le mouvement"
   },
   {
-    "question": "Quelle est la conséquence principale de la déforestation abusive ?",
-    "schema": "",
-    "options": [
-      "Perte de biodiversité, érosion des sols et perturbation du climat",
-      "Augmentation automatique des réserves d'eau souterraine",
-      "Disparition des gaz à effet de serre",
-      "Fertilité infinie du sol"
-    ],
-    "reponse": "Perte de biodiversité, érosion des sols et perturbation du climat"
+    "question": "Qu'est-ce qu'un mouvement réflexe (ou réflexe) ?",
+    "options": ["Une réponse rapide, involontaire et automatique à une stimulation", "Une action réfléchie et lente", "Un mouvement uniquement pendant le sommeil", "Une contraction du cœur due à l'alcool"],
+    "reponse": "Une réponse rapide, involontaire et automatique à une stimulation"
   },
   {
-    "question": "Quel est l'organe de reproduction mâle d'une fleur ?",
-    "schema": "schema_svt_corps.png",
-    "options": [
-      "L'étamine",
-      "Le pistil",
-      "Le sépale",
-      "La racine"
-    ],
-    "reponse": "L'étamine"
+    "question": "Parmi les substances suivantes, laquelle perturbe gravement le fonctionnement du système nerveux ?",
+    "options": ["L'alcool et les drogues", "L'eau potable", "Les fruits frais", "Le sel de cuisine à dose normale"],
+    "reponse": "L'alcool et les drogues"
   },
   {
-    "question": "Quel est l'organe de reproduction femelle d'une fleur ?",
-    "schema": "schema_svt_corps.png",
-    "options": [
-      "Le pistil",
-      "L'étamine",
-      "Le pollen",
-      "La tige"
-    ],
-    "reponse": "Le pistil"
+    "question": "Quels sont les organes reproducteurs mâles qui produisent les spermatozoïdes ?",
+    "options": ["Les testicules", "Les ovaires", "L'utérus", "Les reins"],
+    "reponse": "Les testicules"
   },
   {
-    "question": "Comment appelle-t-on le transfert du grain de pollen vers le pistil d'une fleur ?",
-    "schema": "",
-    "options": [
-      "La pollinisation",
-      "La germination",
-      "La photosynthèse",
-      "La transpiration"
-    ],
-    "reponse": "La pollinisation"
+    "question": "Quels sont les organes reproducteurs femelles qui produisent les ovules ?",
+    "options": ["Les ovaires", "Les testicules", "La prostate", "La trachée"],
+    "reponse": "Les ovaires"
   },
   {
-    "question": "Quelle est la principale conséquence d'une mauvaise hygiène des mains et de l'eau non potable ?",
-    "schema": "",
-    "options": [
-      "Transmission de maladies digestives comme le choléra ou la typhoïde",
-      "Amélioration de la vision",
-      "Croissance plus rapide des os",
-      "Renforcement des dents"
-    ],
-    "reponse": "Transmission de maladies digestives comme le choléra ou la typhoïde"
+    "question": "Comment s'appelle la cellule reproductrice mâle ?",
+    "options": ["Le spermatozoïde", "L'ovule", "Le zygote", "Le globule blanc"],
+    "reponse": "Le spermatozoïde"
   },
   {
-    "question": "Pourquoi est-il important de boire une eau potable ou traitée ?",
-    "schema": "",
-    "options": [
-      "Pour éviter les microbes et substances nocives responsables de maladies",
-      "Pour augmenter la température du corps",
-      "Pour remplacer le sommeil",
-      "Pour éliminer les vitamines"
-    ],
-    "reponse": "Pour éviter les microbes et substances nocives responsables de maladies"
+    "question": "Comment s'appelle la cellule reproductrice femelle ?",
+    "options": ["L'ovule", "Le spermatozoïde", "La bactérie", "Le lymphocyte"],
+    "reponse": "L'ovule"
   },
   {
-    "question": "Quel aliment est particulièrement riche en protéines nécessaires à la croissance et à la réparation des tissus ?",
-    "schema": "",
-    "options": [
-      "Le poisson, la viande, les œufs ou les légumineuses (haricots, soja)",
-      "L'eau pure",
-      "Le sucre blanc seul",
-      "L'huile pure"
-    ],
-    "reponse": "Le poisson, la viande, les œufs ou les légumineuses (haricots, soja)"
+    "question": "Qu'est-ce que la fécondation chez l'être humain ?",
+    "options": ["La rencontre et la fusion d'un spermatozoïde et d'un ovule", "La sortie du bébé à la naissance", "La formation des règles", "La digestion des aliments"],
+    "reponse": "La rencontre et la fusion d'un spermatozoïde et d'un ovule"
+  },
+  {
+    "question": "Où a lieu habituellement la fécondation chez la femme ?",
+    "options": ["Dans une trompe de Fallope (pavillon / trompe utérine)", "Dans l'estomac", "Dans la vessie", "Dans le cœur"],
+    "reponse": "Dans une trompe de Fallope (pavillon / trompe utérine)"
+  },
+  {
+    "question": "Comment appelle-t-on la cellule issue de la fécondation ?",
+    "options": ["La cellule-œuf (ou zygote)", "Le gamète", "L'anticorps", "L'hormone"],
+    "reponse": "La cellule-œuf (ou zygote)"
+  },
+  {
+    "question": "Dans quel organe se développe l'embryon puis le fœtus pendant la grossesse ?",
+    "options": ["L'utérus", "L'ovaire", "L'œsophage", "Le poumon"],
+    "reponse": "L'utérus"
+  },
+  {
+    "question": "Quel organe permet les échanges (nutriments, dioxygène, déchets) entre le sang de la mère et celui du fœtus ?",
+    "options": ["Le placenta", "La rate", "La thyroïde", "Le larynx"],
+    "reponse": "Le placenta"
+  },
+  {
+    "question": "Qu'est-ce que les règles (menstruations) chez une femme non enceinte ?",
+    "options": ["L'élimination périodique d'une partie de la muqueuse utérine accompagnée de sang", "La fécondation d'un ovule", "La sécrétion de salive", "Une infection bactérienne"],
+    "reponse": "L'élimination périodique d'une partie de la muqueuse utérine accompagnée de sang"
+  },
+  {
+    "question": "À quoi sert la contraception ?",
+    "options": ["À éviter temporairement une grossesse non désirée", "À guérir le paludisme", "À augmenter la taille des os", "À remplacer la vaccination"],
+    "reponse": "À éviter temporairement une grossesse non désirée"
+  },
+  {
+    "question": "Quel geste d'hygiène quotidien aide à prévenir les maladies digestives comme le choléra ou les diarrhées ?",
+    "options": ["Se laver les mains à l'eau et au savon avant de manger et après les toilettes", "Boire l'eau d'une flaque non traitée", "Laisser les aliments découverts aux mouches", "Ne jamais laver les fruits"],
+    "reponse": "Se laver les mains à l'eau et au savon avant de manger et après les toilettes"
+  },
+  {
+    "question": "Quel insecte transmet le parasite responsable du paludisme ?",
+    "options": ["La femelle moustique anophèle", "Le papillon", "La fourmi rouge", "L'abeille"],
+    "reponse": "La femelle moustique anophèle"
+  },
+  {
+    "question": "Quel moyen simple et efficace protège contre les piqûres de moustiques pendant le sommeil ?",
+    "options": ["Dormir sous une moustiquaire imprégnée d'insecticide", "Laisser les fenêtres ouvertes sans protection", "Verser de l'eau stagnante autour de la maison", "Éteindre la lumière en permanence"],
+    "reponse": "Dormir sous une moustiquaire imprégnée d'insecticide"
+  },
+  {
+    "question": "Pourquoi faut-il éviter de laisser des eaux stagnantes autour des habitations ?",
+    "options": ["Elles servent de gîtes larvaires aux moustiques", "Elles font pousser des pommes de terre", "Elles purifient l'air", "Elles empêchent la pluie"],
+    "reponse": "Elles servent de gîtes larvaires aux moustiques"
+  },
+  {
+    "question": "Quel est le rôle des globules rouges (hématies) dans le sang ?",
+    "options": ["Transporter le dioxygène vers les organes et le dioxyde de carbone vers les poumons", "Produire des anticorps", "Faire coaguler le sang uniquement", "Transmettre l'influx nerveux"],
+    "reponse": "Transporter le dioxygène vers les organes et le dioxyde de carbone vers les poumons"
+  },
+  {
+    "question": "Quel est le rôle des plaquettes sanguines ?",
+    "options": ["Participer à la coagulation du sang pour arrêter les saignements", "Transporter l'oxygène", "Fabriquer des hormones sexuelles", "Digérer les graisses"],
+    "reponse": "Participer à la coagulation du sang pour arrêter les saignements"
+  },
+  {
+    "question": "À la puberté, qu'est-ce qui déclenche l'apparition des caractères sexuels secondaires ?",
+    "options": ["Les hormones sexuelles produites par les testicules et les ovaires", "La consommation de sucre", "Le changement de saison", "La croissance des ongles"],
+    "reponse": "Les hormones sexuelles produites par les testicules et les ovaires"
+  },
+  {
+    "question": "Quel est le rôle de la moelle épinière lors d'un réflexe ?",
+    "options": ["C'est un centre nerveux qui transforme un message sensitif en message moteur", "C'est un muscle", "Elle fabrique les spermatozoïdes", "Elle filtre l'air inspiré"],
+    "reponse": "C'est un centre nerveux qui transforme un message sensitif en message moteur"
+  },
+  {
+    "question": "Quel est l'intérêt du dépistage volontaire du VIH ?",
+    "options": ["Connaître son statut sérologique pour se protéger et accéder à une prise en charge médicale adaptée", "Remplacer la vaccination contre la rougeole", "Éviter de se laver les mains", "Guérir immédiatement sans suivi"],
+    "reponse": "Connaître son statut sérologique pour se protéger et accéder à une prise en charge médicale adaptée"
+  },
+  {
+    "question": "Parmi les propositions suivantes, laquelle est une bonne habitude pour préserver sa santé ?",
+    "options": ["Avoir une alimentation équilibrée, une bonne hygiène et respecter les vaccinations", "Consommer de l'alcool et du tabac", "Ignorer les symptômes persistants", "Prendre des médicaments sans avis médical"],
+    "reponse": "Avoir une alimentation équilibrée, une bonne hygiène et respecter les vaccinations"
   }
 ]
