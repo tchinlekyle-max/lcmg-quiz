@@ -1,552 +1,252 @@
 [
   {
-    "question": "Calcule : (-7) + (+12)",
-    "schema": "",
-    "options": [
-      "5",
-      "-5",
-      "19",
-      "-19"
-    ],
-    "reponse": "5"
+    "question": "Quelle est la forme développée de (x + 3)² ?",
+    "options": ["x² + 9", "x² + 6x + 9", "x² + 3x + 9", "2x + 6"],
+    "reponse": "x² + 6x + 9"
   },
   {
-    "question": "Calcule : (-9) - (-4)",
-    "schema": "",
-    "options": [
-      "-5",
-      "-13",
-      "5",
-      "13"
-    ],
-    "reponse": "-5"
+    "question": "Quelle est la forme développée de (x - 4)² ?",
+    "options": ["x² - 16", "x² - 4x + 16", "x² - 8x + 16", "x² - 8x - 16"],
+    "reponse": "x² - 8x + 16"
   },
   {
-    "question": "Calcule : (-6) × (-5)",
-    "schema": "",
-    "options": [
-      "30",
-      "-30",
-      "-11",
-      "11"
-    ],
-    "reponse": "30"
+    "question": "Quelle est la forme développée de (x - 5)(x + 5) ?",
+    "options": ["x² - 10", "x² - 25", "x² + 25", "x² - 10x + 25"],
+    "reponse": "x² - 25"
   },
   {
-    "question": "Calcule : (-24) ÷ (+6)",
-    "schema": "",
-    "options": [
-      "-4",
-      "4",
-      "-18",
-      "18"
-    ],
-    "reponse": "-4"
+    "question": "Quelle est la factorisation de x² - 9 ?",
+    "options": ["(x - 3)²", "(x - 9)(x + 9)", "(x - 3)(x + 3)", "x(x - 9)"],
+    "reponse": "(x - 3)(x + 3)"
   },
   {
-    "question": "Quelle est la valeur de (-3)² ?",
-    "schema": "",
-    "options": [
-      "9",
-      "-9",
-      "6",
-      "-6"
-    ],
-    "reponse": "9"
+    "question": "Réduire l'expression 3x + 5x - 2x.",
+    "options": ["6x", "10x", "6x²", "8x - 2"],
+    "reponse": "6x"
   },
   {
-    "question": "Quelle est la valeur de -3² ?",
-    "schema": "",
-    "options": [
-      "-9",
-      "9",
-      "-6",
-      "6"
-    ],
-    "reponse": "-9"
+    "question": "Quelle est la solution de l'équation x + 7 = 12 ?",
+    "options": ["x = 19", "x = 5", "x = -5", "x = 7/12"],
+    "reponse": "x = 5"
   },
   {
-    "question": "Développe et réduis : 3(2x + 5)",
-    "schema": "",
-    "options": [
-      "6x + 15",
-      "6x + 5",
-      "5x + 15",
-      "6x - 15"
-    ],
-    "reponse": "6x + 15"
+    "question": "Quelle est la solution de l'équation 4x = 20 ?",
+    "options": ["x = 16", "x = 24", "x = 5", "x = 0,2"],
+    "reponse": "x = 5"
   },
   {
-    "question": "Factorise : 4x + 12",
-    "schema": "",
-    "options": [
-      "4(x + 3)",
-      "4(x + 12)",
-      "x(4 + 12)",
-      "2(2x + 3)"
-    ],
-    "reponse": "4(x + 3)"
-  },
-  {
-    "question": "Résous l'équation : x + 9 = 15",
-    "schema": "",
-    "options": [
-      "x = 6",
-      "x = 24",
-      "x = -6",
-      "x = 15/9"
-    ],
-    "reponse": "x = 6"
-  },
-  {
-    "question": "Résous l'équation : 3x = 21",
-    "schema": "",
-    "options": [
-      "x = 7",
-      "x = 18",
-      "x = 63",
-      "x = 3/21"
-    ],
-    "reponse": "x = 7"
-  },
-  {
-    "question": "Quel est le PGCD de 12 et 18 ?",
-    "schema": "",
-    "options": [
-      "6",
-      "36",
-      "3",
-      "2"
-    ],
+    "question": "Quelle est la valeur de √36 ?",
+    "options": ["18", "6", "-6", "1296"],
     "reponse": "6"
   },
   {
-    "question": "Quel est le PPCM de 4 et 6 ?",
-    "schema": "",
-    "options": [
-      "12",
-      "24",
-      "2",
-      "10"
-    ],
-    "reponse": "12"
+    "question": "Simplifier √(9 × 4).",
+    "options": ["√13", "6", "36", "13"],
+    "reponse": "6"
   },
   {
-    "question": "Calcule : 2/3 + 1/6",
-    "schema": "",
-    "options": [
-      "5/6",
-      "3/9",
-      "1/2",
-      "3/6"
-    ],
-    "reponse": "5/6"
+    "question": "Quelle est la valeur de 2³ ?",
+    "options": ["6", "8", "9", "5"],
+    "reponse": "8"
   },
   {
-    "question": "Calcule : 3/4 × 2/5",
-    "schema": "",
-    "options": [
-      "6/20 (ou 3/10)",
-      "5/9",
-      "6/9",
-      "15/8"
-    ],
-    "reponse": "6/20 (ou 3/10)"
-  },
-  {
-    "question": "Quelle est l'écriture décimale de 3/4 ?",
-    "schema": "",
-    "options": [
-      "0,75",
-      "0,34",
-      "1,33",
-      "3,4"
-    ],
-    "reponse": "0,75"
-  },
-  {
-    "question": "Quel est le pourcentage correspondant à 1/2 ?",
-    "schema": "",
-    "options": [
-      "50 %",
-      "20 %",
-      "25 %",
-      "12 %"
-    ],
-    "reponse": "50 %"
-  },
-  {
-    "question": "Calcule 25 % de 200 FCFA.",
-    "schema": "",
-    "options": [
-      "50 FCFA",
-      "25 FCFA",
-      "150 FCFA",
-      "75 FCFA"
-    ],
-    "reponse": "50 FCFA"
-  },
-  {
-    "question": "Quelle est la racine carrée de 81 ?",
-    "schema": "",
-    "options": [
-      "9",
-      "18",
-      "40,5",
-      "81"
-    ],
+    "question": "Quelle est la valeur de (-3)² ?",
+    "options": ["-9", "9", "-6", "6"],
     "reponse": "9"
   },
   {
-    "question": "Simplifie : √25 + √16",
-    "schema": "",
-    "options": [
-      "9",
-      "√41",
-      "41",
-      "20"
-    ],
-    "reponse": "9"
+    "question": "Simplifier le produit 10³ × 10².",
+    "options": ["10⁶", "10⁵", "100⁵", "20⁵"],
+    "reponse": "10⁵"
   },
   {
-    "question": "Dans un triangle rectangle en A, quel est le côté le plus long appelé hypoténuse ?",
-    "schema": "schema_math_triangle.png",
-    "options": [
-      "Le côté opposé à l'angle droit [BC]",
-      "Le côté [AB]",
-      "Le côté [AC]",
-      "La médiane"
-    ],
-    "reponse": "Le côté opposé à l'angle droit [BC]"
+    "question": "Quelle est l'écriture scientifique de 4500 ?",
+    "options": ["45 × 10²", "0,45 × 10⁴", "4,5 × 10³", "4,5 × 10⁻³"],
+    "reponse": "4,5 × 10³"
   },
   {
-    "question": "Selon le théorème de Pythagore dans un triangle ABC rectangle en A, quelle égalité est vraie ?",
-    "schema": "schema_math_triangle.png",
-    "options": [
-      "BC² = AB² + AC²",
-      "AB² = BC² + AC²",
-      "AC² = BC² - AB²",
-      "BC = AB + AC"
-    ],
-    "reponse": "BC² = AB² + AC²"
+    "question": "Dans un triangle rectangle, quel côté est opposé à l'angle droit ?",
+    "options": ["Le côté adjacent", "L'hypoténuse", "La médiane", "La hauteur"],
+    "reponse": "L'hypoténuse"
   },
   {
-    "question": "Dans un triangle rectangle dont les côtés de l'angle droit mesurent 3 cm et 4 cm, quelle est la longueur de l'hypoténuse ?",
-    "schema": "schema_math_triangle.png",
-    "options": [
-      "5 cm",
-      "7 cm",
-      "12 cm",
-      "25 cm"
-    ],
+    "question": "Dans un triangle rectangle, quel est le rapport égal au cosinus d'un angle aigu ?",
+    "options": ["Côté opposé / Hypoténuse", "Côté adjacent / Hypoténuse", "Côté opposé / Côté adjacent", "Hypoténuse / Côté adjacent"],
+    "reponse": "Côté adjacent / Hypoténuse"
+  },
+  {
+    "question": "Dans un triangle rectangle, quel est le rapport égal au sinus d'un angle aigu ?",
+    "options": ["Côté opposé / Hypoténuse", "Côté adjacent / Hypoténuse", "Côté opposé / Côté adjacent", "Côté adjacent / Côté opposé"],
+    "reponse": "Côté opposé / Hypoténuse"
+  },
+  {
+    "question": "Dans un triangle rectangle, quel est le rapport égal à la tangente d'un angle aigu ?",
+    "options": ["Côté adjacent / Hypoténuse", "Côté opposé / Hypoténuse", "Côté opposé / Côté adjacent", "Hypoténuse / Côté opposé"],
+    "reponse": "Côté opposé / Côté adjacent"
+  },
+  {
+    "question": "Quel théorème utilise-t-on pour calculer une longueur avec des droites parallèles et deux sécantes ?",
+    "options": ["Le théorème de Thalès", "La réciproque de Pythagore", "La propriété des milieux", "Le théorème de la bissectrice"],
+    "reponse": "Le théorème de Thalès"
+  },
+  {
+    "question": "Dans un triangle ABC rectangle en A, si AB = 3 cm et AC = 4 cm, quelle est la longueur BC ?",
+    "options": ["7 cm", "5 cm", "12 cm", "25 cm"],
     "reponse": "5 cm"
   },
   {
     "question": "Quelle est la somme des mesures des angles d'un triangle ?",
-    "schema": "schema_math_triangle.png",
-    "options": [
-      "180°",
-      "90°",
-      "360°",
-      "45°"
-    ],
+    "options": ["90°", "180°", "270°", "360°"],
     "reponse": "180°"
   },
   {
-    "question": "Quelle est l'aire d'un rectangle de longueur 8 cm et de largeur 5 cm ?",
-    "schema": "schema_math_cercle.png",
-    "options": [
-      "40 cm²",
-      "26 cm²",
-      "13 cm²",
-      "80 cm²"
-    ],
-    "reponse": "40 cm²"
+    "question": "Que signifie l'égalité vectorielle AB = CD (avec flèches sur AB et CD) ?",
+    "options": ["Les points A, B, C, D sont alignés", "AB et CD ont même direction, même sens et même longueur", "AB et CD sont perpendiculaires", "B est le milieu de [CD]"],
+    "reponse": "AB et CD ont même direction, même sens et même longueur"
   },
   {
-    "question": "Quel est le périmètre d'un carré de côté 6 cm ?",
-    "schema": "schema_math_cercle.png",
-    "options": [
-      "24 cm",
-      "36 cm",
-      "12 cm",
-      "18 cm"
-    ],
-    "reponse": "24 cm"
+    "question": "Selon la relation de Chasles, à quoi est égal le vecteur AB + BC ?",
+    "options": ["AC", "CA", "BA", "BC"],
+    "reponse": "AC"
   },
   {
-    "question": "Quelle est l'aire d'un disque de rayon r ?",
-    "schema": "schema_math_cercle.png",
-    "options": [
-      "π × r²",
-      "2 × π × r",
-      "π × r",
-      "4 × π × r²"
-    ],
-    "reponse": "π × r²"
+    "question": "Si B est le milieu du segment [AC], quelle égalité vectorielle est vraie ?",
+    "options": ["AB = BC", "AB + BC = 0", "AC = AB", "BC = CA"],
+    "reponse": "AB = BC"
   },
   {
-    "question": "Quel est le périmètre d'un cercle de diamètre D ?",
-    "schema": "schema_math_cercle.png",
-    "options": [
-      "π × D",
-      "π × D²",
-      "π × D / 2",
-      "2 × D"
-    ],
-    "reponse": "π × D"
+    "question": "Quelle est la formule du volume d'un cylindre de rayon R et de hauteur h ?",
+    "options": ["2πRh", "πR²h", "(1/3)πR²h", "πRh²"],
+    "reponse": "πR²h"
   },
   {
-    "question": "Quel est le volume d'un cube d'arête a = 3 cm ?",
-    "schema": "schema_math_solide.png",
-    "options": [
-      "27 cm³",
-      "9 cm³",
-      "18 cm³",
-      "12 cm³"
-    ],
-    "reponse": "27 cm³"
+    "question": "Quelle est la formule du volume d'un cône de révolution de rayon R et de hauteur h ?",
+    "options": ["πR²h", "(1/3)πR²h", "2πRh", "(4/3)πR³"],
+    "reponse": "(1/3)πR²h"
   },
   {
-    "question": "Quel est le volume d'un pavé droit de dimensions 4 cm, 3 cm et 2 cm ?",
-    "schema": "schema_math_solide.png",
-    "options": [
-      "24 cm³",
-      "9 cm³",
-      "18 cm³",
-      "12 cm³"
-    ],
-    "reponse": "24 cm³"
+    "question": "Quelle est la formule du volume d'une boule de rayon R ?",
+    "options": ["4πR²", "(4/3)πR³", "(1/3)πR³", "2πR³"],
+    "reponse": "(4/3)πR³"
   },
   {
-    "question": "Quelle est la moyenne des nombres : 10, 12 et 14 ?",
-    "schema": "",
-    "options": [
-      "12",
-      "11",
-      "13",
-      "36"
-    ],
-    "reponse": "12"
+    "question": "Calculer 20 % de 150.",
+    "options": ["20", "30", "130", "300"],
+    "reponse": "30"
   },
   {
-    "question": "Si x = 4, quelle est la valeur de 2x + 3 ?",
-    "schema": "",
-    "options": [
-      "11",
-      "27",
-      "9",
-      "7"
-    ],
+    "question": "Un article coûte 2000 FCFA. Quel est son prix après une hausse de 10 % ?",
+    "options": ["2010 FCFA", "1800 FCFA", "2200 FCFA", "2100 FCFA"],
+    "reponse": "2200 FCFA"
+  },
+  {
+    "question": "Un article coûte 5000 FCFA. Quel est son prix après une remise de 20 % ?",
+    "options": ["1000 FCFA", "4000 FCFA", "4800 FCFA", "6000 FCFA"],
+    "reponse": "4000 FCFA"
+  },
+  {
+    "question": "Quelle est la moyenne des notes suivantes : 8, 12, 10 et 14 ?",
+    "options": ["10", "11", "12", "44"],
     "reponse": "11"
   },
   {
-    "question": "Résous l'équation : 2x - 4 = 10",
-    "schema": "",
-    "options": [
-      "x = 7",
-      "x = 3",
-      "x = 14",
-      "x = 5"
-    ],
-    "reponse": "x = 7"
+    "question": "Dans une série statistique, l'effectif total est la somme :",
+    "options": ["Des valeurs du caractère", "Des fréquences", "De tous les effectifs", "Des moyennes"],
+    "reponse": "De tous les effectifs"
   },
   {
-    "question": "Quel est l'opposé du nombre -13 ?",
-    "schema": "",
-    "options": [
-      "+13",
-      "-13",
-      "1/13",
-      "0"
-    ],
-    "reponse": "+13"
+    "question": "Si l'effectif d'une classe est 15 sur un effectif total de 60, quelle est sa fréquence ?",
+    "options": ["0,25", "4", "0,4", "15"],
+    "reponse": "0,25"
   },
   {
-    "question": "Quel est l'inverse du nombre 5 ?",
-    "schema": "",
-    "options": [
-      "1/5",
-      "-5",
-      "5",
-      "0,5"
-    ],
-    "reponse": "1/5"
+    "question": "Quelle est la solution de l'équation 3x + 2 = 11 ?",
+    "options": ["x = 3", "x = 13/3", "x = 9", "x = 2"],
+    "reponse": "x = 3"
   },
   {
-    "question": "Calcule : 10³",
-    "schema": "",
-    "options": [
-      "1 000",
-      "30",
-      "100",
-      "10 000"
-    ],
-    "reponse": "1 000"
-  },
-  {
-    "question": "Calcule : 10⁰",
-    "schema": "",
-    "options": [
-      "1",
-      "0",
-      "10",
-      "-1"
-    ],
-    "reponse": "1"
-  },
-  {
-    "question": "Écris 4 500 en notation scientifique.",
-    "schema": "",
-    "options": [
-      "4,5 × 10³",
-      "45 × 10²",
-      "0,45 × 10⁴",
-      "4,5 × 10⁴"
-    ],
-    "reponse": "4,5 × 10³"
-  },
-  {
-    "question": "Quelle est l'aire d'un triangle de base 10 cm et de hauteur 6 cm ?",
-    "schema": "schema_math_triangle.png",
-    "options": [
-      "30 cm²",
-      "60 cm²",
-      "16 cm²",
-      "20 cm²"
-    ],
-    "reponse": "30 cm²"
-  },
-  {
-    "question": "Deux angles complémentaires ont une somme égale à :",
-    "schema": "schema_math_cercle.png",
-    "options": [
-      "90°",
-      "180°",
-      "45°",
-      "360°"
-    ],
-    "reponse": "90°"
-  },
-  {
-    "question": "Deux angles supplémentaires ont une somme égale à :",
-    "schema": "schema_math_cercle.png",
-    "options": [
-      "180°",
-      "90°",
-      "360°",
-      "120°"
-    ],
-    "reponse": "180°"
-  },
-  {
-    "question": "Dans un triangle équilatéral, quelle est la mesure de chacun des trois angles ?",
-    "schema": "schema_math_triangle.png",
-    "options": [
-      "60°",
-      "90°",
-      "45°",
-      "120°"
-    ],
-    "reponse": "60°"
-  },
-  {
-    "question": "Si deux grandeurs sont proportionnelles et que 3 cahiers coûtent 1 500 FCFA, combien coûtent 6 cahiers ?",
-    "schema": "",
-    "options": [
-      "3 000 FCFA",
-      "2 000 FCFA",
-      "4 500 FCFA",
-      "2 500 FCFA"
-    ],
-    "reponse": "3 000 FCFA"
-  },
-  {
-    "question": "Convertis 2,5 mètres en centimètres.",
-    "schema": "",
-    "options": [
-      "250 cm",
-      "25 cm",
-      "2 500 cm",
-      "0,25 cm"
-    ],
-    "reponse": "250 cm"
-  },
-  {
-    "question": "Convertis 1,5 kilogramme en grammes.",
-    "schema": "",
-    "options": [
-      "1 500 g",
-      "150 g",
-      "15 g",
-      "15 000 g"
-    ],
-    "reponse": "1 500 g"
-  },
-  {
-    "question": "Convertis 1 litre en centimètres cubes (cm³).",
-    "schema": "schema_math_solide.png",
-    "options": [
-      "1 000 cm³",
-      "100 cm³",
-      "10 cm³",
-      "10 000 cm³"
-    ],
-    "reponse": "1 000 cm³"
-  },
-  {
-    "question": "Quelle est la valeur de √36 ?",
-    "schema": "",
-    "options": [
-      "6",
-      "18",
-      "12",
-      "36"
-    ],
-    "reponse": "6"
-  },
-  {
-    "question": "Quelle est la valeur de √100 ?",
-    "schema": "",
-    "options": [
-      "10",
-      "50",
-      "20",
-      "100"
-    ],
-    "reponse": "10"
-  },
-  {
-    "question": "Résous l'inéquation : x + 3 > 8",
-    "schema": "",
-    "options": [
-      "x > 5",
-      "x < 5",
-      "x > 11",
-      "x < 11"
-    ],
+    "question": "Quelle inégalité est équivalente à x + 4 > 9 ?",
+    "options": ["x > 13", "x > 5", "x < 5", "x ≥ 5"],
     "reponse": "x > 5"
   },
   {
-    "question": "Quel est le double de 3x ?",
-    "schema": "",
-    "options": [
-      "6x",
-      "9x",
-      "3x²",
-      "5x"
-    ],
-    "reponse": "6x"
+    "question": "Pour quelle valeur de x l'expression 2x - 6 est-elle égale à 0 ?",
+    "options": ["x = 0", "x = -3", "x = 3", "x = 6"],
+    "reponse": "x = 3"
+  },
+  {
+    "question": "Calculer la somme 2/5 + 1/5.",
+    "options": ["3/10", "3/5", "2/25", "1/5"],
+    "reponse": "3/5"
+  },
+  {
+    "question": "Calculer le produit (3/4) × (2/5).",
+    "options": ["5/9", "6/20", "3/10", "6/9"],
+    "reponse": "3/10"
+  },
+  {
+    "question": "Quelle est l'inverse de la fraction 3/7 ?",
+    "options": ["-3/7", "7/3", "3/7", "-7/3"],
+    "reponse": "7/3"
+  },
+  {
+    "question": "Quel est l'opposé du nombre -8 ?",
+    "options": ["1/8", "-1/8", "8", "-8"],
+    "reponse": "8"
+  },
+  {
+    "question": "Dans un repère orthonormé, si A(1 ; 2) et B(5 ; 6), quelles sont les coordonnées du milieu I de [AB] ?",
+    "options": ["(4 ; 4)", "(3 ; 4)", "(6 ; 8)", "(2 ; 3)"],
+    "reponse": "(3 ; 4)"
+  },
+  {
+    "question": "Quelle est la formule de la distance AB dans un repère orthonormé pour A(xA ; yA) et B(xB ; yB) ?",
+    "options": ["(xB - xA) + (yB - yA)", "√[(xB - xA)² + (yB - yA)²]", "(xB - xA)² + (yB - yA)²", "√[(xB + xA)² + (yB + yA)²]"],
+    "reponse": "√[(xB - xA)² + (yB - yA)²]"
+  },
+  {
+    "question": "Quelle est l'aire d'un disque de rayon 3 cm (en fonction de π) ?",
+    "options": ["6π cm²", "9π cm²", "3π cm²", "18π cm²"],
+    "reponse": "9π cm²"
+  },
+  {
+    "question": "Quel est le périmètre d'un cercle de diamètre 10 cm (en fonction de π) ?",
+    "options": ["20π cm", "10π cm", "25π cm", "5π cm"],
+    "reponse": "10π cm"
+  },
+  {
+    "question": "Développer et réduire 2(3x - 4).",
+    "options": ["6x - 4", "6x - 8", "5x - 8", "6x + 8"],
+    "reponse": "6x - 8"
+  },
+  {
+    "question": "Factoriser l'expression 5x + 15.",
+    "options": ["5(x + 15)", "5(x + 3)", "15(x + 5)", "x(5 + 15)"],
+    "reponse": "5(x + 3)"
+  },
+  {
+    "question": "Quelle est la valeur de 10⁰ ?",
+    "options": ["0", "1", "10", "-1"],
+    "reponse": "1"
+  },
+  {
+    "question": "Quelle est la valeur de 10⁻² ?",
+    "options": ["-100", "0,01", "0,1", "-0,01"],
+    "reponse": "0,01"
+  },
+  {
+    "question": "Si deux grandeurs sont proportionnelles et que 3 cahiers coûtent 1500 FCFA, combien coûtent 5 cahiers ?",
+    "options": ["2000 FCFA", "2500 FCFA", "3000 FCFA", "7500 FCFA"],
+    "reponse": "2500 FCFA"
+  },
+  {
+    "question": "Un rectangle a pour longueur 8 cm et pour largeur 5 cm. Quelle est son aire ?",
+    "options": ["13 cm²", "26 cm²", "40 cm²", "80 cm²"],
+    "reponse": "40 cm²"
   },
   {
     "question": "Quel est le carré de 7 ?",
-    "schema": "",
-    "options": [
-      "49",
-      "14",
-      "21",
-      "77"
-    ],
+    "options": ["14", "49", "21", "77"],
     "reponse": "49"
   }
 ]
