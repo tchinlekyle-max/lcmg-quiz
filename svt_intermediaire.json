@@ -1,0 +1,252 @@
+[
+  {
+    "question": "Quel est le rôle principal des lymphocytes B lors d'une réponse immunitaire adaptative à médiation humorale ?",
+    "options": ["Produire des anticorps spécifiques de l'antigène", "Détruire directement les globules rouges", "Transporter le dioxygène", "Fabriquer des hormones digestives"],
+    "reponse": "Produire des anticorps spécifiques de l'antigène"
+  },
+  {
+    "question": "Comment agissent les anticorps sur les antigènes (bactéries ou toxines) ?",
+    "options": ["Ils se fixent spécifiquement sur l'antigène pour le neutraliser et faciliter sa phagocytose", "Ils dissolvent la paroi de toutes les cellules humaines", "Ils remplacent les globules blancs", "Ils font baisser la température du corps instantanément"],
+    "reponse": "Ils se fixent spécifiquement sur l'antigène pour le neutraliser et faciliter sa phagocytose"
+  },
+  {
+    "question": "Qu'est-ce qu'une réponse immunitaire à médiation cellulaire ?",
+    "options": ["Une réponse faisant intervenir des lymphocytes T cytotoxiques qui détruisent des cellules infectées ou anormales", "Une réponse uniquement due à la peau", "Une réaction digestive dans l'estomac", "Une coagulation du sang par les plaquettes"],
+    "reponse": "Une réponse faisant intervenir des lymphocytes T cytotoxiques qui détruisent des cellules infectées ou anormales"
+  },
+  {
+    "question": "Pourquoi la réponse secondaire lors d'un second contact avec le même antigène est-elle plus rapide et plus importante que la réponse primaire ?",
+    "options": ["Grâce aux lymphocytes mémoires (B et T mémoires) formés lors du premier contact", "Parce que la peau devient plus épaisse", "Parce que les antibiotiques restent dans le sang pendant des années", "Parce que la phagocytose disparaît"],
+    "reponse": "Grâce aux lymphocytes mémoires (B et T mémoires) formés lors du premier contact"
+  },
+  {
+    "question": "Quelle est la différence essentielle entre la vaccination et la sérothérapie ?",
+    "options": ["La vaccination est préventive et lente à s'installer (production d'anticorps et mémoire), la sérothérapie apporte des anticorps déjà prêts pour une action rapide mais temporaire", "La sérothérapie crée une mémoire à vie, contrairement au vaccin", "Le vaccin contient des anticorps déjà formés, le sérum contient des microbes vivants", "Il n'y a aucune différence"],
+    "reponse": "La vaccination est préventive et lente à s'installer (production d'anticorps et mémoire), la sérothérapie apporte des anticorps déjà prêts pour une action rapide mais temporaire"
+  },
+  {
+    "question": "Pourquoi un vaccin contre la grippe ou le tétanos n'est-il pas efficace contre la rougeole ?",
+    "options": ["Parce que la mémoire immunitaire et les anticorps sont spécifiques d'un antigène donné", "Parce que le vaccin ne concerne que les bactéries", "Parce que la rougeole est une maladie héréditaire", "Parce que les anticorps agissent au hasard"],
+    "reponse": "Parce que la mémoire immunitaire et les anticorps sont spécifiques d'un antigène donné"
+  },
+  {
+    "question": "Comment le VIH affaiblit-il progressivement le système immunitaire ?",
+    "options": ["En infectant et détruisant les lymphocytes T4 (pivots de l'immunité adaptative)", "En bouchant les artères pulmonaires", "En détruisant uniquement l'estomac", "En augmentant le nombre de globules rouges"],
+    "reponse": "En infectant et détruisant les lymphocytes T4 (pivots de l'immunité adaptative)"
+  },
+  {
+    "question": "Quel est le stade avancé de l'infection par le VIH marqué par l'effondrement des défenses immunitaires et l'apparition de maladies opportunistes ?",
+    "options": ["Le SIDA (Syndrome d'Immunodéficience Acquise)", "La grippe saisonnière", "L'angine blanche", "La carie dentaire"],
+    "reponse": "Le SIDA (Syndrome d'Immunodéficience Acquise)"
+  },
+  {
+    "question": "Parmi les situations suivantes, laquelle ne transmet pas le VIH ?",
+    "options": ["Utiliser les mêmes toilettes ou manger dans la même assiette qu'une personne séropositive", "L'allaitement maternel sans traitement préventif de la mère/enfant", "Le partage de seringues souillées", "Les rapports sexuels non protégés avec une personne infectée"],
+    "reponse": "Utiliser les mêmes toilettes ou manger dans la même assiette qu'une personne séropositive"
+  },
+  {
+    "question": "Quel est le trajet d'un message nerveux lors d'un mouvement volontaire ?",
+    "options": ["Cerveau (aire motrice) → moelle épinière → nerf moteur → muscle effecteur", "Muscle → nerf moteur → cerveau → estomac", "Récepteur sensoriel → nerf sensitif → muscle sans centre nerveux", "Cerveau → nerf sensitif → peau"],
+    "reponse": "Cerveau (aire motrice) → moelle épinière → nerf moteur → muscle effecteur"
+  },
+  {
+    "question": "Quel est le trajet d'un message nerveux lors d'un réflexe myotatique ou d'un réflexe de retrait (arc réflexe simple) ?",
+    "options": ["Récepteur sensoriel → fibre/nerf sensitif → moelle épinière → fibre/nerf moteur → muscle effecteur", "Cerveau → œil → nerf optique → estomac", "Muscle → foie → cœur → cerveau", "Nerf moteur → moelle épinière → peau"],
+    "reponse": "Récepteur sensoriel → fibre/nerf sensitif → moelle épinière → fibre/nerf moteur → muscle effecteur"
+  },
+  {
+    "question": "Dans un neurone, par où le message nerveux entre-t-il généralement et par où sort-il ?",
+    "options": ["Il arrive par les dendrites / le corps cellulaire et est conduit le long de l'axone vers la terminaison synaptique", "Il arrive par l'axone et repart par les os", "Il circule uniquement dans le sang", "Il reste immobile dans le corps cellulaire"],
+    "reponse": "Il arrive par les dendrites / le corps cellulaire et est conduit le long de l'axone vers la terminaison synaptique"
+  },
+  {
+    "question": "Comment s'appelle la zone de communication entre deux neurones ou entre un neurone et une cellule musculaire ?",
+    "options": ["Une synapse", "Une alvéole", "Un néphron", "Une valve"],
+    "reponse": "Une synapse"
+  },
+  {
+    "question": "Quel effet l'alcool a-t-il sur le système nerveux ?",
+    "options": ["Il ralentit la transmission des messages nerveux, allonge le temps de réaction et altère la vigilance", "Il améliore la précision des réflexes et la vision nocturne", "Il renforce la mémoire à long terme", "Il protège contre les accidents"],
+    "reponse": "Il ralentit la transmission des messages nerveux, allonge le temps de réaction et altère la vigilance"
+  },
+  {
+    "question": "Quelles sont les deux fonctions principales des testicules chez l'homme à partir de la puberté ?",
+    "options": ["Produire des spermatozoïdes et sécréter des hormones sexuelles (dont la testostérone)", "Produire des ovules et sécréter l'insuline", "Filtrer l'urine et produire la bile", "Fabriquer les globules blancs et l'adrénaline"],
+    "reponse": "Produire des spermatozoïdes et sécréter des hormones sexuelles (dont la testostérone)"
+  },
+  {
+    "question": "Quelles sont les deux fonctions principales des ovaires chez la femme à partir de la puberté ?",
+    "options": ["Produire des ovules (ovocytes) et sécréter des hormones sexuelles (œstrogènes et progestérone)", "Produire des spermatozoïdes et assurer la digestion", "Fabriquer la bile et filtrer le sang", "Assurer la respiration cellulaire"],
+    "reponse": "Produire des ovules (ovocytes) et sécréter des hormones sexuelles (œstrogènes et progestérone)"
+  },
+  {
+    "question": "Quelle est la durée moyenne d'un cycle menstruel chez la femme ?",
+    "options": ["Environ 28 jours", "Environ 7 jours", "Environ 90 jours", "Environ 2 jours"],
+    "reponse": "Environ 28 jours"
+  },
+  {
+    "question": "Vers quel moment d'un cycle régulier de 28 jours se produit généralement l'ovulation ?",
+    "options": ["Vers le 14e jour (environ 14 jours avant les règles suivantes)", "Le 1er jour des règles", "Le 28e jour juste avant la fin du cycle", "Jamais avant la grossesse"],
+    "reponse": "Vers le 14e jour (environ 14 jours avant les règles suivantes)"
+  },
+  {
+    "question": "Qu'est-ce que la nidation ?",
+    "options": ["L'implantation de l'embryon (cellule-œuf en développement) dans la muqueuse de l'utérus", "La libération d'un ovule par l'ovaire", "La naissance du bébé", "La destruction des globules rouges"],
+    "reponse": "L'implantation de l'embryon (cellule-œuf en développement) dans la muqueuse de l'utérus"
+  },
+  {
+    "question": "Quelle est la durée moyenne d'une grossesse chez l'être humain ?",
+    "options": ["Environ 9 mois (environ 38 à 40 semaines)", "Environ 3 mois", "Environ 12 mois", "Environ 6 mois"],
+    "reponse": "Environ 9 mois (environ 38 à 40 semaines)"
+  },
+  {
+    "question": "Pourquoi les hormones ovariennes (œstrogènes et progestérone) sont-elles importantes pour la muqueuse utérine ?",
+    "options": ["Elles préparent et maintiennent l'épaississement de la muqueuse utérine en vue d'une éventuelle nidation", "Elles digèrent les aliments dans l'estomac", "Elles font battre le cœur", "Elles coagulent le sang"],
+    "reponse": "Elles préparent et maintiennent l'épaississement de la muqueuse utérine en vue d'une éventuelle nidation"
+  },
+  {
+    "question": "Qu'est-ce qu'une IST (Infection Sexuellement Transmissible) ?",
+    "options": ["Une infection qui se transmet principalement lors de rapports sexuels non protégés", "Une maladie uniquement causée par l'eau sale", "Une carence alimentaire", "Une fracture due au sport"],
+    "reponse": "Une infection qui se transmet principalement lors de rapports sexuels non protégés"
+  },
+  {
+    "question": "Pourquoi faut-il éviter l'automédication avec des antibiotiques ?",
+    "options": ["Parce qu'un usage abusif ou mal adapté favorise l'apparition de bactéries résistantes aux antibiotiques", "Parce que les antibiotiques rendent les virus plus forts", "Parce qu'ils font grossir immédiatement", "Parce qu'ils remplacent les vitamines"],
+    "reponse": "Parce qu'un usage abusif ou mal adapté favorise l'apparition de bactéries résistantes aux antibiotiques"
+  },
+  {
+    "question": "Quel est le rôle d'un antiseptique sur une plaie superficielle ?",
+    "options": ["Détruire ou freiner la multiplication des microbes présents sur la peau ou la plaie", "Coudre la peau sans fil", "Remplacer le sang perdu", "Anesthésier tout le corps"],
+    "reponse": "Détruire ou freiner la multiplication des microbes présents sur la peau ou la plaie"
+  },
+  {
+    "question": "Quel est le rôle d'un aseptique (ou de l'asepsie) ?",
+    "options": ["Prévenir l'introduction de microbes dans un milieu ou sur une plaie (stérilisation, hygiène)", "Soigner une fracture", "Produire des anticorps", "Fabriquer des hormones"],
+    "reponse": "Prévenir l'introduction de microbes dans un milieu ou sur une plaie (stérilisation, hygiène)"
+  },
+  {
+    "question": "Quel agent pathogène est responsable du paludisme ?",
+    "options": ["Un protozoaire parasite du genre Plasmodium transmis par l'anophèle", "Un virus respiratoire", "Une carence en fer", "Un champignon microscopique sur les ongles"],
+    "reponse": "Un protozoaire parasite du genre Plasmodium transmis par l'anophèle"
+  },
+  {
+    "question": "Quel agent pathogène est responsable du choléra ?",
+    "options": ["Une bactérie (Vibrio cholerae) transmise surtout par l'eau ou des aliments souillés", "Un moustique", "Un virus sexuel", "Un ver intestinal uniquement"],
+    "reponse": "Une bactérie (Vibrio cholerae) transmise surtout par l'eau ou des aliments souillés"
+  },
+  {
+    "question": "Quel est le symptôme principal le plus dangereux du choléra lorsqu'il n'est pas traité rapidement ?",
+    "options": ["Une diarrhée aqueuse abondante entraînant une déshydratation sévère", "Une éruption cutanée sur les mains", "Une douleur à l'orteil", "Une perte de cheveux"],
+    "reponse": "Une diarrhée aqueuse abondante entraînant une déshydratation sévère"
+  },
+  {
+    "question": "Quel est le rôle des globules blancs (leucocytes) dans l'organisme ?",
+    "options": ["Assurer la défense de l'organisme contre les agents infectieux et corps étrangers", "Transporter le dioxygène", "Assurer la coagulation uniquement", "Fabriquer la bile"],
+    "reponse": "Assurer la défense de l'organisme contre les agents infectieux et corps étrangers"
+  },
+  {
+    "question": "Où sont produites la plupart des cellules sanguines (globules rouges, globules blancs, plaquettes) chez l'adulte ?",
+    "options": ["Dans la moelle osseuse rouge", "Dans l'estomac", "Dans la vessie", "Dans la rate uniquement"],
+    "reponse": "Dans la moelle osseuse rouge"
+  },
+  {
+    "question": "Lors d'une réaction inflammatoire, à quoi correspond la rougeur et la chaleur au niveau de la plaie ?",
+    "options": ["À une dilatation des vaisseaux sanguins et à un afflux de sang (diapédèse des phagocytes)", "À la mort de toutes les cellules voisines", "À une fracture de l'os", "À une infection par un ver"],
+    "reponse": "À une dilatation des vaisseaux sanguins et à un afflux de sang (diapédèse des phagocytes)"
+  },
+  {
+    "question": "Qu'est-ce que la diapédèse lors de la réaction inflammatoire ?",
+    "options": ["Le passage de phagocytes à travers la paroi des capillaires sanguins vers les tissus infectés", "La digestion des graisses dans l'intestin", "La formation des ovules", "La contraction d'un muscle"],
+    "reponse": "Le passage de phagocytes à travers la paroi des capillaires sanguins vers les tissus infectés"
+  },
+  {
+    "question": "Pourquoi dit-on que la liaison antigène-anticorps est spécifique ?",
+    "options": ["Parce qu'un anticorps donné ne reconnaît et ne se lie qu'à un antigène précis (ou très proche)", "Parce qu'un seul anticorps détruit tous les microbes", "Parce qu'elle n'a lieu que dans le foie", "Parce qu'elle ne nécessite aucune cellule"],
+    "reponse": "Parce qu'un anticorps donné ne reconnaît et ne se lie qu'à un antigène précis (ou très proche)"
+  },
+  {
+    "question": "Quel est le rôle du placenta pendant la grossesse ?",
+    "options": ["Assurer les échanges nutritifs, respiratoires et d'élimination des déchets entre la mère et le fœtus tout en servant de filtre partiel", "Produire les spermatozoïdes", "Faire circuler la bile", "Digérer les aliments de la mère"],
+    "reponse": "Assurer les échanges nutritifs, respiratoires et d'élimination des déchets entre la mère et le fœtus tout en servant de filtre partiel"
+  },
+  {
+    "question": "Pourquoi la consommation d'alcool, de tabac ou de certains médicaments non prescrits est-elle déconseillée pendant la grossesse ?",
+    "options": ["Ces substances peuvent traverser le placenta et nuire gravement au développement du fœtus", "Elles empêchent la mère de marcher", "Elles transforment l'embryon en plante", "Elles n'ont aucun effet sur le fœtus"],
+    "reponse": "Ces substances peuvent traverser le placenta et nuire gravement au développement du fœtus"
+  },
+  {
+    "question": "Quel est l'intérêt de l'utilisation combinée du préservatif lors des rapports à risque ?",
+    "options": ["C'est le seul moyen contraceptif qui protège aussi efficacement contre le VIH et les autres IST", "Il remplace tous les vaccins de l'enfance", "Il soigne le paludisme", "Il évite de se laver les mains"],
+    "reponse": "C'est le seul moyen contraceptif qui protège aussi efficacement contre le VIH et les autres IST"
+  },
+  {
+    "question": "Quelle est la différence entre un mouvement volontaire et un mouvement involontaire (réflexe) ?",
+    "options": ["Le mouvement volontaire est décidé et commandé par le cerveau, le réflexe est automatique et involontaire", "Le réflexe demande toujours une longue réflexion", "Le mouvement volontaire n'utilise pas les muscles", "Le réflexe ne concerne jamais la moelle épinière"],
+    "reponse": "Le mouvement volontaire est décidé et commandé par le cerveau, le réflexe est automatique et involontaire"
+  },
+  {
+    "question": "Que se passe-t-il si le nerf moteur reliant la moelle épinière à un muscle est sectionné ?",
+    "options": ["Le muscle ne reçoit plus l'ordre nerveux et ne peut plus se contracter (paralysie)", "Le muscle se contracte en permanence sans arrêt", "Le cerveau cesse de fonctionner", "Le sang devient bleu"],
+    "reponse": "Le muscle ne reçoit plus l'ordre nerveux et ne peut plus se contracter (paralysie)"
+  },
+  {
+    "question": "Que se passe-t-il si le nerf sensitif reliant un récepteur sensoriel à la moelle épinière est sectionné ?",
+    "options": ["Le message sensitif ne peut plus être transmis (perte de sensibilité dans la zone concernée)", "Le muscle devient plus fort", "L'os s'allonge", "Les règles s'arrêtent"],
+    "reponse": "Le message sensitif ne peut plus être transmis (perte de sensibilité dans la zone concernée)"
+  },
+  {
+    "question": "Quel est le rôle des cellules reproductrices (gamètes) lors de la reproduction sexuée ?",
+    "options": ["Transmettre l'information héréditaire des deux parents lors de la fécondation pour former une cellule-œuf", "Assurer la digestion des protéines", "Défendre l'organisme contre les virus", "Produire l'énergie musculaire"],
+    "reponse": "Transmettre l'information héréditaire des deux parents lors de la fécondation pour former une cellule-œuf"
+  },
+  {
+    "question": "Où se déroule le développement de l'embryon après la nidation ?",
+    "options": ["Dans l'utérus", "Dans l'ovaire", "Dans l'estomac", "Dans le rein"],
+    "reponse": "Dans l'utérus"
+  },
+  {
+    "question": "Qu'est-ce que l'hygiène corporelle et alimentaire permet d'éviter au quotidien ?",
+    "options": ["La prolifération des microbes et de nombreuses maladies infectieuses ou parasitaires", "La croissance normale des adolescents", "La respiration pulmonaire", "Le fonctionnement du cœur"],
+    "reponse": "La prolifération des microbes et de nombreuses maladies infectieuses ou parasitaires"
+  },
+  {
+    "question": "Pourquoi faut-il traiter ou faire bouillir l'eau de boisson douteuse ?",
+    "options": ["Pour éliminer ou détruire les micro-organismes pathogènes responsables de maladies hydriques", "Pour lui donner un goût sucré", "Pour la transformer en huile", "Pour augmenter sa teneur en sel"],
+    "reponse": "Pour éliminer ou détruire les micro-organismes pathogènes responsables de maladies hydriques"
+  },
+  {
+    "question": "Quel rôle joue la fièvre modérée lors d'une infection ?",
+    "options": ["C'est souvent une réaction de défense de l'organisme qui freine certains microbes et stimule les défenses immunitaires", "C'est toujours le signe d'une fracture osseuse", "Elle détruit tous les globules rouges", "Elle empêche la circulation du sang"],
+    "reponse": "C'est souvent une réaction de défense de l'organisme qui freine certains microbes et stimule les défenses immunitaires"
+  },
+  {
+    "question": "Quel est le nom des cellules du système immunitaire qui coopèrent avec les lymphocytes B et les lymphocytes T cytotoxiques ?",
+    "options": ["Les lymphocytes T4 (auxiliaires)", "Les globules rouges", "Les neurones moteurs", "Les cellules épidermiques"],
+    "reponse": "Les lymphocytes T4 (auxiliaires)"
+  },
+  {
+    "question": "Lors d'une sérothérapie (par exemple contre le tétanos ou une morsure/envenimation), que reçoit le patient ?",
+    "options": ["Des anticorps spécifiques déjà fabriqués (sérum immun)", "Des bactéries vivantes très virulentes", "Un plâtre", "Des vitamines uniquement"],
+    "reponse": "Des anticorps spécifiques déjà fabriqués (sérum immun)"
+  },
+  {
+    "question": "En quelle année ou période de la vie apparaissent généralement les règles chez la jeune fille ?",
+    "options": ["À la puberté", "À la naissance", "Avant la fécondation", "Uniquement après la grossesse"],
+    "reponse": "À la puberté"
+  },
+  {
+    "question": "Quel est le rôle du préservatif masculin ou féminin ?",
+    "options": ["Empêcher le passage des spermatozoïdes et des agents infectieux (VIH, IST) lors d'un rapport sexuel", "Stimuler l'ovulation", "Remplacer la moelle épinière", "Détruire les bactéries dans l'estomac"],
+    "reponse": "Empêcher le passage des spermatozoïdes et des agents infectieux (VIH, IST) lors d'un rapport sexuel"
+  },
+  {
+    "question": "Pourquoi les campagnes de lutte contre le paludisme recommandent-elles l'assainissement de l'environnement et l'usage de moustiquaires imprégnées ?",
+    "options": ["Pour limiter le développement des larves de moustiques et empêcher les piqûres infectantes", "Pour faire disparaître les oiseaux", "Pour augmenter l'humidité des maisons", "Pour remplacer les médicaments en cas de maladie grave"],
+    "reponse": "Pour limiter le développement des larves de moustiques et empêcher les piqûres infectantes"
+  },
+  {
+    "question": "Quelle attitude est la plus adaptée face à une personne vivant avec le VIH ?",
+    "options": ["La soutenir, respecter sa dignité et lutter contre la stigmatisation tout en appliquant les mesures de prévention connues", "L'exclure de l'école ou du travail", "Refuser de lui parler", "Lui interdire de manger avec les autres"],
+    "reponse": "La soutenir, respecter sa dignité et lutter contre la stigmatisation tout en appliquant les mesures de prévention connues"
+  }
+]
